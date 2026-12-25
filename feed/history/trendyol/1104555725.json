@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1104555725",
+  "name": "Afrodizya Extrait Kadın Parfüm 50ml -Ferah Aromatik Çiçeksi , Vanilya",
+  "url": "https://www.trendyol.com/esm-cosmetic/afrodizya-extrait-kadin-parfum-50ml-ferah-aromatik-ciceksi-vanilya-p-1104555725?boutiqueId=61&merchantId=1204422",
+  "history": [
+    {
+      "at": "2026-12-25T13:24:20+00:00",
+      "price": 349.0,
+      "old_price": 399.0,
+      "discount_pct": 12.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:24:20+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.5,
+      "last_seen_at": "2026-12-25T13:24:20+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 349.0,
+    "all_time_high": 349.0,
+    "avg_price": 349.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.5,
+    "max_discount_pct": 12.5,
+    "last_discount_at": "2026-12-25T13:24:20+00:00"
+  }
+}

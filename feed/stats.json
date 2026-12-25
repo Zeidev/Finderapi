@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:07:53+00:00",
+  "generated_at": "2026-12-25T13:24:20+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 104,
-    "verified_count": 62,
-    "products_tracked": 154,
-    "avg_discount_pct": 22.3,
+    "deal_count": 99,
+    "verified_count": 59,
+    "products_tracked": 156,
+    "avg_discount_pct": 22.5,
     "price_drop_count": 1
   },
   "by_source": {
     "trendyol": {
-      "deals": 75,
-      "verified": 60,
-      "avg_discount_pct": 23.8,
+      "deals": 71,
+      "verified": 58,
+      "avg_discount_pct": 24.1,
       "max_discount_pct": 66.7,
       "average_rating": 4.2
     },
@@ -29,11 +29,11 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 2,
-      "verified": 2,
-      "avg_discount_pct": 17.1,
-      "max_discount_pct": 20.4,
-      "average_rating": 3.8
+      "deals": 1,
+      "verified": 1,
+      "avg_discount_pct": 13.8,
+      "max_discount_pct": 13.8,
+      "average_rating": 3.4
     }
   },
   "top_discounts": [
@@ -93,15 +93,6 @@
     },
     {
       "source": "trendyol",
-      "id": "689225161",
-      "name": "Yenilenmiş iPhone Se 2020 64 GB Siyah Cep Telefonu (12 Ay Garantili) - A Kalite",
-      "price": 5499.0,
-      "old_price": 10000.0,
-      "discount_pct": 45.0,
-      "url": "https://www.trendyol.com/apple/yenilenmis-iphone-se-2020-64-gb-siyah-cep-telefonu-12-ay-garantili-a-kalite-p-689225161?boutiqueId=61&merchantId=848995"
-    },
-    {
-      "source": "trendyol",
       "id": "279708971",
       "name": "Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber",
       "price": 619.0,
@@ -126,6 +117,15 @@
       "old_price": 850.0,
       "discount_pct": 41.2,
       "url": "https://www.trendyol.com/infinite8/inferno-unisex-triko-sneaker-spor-ayakkabi-hafif-taban-gunluk-yuruyus-modeli-p-1137882994?boutiqueId=61&merchantId=1181696"
+    },
+    {
+      "source": "trendyol",
+      "id": "1215816050",
+      "name": "Regular Fit Su İtici Kapitone Fermuarlı Mont",
+      "price": 1559.99,
+      "old_price": 2599.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
     }
   ],
   "price_drops": [
