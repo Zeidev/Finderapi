@@ -176,7 +176,43 @@ def _collect(
     return ordered
 
 
-def build_feed(deals: list[Deal], state: dict[str, Any], ts: str, source_keys: list[str]) -> dict[str, Any]:
+STALE_MAX_HOURS = 168.0
+
+
+def _carry_forward(previous: Path, empty_sources: list[str], ts: str) -> list[dict[str, Any]]:
+    """Taranamayan (engellenen) kaynakların son bilinen fırsatlarını korur."""
+    if not empty_sources or not previous.is_file():
+        return []
+    try:
+        data = json.loads(previous.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    now = datetime.fromisoformat(ts)
+    carried = []
+    for row in data.get("deals", []):
+        if row.get("source") not in empty_sources:
+            continue
+        stale_since = row.get("stale_since") or data.get("generated_at") or ts
+        try:
+            age_hours = (now - datetime.fromisoformat(stale_since)).total_seconds() / 3600
+        except ValueError:
+            continue
+        if age_hours > STALE_MAX_HOURS:
+            continue
+        row = dict(row)
+        row["stale"] = True
+        row["stale_since"] = stale_since
+        carried.append(row)
+    return carried
+
+
+def build_feed(
+    deals: list[Deal],
+    state: dict[str, Any],
+    ts: str,
+    source_keys: list[str],
+    carried: list[dict[str, Any]] | None = None,
+) -> dict[str, Any]:
     rows: list[dict[str, Any]] = []
     for deal in deals:
         entry = state["products"].get(deal.key, {})
@@ -195,6 +231,7 @@ def build_feed(deals: list[Deal], state: dict[str, Any], ts: str, source_keys: l
         )
         rows.append(row)
 
+    rows.extend(carried or [])
     rows.sort(key=lambda r: (r["source"], not r["verified"], -(r["discount_pct"] or 0)))
     by_source = {
         key: {
@@ -311,14 +348,21 @@ def scan_all(
     state = load_state(outdir / "state.json")
 
     deals: list[Deal] = []
+    empty_sources: list[str] = []
     for key in source_keys:
         source = SOURCES[key]()
         threshold = source.min_discount if min_discount is None else min_discount
         source_queries = queries or source.default_queries or DEFAULT_QUERIES
         print(f"[{key}] taraniyor (esik >= %{threshold})...")
-        deals.extend(_collect(source, source_queries, pages, delay, threshold, max_descriptions, state, ts))
+        found = _collect(source, source_queries, pages, delay, threshold, max_descriptions, state, ts)
+        if not found:
+            empty_sources.append(key)
+        deals.extend(found)
 
-    feed = build_feed(deals, state, ts, source_keys)
+    carried = _carry_forward(outdir / "latest.json", empty_sources, ts)
+    if carried:
+        print(f"[bilgi] {len(carried)} firsat onceki taramadan korundu: {', '.join(empty_sources)}")
+    feed = build_feed(deals, state, ts, source_keys, carried)
     stats = build_stats(feed["deals"], state, ts, source_keys)
     write_json(outdir / "latest.json", feed)
     write_json(outdir / "stats.json", stats)
