@@ -13,9 +13,11 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -44,15 +46,20 @@ import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LargeTopAppBar
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberTopAppBarState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -65,6 +72,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.finderapi.app.data.DealDto
@@ -75,32 +83,42 @@ private const val PAGE_SIZE = 12
 @Composable
 fun DealsScreen(
     state: FeedScreenState,
-    viewModel: FeedViewModel,
     watchedKeys: Set<String>,
+    onRefresh: () -> Unit,
+    onFiltersChange: (Filters) -> Unit,
+    onToggleWatch: (DealDto) -> Unit,
     onDealClick: (DealDto) -> Unit,
 ) {
+    val scrollBehavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior(rememberTopAppBarState())
     var searchOpen by rememberSaveable { mutableStateOf(false) }
     var showFilters by remember { mutableStateOf(false) }
-    val activeFilters = remember(state.filters) { activeFilterCount(state.filters) }
 
-    when {
-        state.loading && state.feed == null -> Column(Modifier.fillMaxSize()) {
-            CompactTopBar("Fırsatlar")
-            DealsSkeleton()
-        }
-        state.error != null && state.feed == null -> Column(Modifier.fillMaxSize()) {
-            CompactTopBar("Fırsatlar")
-            FeedErrorState(state.error, onRetry = viewModel::refresh)
-        }
-        else -> Column(Modifier.fillMaxSize()) {
-            CompactTopBar(
-                title = "Fırsatlar",
-                subtitle = "${state.feed?.stats?.dealCount ?: 0} fırsat · ${state.feed?.stats?.verifiedCount ?: 0} doğrulanmış",
+    Scaffold(
+        modifier = Modifier.fillMaxSize().nestedScroll(scrollBehavior.nestedScrollConnection),
+        containerColor = MaterialTheme.colorScheme.background,
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
+        topBar = {
+            LargeTopAppBar(
+                title = {
+                    Column {
+                        Text(
+                            "Fırsatlar",
+                            style = MaterialTheme.typography.headlineSmall,
+                            fontWeight = FontWeight.Bold,
+                        )
+                        Text(
+                            "${state.feed?.stats?.dealCount ?: 0} fırsat · " +
+                                "${state.feed?.stats?.verifiedCount ?: 0} doğrulanmış",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                },
                 actions = {
                     IconButton(
                         onClick = {
                             searchOpen = !searchOpen
-                            if (!searchOpen) viewModel.updateFilters { it.copy(query = "") }
+                            if (!searchOpen) onFiltersChange(state.filters.copy(query = ""))
                         },
                     ) {
                         Icon(
@@ -109,49 +127,87 @@ fun DealsScreen(
                         )
                     }
                 },
+                scrollBehavior = scrollBehavior,
+                colors = TopAppBarDefaults.largeTopAppBarColors(
+                    containerColor = MaterialTheme.colorScheme.background,
+                    scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer,
+                ),
             )
-            AnimatedVisibility(
-                visible = searchOpen,
-                enter = expandVertically() + fadeIn(),
-                exit = shrinkVertically() + fadeOut(),
+        },
+    ) { inner ->
+        when {
+            state.loading && state.feed == null -> Column(
+                Modifier.fillMaxSize().padding(inner),
             ) {
-                SearchField(
-                    query = state.filters.query,
-                    onQueryChange = { value -> viewModel.updateFilters { it.copy(query = value) } },
-                )
+                DealsSkeleton()
             }
-            FilterBar(
-                state = state,
-                viewModel = viewModel,
-                activeFilters = activeFilters,
-                onOpenFilters = { showFilters = true },
-                onClearFilters = {
-                    viewModel.updateFilters {
-                        it.copy(source = "all", onlyVerified = false, minDiscount = 0.0, sort = SortOption.RECOMMENDED)
-                    }
-                },
-            )
-            PullToRefreshBox(
-                isRefreshing = state.refreshing,
-                onRefresh = viewModel::refresh,
-                modifier = Modifier.fillMaxSize(),
+            state.error != null && state.feed == null -> Box(
+                Modifier.fillMaxSize().padding(inner),
+                contentAlignment = Alignment.Center,
             ) {
-                DealsList(state, viewModel, watchedKeys, onDealClick)
+                FeedErrorState(state.error, onRetry = onRefresh)
+            }
+            else -> Column(Modifier.fillMaxSize().padding(inner).imePadding()) {
+                AnimatedVisibility(
+                    visible = searchOpen,
+                    enter = expandVertically() + fadeIn(),
+                    exit = shrinkVertically() + fadeOut(),
+                ) {
+                    SearchField(
+                        query = state.filters.query,
+                        onQueryChange = { value -> onFiltersChange(state.filters.copy(query = value)) },
+                    )
+                }
+                FilterBar(
+                    state = state,
+                    onCategoryChange = { id -> onFiltersChange(state.filters.copy(category = id)) },
+                    onOpenFilters = { showFilters = true },
+                    onClearFilters = {
+                        onFiltersChange(
+                            state.filters.copy(
+                                source = "all",
+                                onlyVerified = false,
+                                minDiscount = 0.0,
+                                sort = SortOption.RECOMMENDED,
+                            ),
+                        )
+                    },
+                )
+                PullToRefreshBox(
+                    isRefreshing = state.refreshing,
+                    onRefresh = onRefresh,
+                    modifier = Modifier.fillMaxSize(),
+                ) {
+                    DealsList(
+                        state = state,
+                        watchedKeys = watchedKeys,
+                        onToggleWatch = onToggleWatch,
+                        onDealClick = onDealClick,
+                        onClearFilters = {
+                            onFiltersChange(Filters(category = state.filters.category))
+                        },
+                    )
+                }
             }
         }
     }
 
     if (showFilters) {
-        FilterSheet(state, viewModel, onDismiss = { showFilters = false })
+        FilterSheet(
+            state = state,
+            onFiltersChange = onFiltersChange,
+            onDismiss = { showFilters = false },
+        )
     }
 }
 
 @Composable
 private fun DealsList(
     state: FeedScreenState,
-    viewModel: FeedViewModel,
     watchedKeys: Set<String>,
+    onToggleWatch: (DealDto) -> Unit,
     onDealClick: (DealDto) -> Unit,
+    onClearFilters: () -> Unit,
 ) {
     var page by rememberSaveable(state.filters) { mutableIntStateOf(1) }
     val visibleDeals = state.deals.take(page * PAGE_SIZE)
@@ -174,15 +230,13 @@ private fun DealsList(
             item(key = "error-banner") { InlineError(message) }
         }
         if (state.deals.isEmpty()) {
-            item(key = "empty") {
-                EmptyResults(onClearFilters = { viewModel.updateFilters { Filters(category = it.category) } })
-            }
+            item(key = "empty") { EmptyResults(onClearFilters = onClearFilters) }
         }
         items(visibleDeals, key = { it.key }) { deal ->
             DealCard(
                 deal = deal,
                 isWatched = deal.key in watchedKeys,
-                onToggleWatch = { viewModel.toggleWatch(deal) },
+                onToggleWatch = { onToggleWatch(deal) },
                 onClick = { onDealClick(deal) },
                 modifier = Modifier.animateItem(),
             )
@@ -237,7 +291,7 @@ private fun FeaturedRow(deals: List<DealDto>, onDealClick: (DealDto) -> Unit) {
 @Composable
 private fun SearchField(query: String, onQueryChange: (String) -> Unit) {
     val focusRequester = remember { FocusRequester() }
-    androidx.compose.runtime.LaunchedEffect(Unit) { focusRequester.requestFocus() }
+    LaunchedEffect(Unit) { focusRequester.requestFocus() }
     OutlinedTextField(
         value = query,
         onValueChange = onQueryChange,
@@ -262,11 +316,11 @@ private fun SearchField(query: String, onQueryChange: (String) -> Unit) {
 @Composable
 private fun FilterBar(
     state: FeedScreenState,
-    viewModel: FeedViewModel,
-    activeFilters: Int,
+    onCategoryChange: (String) -> Unit,
     onOpenFilters: () -> Unit,
     onClearFilters: () -> Unit,
 ) {
+    val activeFilters = activeFilterCount(state.filters)
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -275,7 +329,7 @@ private fun FilterBar(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        CategoryDropdown(state, viewModel)
+        CategoryDropdown(state = state, onCategoryChange = onCategoryChange)
         AssistChip(
             onClick = onOpenFilters,
             label = { Text("Filtreler") },
@@ -301,8 +355,16 @@ private fun FilterBar(
                 }
             },
             colors = AssistChipDefaults.assistChipColors(
-                containerColor = if (activeFilters > 0) MaterialTheme.colorScheme.primaryContainer else Color.Transparent,
-                labelColor = if (activeFilters > 0) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface,
+                containerColor = if (activeFilters > 0) {
+                    MaterialTheme.colorScheme.primaryContainer
+                } else {
+                    Color.Transparent
+                },
+                labelColor = if (activeFilters > 0) {
+                    MaterialTheme.colorScheme.onPrimaryContainer
+                } else {
+                    MaterialTheme.colorScheme.onSurface
+                },
             ),
         )
         if (activeFilters > 0) {
@@ -314,7 +376,7 @@ private fun FilterBar(
 }
 
 @Composable
-private fun CategoryDropdown(state: FeedScreenState, viewModel: FeedViewModel) {
+private fun CategoryDropdown(state: FeedScreenState, onCategoryChange: (String) -> Unit) {
     var expanded by remember { mutableStateOf(false) }
     val current = state.availableCategories.firstOrNull { it.id == state.filters.category } ?: DealCategory.ALL
 
@@ -347,7 +409,7 @@ private fun CategoryDropdown(state: FeedScreenState, viewModel: FeedViewModel) {
                     },
                     onClick = {
                         expanded = false
-                        viewModel.updateFilters { it.copy(category = category.id) }
+                        onCategoryChange(category.id)
                     },
                 )
             }
@@ -403,14 +465,22 @@ private fun EmptyResults(onClearFilters: () -> Unit) {
         modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 40.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Icon(
-            Icons.Rounded.FilterAltOff,
-            contentDescription = null,
-            tint = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.size(48.dp),
-        )
-        Spacer(Modifier.height(10.dp))
-        Text("Bu filtrelerle fırsat bulunamadı", style = MaterialTheme.typography.titleSmall)
+        Box(
+            modifier = Modifier
+                .size(72.dp)
+                .clip(RoundedCornerShape(24.dp))
+                .background(MaterialTheme.colorScheme.surfaceContainerHigh),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(
+                Icons.Rounded.FilterAltOff,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(32.dp),
+            )
+        }
+        Spacer(Modifier.height(12.dp))
+        Text("Bu filtrelerle fırsat bulunamadı", style = MaterialTheme.typography.titleMedium)
         Spacer(Modifier.height(4.dp))
         Text(
             "Arama terimini değiştir ya da filtreleri sıfırla.",
@@ -424,31 +494,40 @@ private fun EmptyResults(onClearFilters: () -> Unit) {
 
 @Composable
 private fun FeedErrorState(message: String, onRetry: () -> Unit) {
-    Box(Modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(
+        modifier = Modifier.padding(24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Box(
+            modifier = Modifier
+                .size(72.dp)
+                .clip(RoundedCornerShape(24.dp))
+                .background(MaterialTheme.colorScheme.surfaceContainerHigh),
+            contentAlignment = Alignment.Center,
+        ) {
             Icon(
                 Icons.Rounded.CloudOff,
                 contentDescription = null,
                 tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.size(52.dp),
+                modifier = Modifier.size(32.dp),
             )
-            Spacer(Modifier.height(12.dp))
-            Text("Feed yüklenemedi", style = MaterialTheme.typography.titleMedium)
-            Spacer(Modifier.height(4.dp))
-            Text(
-                "İnternet bağlantını kontrol edip yeniden dene.",
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            Spacer(Modifier.height(2.dp))
-            Text(
-                message,
-                style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            Spacer(Modifier.height(16.dp))
-            Button(onClick = onRetry) { Text("Tekrar dene") }
         }
+        Spacer(Modifier.height(12.dp))
+        Text("Feed yüklenemedi", style = MaterialTheme.typography.titleMedium)
+        Spacer(Modifier.height(4.dp))
+        Text(
+            "İnternet bağlantını kontrol edip yeniden dene.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.height(2.dp))
+        Text(
+            message,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.height(16.dp))
+        Button(onClick = onRetry) { Text("Tekrar dene") }
     }
 }
 
@@ -456,7 +535,7 @@ private fun FeedErrorState(message: String, onRetry: () -> Unit) {
 @Composable
 private fun FilterSheet(
     state: FeedScreenState,
-    viewModel: FeedViewModel,
+    onFiltersChange: (Filters) -> Unit,
     onDismiss: () -> Unit,
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
@@ -474,9 +553,14 @@ private fun FilterSheet(
                 Spacer(Modifier.weight(1f))
                 TextButton(
                     onClick = {
-                        viewModel.updateFilters {
-                            it.copy(source = "all", onlyVerified = false, minDiscount = 0.0, sort = SortOption.RECOMMENDED)
-                        }
+                        onFiltersChange(
+                            filters.copy(
+                                source = "all",
+                                onlyVerified = false,
+                                minDiscount = 0.0,
+                                sort = SortOption.RECOMMENDED,
+                            ),
+                        )
                     },
                 ) {
                     Text("Sıfırla")
@@ -488,7 +572,7 @@ private fun FilterSheet(
                 SortOption.entries.forEach { option ->
                     FilterChip(
                         selected = filters.sort == option,
-                        onClick = { viewModel.updateFilters { it.copy(sort = option) } },
+                        onClick = { onFiltersChange(filters.copy(sort = option)) },
                         label = { Text(option.label) },
                     )
                 }
@@ -499,7 +583,7 @@ private fun FilterSheet(
                 listOf(0.0, 10.0, 20.0, 30.0, 40.0).forEach { threshold ->
                     FilterChip(
                         selected = filters.minDiscount == threshold,
-                        onClick = { viewModel.updateFilters { it.copy(minDiscount = threshold) } },
+                        onClick = { onFiltersChange(filters.copy(minDiscount = threshold)) },
                         label = { Text(if (threshold == 0.0) "Tümü" else "%${threshold.toInt()}+") },
                     )
                 }
@@ -509,13 +593,13 @@ private fun FilterSheet(
             ChipRow {
                 FilterChip(
                     selected = filters.source == "all",
-                    onClick = { viewModel.updateFilters { it.copy(source = "all") } },
+                    onClick = { onFiltersChange(filters.copy(source = "all")) },
                     label = { Text("Tümü") },
                 )
                 state.feed?.sources.orEmpty().forEach { source ->
                     FilterChip(
                         selected = filters.source == source,
-                        onClick = { viewModel.updateFilters { it.copy(source = source) } },
+                        onClick = { onFiltersChange(filters.copy(source = source)) },
                         label = { Text(sourceLabel(source)) },
                     )
                 }
@@ -537,7 +621,7 @@ private fun FilterSheet(
                 Spacer(Modifier.width(12.dp))
                 Switch(
                     checked = filters.onlyVerified,
-                    onCheckedChange = { checked -> viewModel.updateFilters { it.copy(onlyVerified = checked) } },
+                    onCheckedChange = { checked -> onFiltersChange(filters.copy(onlyVerified = checked)) },
                 )
             }
 

@@ -18,12 +18,13 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             val themeMode by AppSettings.themeMode.collectAsStateWithLifecycle()
+            val dynamicColor by AppSettings.dynamicColor.collectAsStateWithLifecycle()
             val darkTheme = when (themeMode) {
                 ThemeMode.LIGHT -> false
                 ThemeMode.DARK -> true
                 ThemeMode.SYSTEM -> isSystemInDarkTheme()
             }
-            FinderApiTheme(darkTheme = darkTheme) {
+            FinderApiTheme(darkTheme = darkTheme, dynamicColor = dynamicColor) {
                 FinderApp()
             }
         }

@@ -26,6 +26,9 @@ object AppSettings {
     private val _notifications = MutableStateFlow(true)
     val notifications: StateFlow<Boolean> = _notifications
 
+    private val _dynamicColor = MutableStateFlow(false)
+    val dynamicColor: StateFlow<Boolean> = _dynamicColor
+
     private val _lastSyncAt = MutableStateFlow(0L)
     val lastSyncAt: StateFlow<Long> = _lastSyncAt
 
@@ -33,6 +36,7 @@ object AppSettings {
         prefs = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
         _themeMode.value = ThemeMode.from(prefs.getString("theme", null))
         _notifications.value = prefs.getBoolean("notifications", true)
+        _dynamicColor.value = prefs.getBoolean("dynamic_color", false)
         _lastSyncAt.value = prefs.getLong("last_sync", 0L)
     }
 
@@ -44,6 +48,11 @@ object AppSettings {
     fun setNotifications(enabled: Boolean) {
         _notifications.value = enabled
         prefs.edit().putBoolean("notifications", enabled).apply()
+    }
+
+    fun setDynamicColor(enabled: Boolean) {
+        _dynamicColor.value = enabled
+        prefs.edit().putBoolean("dynamic_color", enabled).apply()
     }
 
     fun setLastSyncAt(value: Long) {
