@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV00006AC603",
+  "name": "Kumtel Beyaz Xl Digital Fastfryer 5.5 lt Kapasiteli Yağsız Fritöz Otomatik Kapanma Özelliği ile Haf-02",
+  "url": "https://www.hepsiburada.com/kumtel-beyaz-xl-digital-fastfryer-yagsiz-fritoz-airfryer-haf-02-pm-HBC00006AC602",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 2899.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 2899.0,
+      "old_price": 3209.0,
+      "discount_pct": 9.7,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2899.0,
+    "all_time_high": 2899.0,
+    "avg_price": 2899.0,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

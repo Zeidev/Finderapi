@@ -1,0 +1,42 @@
+{
+  "source": "trendyol",
+  "id": "844048329",
+  "name": "Mirage Edp Kadın Parfüm 50ml | Çiçeksi -Odunsu- Kremsi | Portakal Çiçeği, Sümbülteber, Vanilya, Misk",
+  "url": "https://www.trendyol.com/illusione/mirage-edp-kadin-parfum-50ml-ciceksi-odunsu-kremsi-portakal-cicegi-sumbulteber-vanilya-misk-p-844048329?boutiqueId=61&merchantId=1194094",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 549.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 549.0,
+      "old_price": 1199.0,
+      "discount_pct": 54.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 54.2,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 549.0,
+    "all_time_high": 549.0,
+    "avg_price": 549.0,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 54.2,
+    "max_discount_pct": 54.2,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

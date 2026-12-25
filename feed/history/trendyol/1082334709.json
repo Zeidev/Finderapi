@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "1082334709",
+  "name": "Goddess EDP 30 ml Kadın Parfüm",
+  "url": "https://www.trendyol.com/burberry/goddess-edp-30-ml-kadin-parfum-p-1082334709?boutiqueId=61&merchantId=1202470",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 2864.4
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 2864.4,
+      "old_price": 4092.0,
+      "discount_pct": 30.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2864.4,
+    "all_time_high": 2864.4,
+    "avg_price": 2864.4,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1243696309",
+  "name": "600 W Çok Fonksiyonlu Elektrikli Tencere ve Buharlı Pişirici 18 cm 3 Parça Krem",
+  "url": "https://www.trendyol.com/vayomy/600-w-cok-fonksiyonlu-elektrikli-tencere-ve-buharli-pisirici-18-cm-3-parca-krem-p-1243696309?boutiqueId=61&merchantId=433925",
+  "history": [
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 889.91,
+      "old_price": 999.9,
+      "discount_pct": 11.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 889.91,
+    "all_time_high": 889.91,
+    "avg_price": 889.91,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

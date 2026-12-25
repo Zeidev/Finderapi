@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "1257133494",
+  "name": "WiFi Destekli Retro Oyun Konsolu R36S PLUS 15.000+ Konsol Oyunu Yeni Nesil El Atarisi Hd Ekran YouTube, Video ve Müzik Oynatıcı J50",
+  "url": "https://www.trendyol.com/ketenofficial/wifi-destekli-retro-oyun-konsolu-r36s-plus-15-000-konsol-oyunu-yeni-nesil-el-atarisi-hd-ekran-youtube-video-ve-muzik-oynatici-j50-p-1257133494?boutiqueId=61&merchantId=350822",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 2420.66
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 2420.66,
+      "old_price": 2899.0,
+      "discount_pct": 16.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 16.5,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2420.66,
+    "all_time_high": 2420.66,
+    "avg_price": 2420.66,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 16.5,
+    "max_discount_pct": 16.5,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

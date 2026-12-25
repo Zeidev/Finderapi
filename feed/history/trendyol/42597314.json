@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "42597314",
+  "name": "Her EDP 30 ml Kadın Parfüm",
+  "url": "https://www.trendyol.com/burberry/her-edp-30-ml-kadin-parfum-p-42597314?boutiqueId=61&merchantId=1202470",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 2678.2
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 2678.2,
+      "old_price": 3826.0,
+      "discount_pct": 30.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2678.2,
+    "all_time_high": 2678.2,
+    "avg_price": 2678.2,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

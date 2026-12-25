@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "685744930",
+  "name": "Beyaz 1. Nesil Pro A Kalite Uyumlu Tüm Telefonlar Ile Uyumlu Bluetooth 5.0 Kulaklık",
+  "url": "https://www.trendyol.com/ocado/beyaz-1-nesil-pro-a-kalite-uyumlu-tum-telefonlar-ile-uyumlu-bluetooth-5-0-kulaklik-p-685744930?boutiqueId=61&merchantId=535008",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 503.86
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 503.86,
+      "old_price": 559.85,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 503.86,
+    "all_time_high": 503.86,
+    "avg_price": 503.86,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

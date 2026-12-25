@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV0000IP25YW",
+  "name": "Parfois Kadın Dış Cepli Teknik Kumaş Görünümlü Shopper Çanta",
+  "url": "https://www.hepsiburada.com/parfois-kadin-dis-cepli-teknik-kumas-gorunumlu-shopper-canta-p-HBCV0000IP25YW",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 1499.99
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1499.99,
+      "old_price": 2039.99,
+      "discount_pct": 26.5,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1499.99,
+    "all_time_high": 1499.99,
+    "avg_price": 1499.99,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

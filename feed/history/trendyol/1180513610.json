@@ -1,0 +1,43 @@
+{
+  "source": "trendyol",
+  "id": "1180513610",
+  "name": "Kadın Haki Düğüm Detaylı Kapaklı Çapraz Çanta Günlük Omuz Çantası",
+  "url": "https://www.trendyol.com/purpleart/kadin-haki-dugum-detayli-kapakli-capraz-canta-gunluk-omuz-cantasi-p-1180513610?boutiqueId=61&merchantId=512256",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 199.9
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 199.9,
+      "old_price": 599.9,
+      "discount_pct": 66.7,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 66.7,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 199.9,
+    "all_time_high": 199.9,
+    "avg_price": 199.9,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 66.7,
+    "max_discount_pct": 66.7,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

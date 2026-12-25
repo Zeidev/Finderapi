@@ -1,0 +1,45 @@
+{
+  "source": "trendyol",
+  "id": "241934948",
+  "name": "Retro Mini Oyun Konsolu Çift Kablolu Kollu AV TV Bağlantılı Nostaljik Oyun Seti",
+  "url": "https://www.trendyol.com/yues/retro-mini-oyun-konsolu-cift-kablolu-kollu-av-tv-baglantili-nostaljik-oyun-seti-p-241934948?boutiqueId=61&merchantId=558316",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 690.12
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 690.12,
+      "old_price": 835.05,
+      "discount_pct": 17.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 17.4,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 690.12,
+    "all_time_high": 690.12,
+    "avg_price": 690.12,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 17.4,
+    "max_discount_pct": 17.4,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

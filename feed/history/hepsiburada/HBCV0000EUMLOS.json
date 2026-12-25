@@ -1,0 +1,28 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV0000EUMLOS",
+  "name": "Roborock S9 Akıllı Robot Süpürge 13.000 pa - Beyaz",
+  "url": "https://www.hepsiburada.com/roborock-s9-akilli-robot-supurge-13-000-pa-beyaz-p-HBCV0000EUMLOS",
+  "history": [
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 14719.08,
+      "old_price": 16559.08,
+      "discount_pct": 11.1,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 14719.08,
+    "all_time_high": 14719.08,
+    "avg_price": 14719.08,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

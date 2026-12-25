@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV0000AQID08",
+  "name": "Xiaomi  A Pro 65 2026 - 4K Ultra HD Google Smart Uydu Alıcılı QLED TV",
+  "url": "https://www.hepsiburada.com/xiaomi-a-pro-65-2026-4k-ultra-hd-google-smart-uydu-alicili-qled-tv-p-HBCV0000AQID08",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 35499.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 35499.0,
+      "old_price": 42999.0,
+      "discount_pct": 17.4,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 35499.0,
+    "all_time_high": 35499.0,
+    "avg_price": 35499.0,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

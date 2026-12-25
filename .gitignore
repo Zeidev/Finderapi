@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Yerel ajan kopyası (skills symlink)
+.claude/

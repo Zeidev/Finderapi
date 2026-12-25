@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "861341144",
+  "name": "KADIN AYAKKABI U9060WHT",
+  "url": "https://www.trendyol.com/new-balance/kadin-ayakkabi-u9060wht-p-861341144?boutiqueId=61&merchantId=474",
+  "history": [
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 10799.1,
+      "old_price": 11999.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 10799.1,
+    "all_time_high": 10799.1,
+    "avg_price": 10799.1,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

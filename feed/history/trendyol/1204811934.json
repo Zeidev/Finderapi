@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "1204811934",
+  "name": "Kablosuz Çift Kollu Oyun Konsolu 30.000 Oyunlu Retro 4K HDMI uyumlu 53 Emülatörlü 1080P Görüntü 2.4G Gaming Atari",
+  "url": "https://www.trendyol.com/teknodrone/kablosuz-cift-kollu-oyun-konsolu-30-000-oyunlu-retro-4k-hdmi-uyumlu-53-emulatorlu-1080p-goruntu-2-4g-gaming-atari-p-1204811934?boutiqueId=61&merchantId=136965",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 2869.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 2869.0,
+      "old_price": 3187.78,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2869.0,
+    "all_time_high": 2869.0,
+    "avg_price": 2869.0,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

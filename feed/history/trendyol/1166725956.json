@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "1166725956",
+  "name": "Bound EDP Kadın Parfüm 50 ml | Oryantal, Gurme | Armut, Kahve, Yasemin, Vanilya, Paçuli",
+  "url": "https://www.trendyol.com/potion-alchemist/bound-edp-kadin-parfum-50-ml-oryantal-gurme-armut-kahve-yasemin-vanilya-paculi-p-1166725956?boutiqueId=61&merchantId=1133557",
+  "history": [
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 524.1,
+      "old_price": 639.99,
+      "discount_pct": 18.1,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.1,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 524.1,
+    "all_time_high": 524.1,
+    "avg_price": 524.1,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.1,
+    "max_discount_pct": 18.1,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "trendyol",
+  "id": "886435401",
+  "name": "Aphrodisiac Etkili Crystal Exrait Kadın Parfüm 60 ml",
+  "url": "https://www.trendyol.com/le-cardes/aphrodisiac-etkili-crystal-exrait-kadin-parfum-60-ml-p-886435401?boutiqueId=61&merchantId=1146336",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 1214.87
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1214.87,
+      "old_price": 1432.0,
+      "discount_pct": 15.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.2,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1214.87,
+    "all_time_high": 1214.87,
+    "avg_price": 1214.87,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.2,
+    "max_discount_pct": 15.2,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

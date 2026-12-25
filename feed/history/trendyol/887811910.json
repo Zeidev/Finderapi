@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "887811910",
+  "name": "Air2 Pro Anc Ios Android Uyumlu Kablosuz Bluetooth Kulaklık Şeffaf Kılıf Hediyeli",
+  "url": "https://www.trendyol.com/smartest/air2-pro-anc-ios-android-uyumlu-kablosuz-bluetooth-kulaklik-seffaf-kilif-hediyeli-p-887811910?boutiqueId=61&merchantId=758162",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 850.41
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 850.41,
+      "old_price": 944.9,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 850.41,
+    "all_time_high": 850.41,
+    "avg_price": 850.41,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

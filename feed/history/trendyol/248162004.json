@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "248162004",
+  "name": "2210 Kablosuz Bluetooth Kulak Üstü Kulaklık | Mikrofonlu | Ayarlanabilir Kafa Bandı | AUX",
+  "url": "https://www.trendyol.com/piranha/2210-kablosuz-bluetooth-kulak-ustu-kulaklik-mikrofonlu-ayarlanabilir-kafa-bandi-aux-p-248162004?boutiqueId=61&merchantId=4354",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 463.36
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 463.36,
+      "old_price": 712.86,
+      "discount_pct": 35.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 463.36,
+    "all_time_high": 463.36,
+    "avg_price": 463.36,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

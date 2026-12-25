@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "1205960387",
+  "name": "Oversize Kürk Detaylı Düğmeli Gabardin Mont",
+  "url": "https://www.trendyol.com/defacto/oversize-kurk-detayli-dugmeli-gabardin-mont-p-1205960387?boutiqueId=61&merchantId=1082219",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 2559.19
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 2559.19,
+      "old_price": 3198.99,
+      "discount_pct": 20.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2559.19,
+    "all_time_high": 2559.19,
+    "avg_price": 2559.19,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

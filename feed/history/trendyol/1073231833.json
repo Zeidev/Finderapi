@@ -1,0 +1,42 @@
+{
+  "source": "trendyol",
+  "id": "1073231833",
+  "name": "Beyaz Siyah Unisex Kadın Erkek Şeritli Rahat Taban Günlük Sneaker Spor Ayakkabı",
+  "url": "https://www.trendyol.com/eformoda-by-emre-yilmaz/beyaz-siyah-unisex-kadin-erkek-seritli-rahat-taban-gunluk-sneaker-spor-ayakkabi-p-1073231833?boutiqueId=61&merchantId=386917",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 349.99
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 349.99,
+      "old_price": 429.78,
+      "discount_pct": 18.6,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.6,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 349.99,
+    "all_time_high": 349.99,
+    "avg_price": 349.99,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.6,
+    "max_discount_pct": 18.6,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

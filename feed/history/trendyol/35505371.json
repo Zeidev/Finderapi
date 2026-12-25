@@ -1,0 +1,43 @@
+{
+  "source": "trendyol",
+  "id": "35505371",
+  "name": "Idole Le Parfum EDP 25 ml Kadın Parfüm 3614272639638",
+  "url": "https://www.trendyol.com/lancome/idole-le-parfum-edp-25-ml-kadin-parfum-3614272639638-p-35505371?boutiqueId=61&merchantId=210033",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 2827.5
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 2827.5,
+      "old_price": 4350.0,
+      "discount_pct": 35.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 35.0,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2827.5,
+    "all_time_high": 2827.5,
+    "avg_price": 2827.5,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 35.0,
+    "max_discount_pct": 35.0,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

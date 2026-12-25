@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV00005B5MP0",
+  "name": "Philips 5000 Serisi Türk Kahvesi Makinesi, Közde Türk Kahvesi Pişirme Fonksiyonu, Kullanımı Kolay Dokunmatik Tuşlar, HDA150/61",
+  "url": "https://www.hepsiburada.com/philips-5000-serisi-turk-kahvesi-makinesi-kozde-turk-kahvesi-pisirme-fonksiyonu-kullanimi-kolay-dokunmatik-tuslar-hda150-61-p-HBCV00005B5MP0",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 1865.47
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1865.47,
+      "old_price": 2069.1,
+      "discount_pct": 9.8,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1865.47,
+    "all_time_high": 1865.47,
+    "avg_price": 1865.47,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

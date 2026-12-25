@@ -1,0 +1,42 @@
+{
+  "source": "trendyol",
+  "id": "69776473",
+  "name": "La Vie Est Belle Edp 15 ml Kadın Parfüm 3614273088657",
+  "url": "https://www.trendyol.com/lancome/la-vie-est-belle-edp-15-ml-kadin-parfum-3614273088657-p-69776473?boutiqueId=61&merchantId=210033",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 1680.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1680.0,
+      "old_price": 2400.0,
+      "discount_pct": 30.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 30.0,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1680.0,
+    "all_time_high": 1680.0,
+    "avg_price": 1680.0,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 30.0,
+    "max_discount_pct": 30.0,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

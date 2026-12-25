@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "882087684",
+  "name": "Acı Kahve Yün Karışımlı Premium Blend Kaban",
+  "url": "https://www.trendyol.com/esrahelvaci/aci-kahve-yun-karisimli-premium-blend-kaban-p-882087684?boutiqueId=61&merchantId=267844",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 4275.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 4275.0,
+      "old_price": 4750.0,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 4275.0,
+    "all_time_high": 4275.0,
+    "avg_price": 4275.0,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

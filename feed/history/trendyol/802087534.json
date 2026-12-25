@@ -1,0 +1,42 @@
+{
+  "source": "trendyol",
+  "id": "802087534",
+  "name": "Comme une Evidence EDP- Comme Une Evidence- Kadın Parfüm-50ml",
+  "url": "https://www.trendyol.com/yves-rocher/comme-une-evidence-edp-comme-une-evidence-kadin-parfum-50ml-p-802087534?boutiqueId=61&merchantId=107109",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 1497.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1497.0,
+      "old_price": 1871.25,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1497.0,
+    "all_time_high": 1497.0,
+    "avg_price": 1497.0,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV0000P0EYQU",
+  "name": "Acer ANV15-52 Intel Core i7-13620H 16GB DDR4 1TB M.2 SSD RTX5060-8GB 75W 15.6\" FreeDos NH.QZ8EY.003",
+  "url": "https://www.hepsiburada.com/acer-anv15-52-intel-core-i7-13620h-16gb-ddr5-512gb-ssd-rtx5060-8gb-75w-15-6-freedos-nh-qz8ey-003-pm-HBC0000P0EYQK",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 71883.86
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 71883.86,
+      "old_price": 79560.0,
+      "discount_pct": 9.6,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 71883.86,
+    "all_time_high": 71883.86,
+    "avg_price": 71883.86,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "948863385",
+  "name": "R36s Oyun Konsolu Güncel El Atarisi 15.000 Oyun Hd Ekran Retro Oyunlar",
+  "url": "https://www.trendyol.com/omaze/r36s-oyun-konsolu-guncel-el-atarisi-15-000-oyun-hd-ekran-retro-oyunlar-p-948863385?boutiqueId=61&merchantId=136965",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 1939.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1939.0,
+      "old_price": 2154.44,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1939.0,
+    "all_time_high": 1939.0,
+    "avg_price": 1939.0,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

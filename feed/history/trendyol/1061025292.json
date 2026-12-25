@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1061025292",
+  "name": "Electro Pro 2 Hava Basınçlı Tansiyon NFC Sesli Görüşme EKG Türkçe Akıllı Saat",
+  "url": "https://www.trendyol.com/spovan/electro-pro-2-hava-basincli-tansiyon-nfc-sesli-gorusme-ekg-turkce-akilli-saat-p-1061025292?boutiqueId=61&merchantId=108128",
+  "history": [
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 16105.68,
+      "old_price": 17895.2,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 16105.68,
+    "all_time_high": 16105.68,
+    "avg_price": 16105.68,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

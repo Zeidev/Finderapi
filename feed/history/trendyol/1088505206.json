@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "1088505206",
+  "name": "Kadın Süet Kahve Halka Charm Detaylı Fermuarlı Omuz Çantası En42 Boy27 Sofia",
+  "url": "https://www.trendyol.com/nothing/kadin-suet-kahve-halka-charm-detayli-fermuarli-omuz-cantasi-en42-boy27-sofia-p-1088505206?boutiqueId=61&merchantId=212074",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 479.2
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 479.2,
+      "old_price": 599.0,
+      "discount_pct": 20.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 479.2,
+    "all_time_high": 479.2,
+    "avg_price": 479.2,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV0000700VER",
+  "name": "Apple Airpods 4. Nesil Aktif Gürültü Önleme Özellikli (MXP93TU/A)",
+  "url": "https://www.hepsiburada.com/apple-airpods-4-nesil-aktif-gurultu-onleme-ozellikli-mxp93tu-a-pm-HBC0000700VEQ",
+  "history": [
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 8193.15,
+      "old_price": 8964.27,
+      "discount_pct": 8.6,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 8193.15,
+    "all_time_high": 8193.15,
+    "avg_price": 8193.15,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

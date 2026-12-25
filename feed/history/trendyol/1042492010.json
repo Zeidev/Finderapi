@@ -1,0 +1,43 @@
+{
+  "source": "trendyol",
+  "id": "1042492010",
+  "name": "TV A Pro 75 2026 - 75\" 190 4K Ultra HD QLED Google Smart 120Hz Game Boost Uydu Alıcılı TV",
+  "url": "https://www.trendyol.com/xiaomi/tv-a-pro-75-2026-75-190-4k-ultra-hd-qled-google-smart-120hz-game-boost-uydu-alicili-tv-p-1042492010?boutiqueId=61&merchantId=984136",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 47999.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 47999.0,
+      "old_price": 54999.0,
+      "discount_pct": 12.7,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.7,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 47999.0,
+    "all_time_high": 47999.0,
+    "avg_price": 47999.0,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.7,
+    "max_discount_pct": 12.7,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

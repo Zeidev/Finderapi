@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "367073992",
+  "name": "Kadın Siyah Shopper Çanta 217",
+  "url": "https://www.trendyol.com/housebags/kadin-siyah-shopper-canta-217-p-367073992?boutiqueId=61&merchantId=4628",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 494.99
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 494.99,
+      "old_price": 659.99,
+      "discount_pct": 25.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 25.0,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 494.99,
+    "all_time_high": 494.99,
+    "avg_price": 494.99,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 25.0,
+    "max_discount_pct": 25.0,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

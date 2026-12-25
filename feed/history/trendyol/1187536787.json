@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1187536787",
+  "name": "Pad X9b Max 2.9Ghz 4GB 128GB 13''Android Tablet Gri",
+  "url": "https://www.trendyol.com/honor/pad-x9b-max-2-9ghz-4gb-128gb-13-android-tablet-gri-p-1187536787?boutiqueId=61&merchantId=107638",
+  "history": [
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 10819.0,
+      "old_price": 12799.0,
+      "discount_pct": 15.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.5,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 10819.0,
+    "all_time_high": 10819.0,
+    "avg_price": 10819.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.5,
+    "max_discount_pct": 15.5,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

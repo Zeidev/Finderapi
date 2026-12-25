@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV00006SBLGG",
+  "name": "Teknoloji Gelsin Mini Atari Gameboy Oyun Konsolu Gamebox Kollu Atari 400 Oyun",
+  "url": "https://www.hepsiburada.com/teknoloji-gelsin-mini-atari-gameboy-oyun-konsolu-gamebox-kollu-atari-400-oyun-pm-HBC00006SBLGF",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 503.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 503.0,
+      "old_price": 530.0,
+      "discount_pct": 5.1,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 503.0,
+    "all_time_high": 503.0,
+    "avg_price": 503.0,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

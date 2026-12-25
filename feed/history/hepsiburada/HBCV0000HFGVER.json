@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV0000HFGVER",
+  "name": "Huawei Watch Kids X1 Akıllı Çocuk Saati - Mavi, 3 yıl Garanti, 360° Dönen Çift Kamera, Hd Görüşme, Hassas Konum Takibi",
+  "url": "https://www.hepsiburada.com/huawei-watch-kids-x1-akilli-cocuk-saati-mavi-3-yil-garanti-360-donen-cift-kamera-hd-gorusme-hassas-konum-takibi-p-HBCV0000HFGVER",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 12999.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 12999.0,
+      "old_price": 16270.94,
+      "discount_pct": 20.1,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 12999.0,
+    "all_time_high": 12999.0,
+    "avg_price": 12999.0,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

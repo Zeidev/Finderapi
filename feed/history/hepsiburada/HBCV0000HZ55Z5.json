@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV0000HZ55Z5",
+  "name": "Mango Kids Kapüşonlu kapitone anorak",
+  "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ55Z5",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 1099.99
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1099.99,
+      "old_price": 1799.99,
+      "discount_pct": 38.9,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1099.99,
+    "all_time_high": 1099.99,
+    "avg_price": 1099.99,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

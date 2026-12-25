@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBV00000S2ZVI",
+  "name": "Hummel Porter Unisex Günlük Ayakkabı Siyah Düz Bağcıklı  207900-2001",
+  "url": "https://www.hepsiburada.com/hummel-porter-unisex-gunluk-ayakkabi-siyah-duz-bagcikli-207900-2001-p-HBV00000S2ZVI",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 1267.99
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1267.99,
+      "old_price": 1606.99,
+      "discount_pct": 21.1,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1267.99,
+    "all_time_high": 1267.99,
+    "avg_price": 1267.99,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

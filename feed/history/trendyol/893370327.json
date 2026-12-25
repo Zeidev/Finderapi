@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "893370327",
+  "name": "Air 4 Pro ANC Bluetooth Kulaklık Gürültü Engelleyici 4.Nesil K2 Çipli %40 Güçlendirilmiş Batarya",
+  "url": "https://www.trendyol.com/tarcin/air-4-pro-anc-bluetooth-kulaklik-gurultu-engelleyici-4-nesil-k2-cipli-40-guclendirilmis-batarya-p-893370327?boutiqueId=61&merchantId=953397",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 969.3
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 969.3,
+      "old_price": 1077.0,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 969.3,
+    "all_time_high": 969.3,
+    "avg_price": 969.3,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

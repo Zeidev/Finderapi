@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "819066262",
+  "name": "Air Pro 2 Anc Gürültü Engelleyici Bluetooth Kulaklık IOS Android Tüm Telefonlar ile Uyumlu Kulaklık",
+  "url": "https://www.trendyol.com/tarcin/air-pro-2-anc-gurultu-engelleyici-bluetooth-kulaklik-ios-android-tum-telefonlar-ile-uyumlu-kulaklik-p-819066262?boutiqueId=61&merchantId=953397",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 878.4
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 878.4,
+      "old_price": 976.0,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 878.4,
+    "all_time_high": 878.4,
+    "avg_price": 878.4,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

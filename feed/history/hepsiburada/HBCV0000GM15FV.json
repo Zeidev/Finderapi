@@ -1,0 +1,32 @@
+{
+  "source": "hepsiburada",
+  "id": "HBCV0000GM15FV",
+  "name": "Onvo 40VQ80F3FA 40'' 102 Ekran Uydu Alıcılı Full Hd Whaleos QLED TV",
+  "url": "https://www.hepsiburada.com/onvo-40vq80f3fa-40-102-ekran-uydu-alicili-full-hd-whaleos-qled-tv-pm-HBC0000GM15FD",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 10499.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 10499.0,
+      "old_price": 11052.0,
+      "discount_pct": 5.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 10499.0,
+    "all_time_high": 10499.0,
+    "avg_price": 10499.0,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

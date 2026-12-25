@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "1097295356",
+  "name": "Sur La Lande EDP-Pleines Natures-Vegan-30ml",
+  "url": "https://www.trendyol.com/yves-rocher/sur-la-lande-edp-pleines-natures-vegan-30ml-p-1097295356?boutiqueId=61&merchantId=107109",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 1197.0
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 1197.0,
+      "old_price": 1496.25,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1197.0,
+    "all_time_high": 1197.0,
+    "avg_price": 1197.0,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}

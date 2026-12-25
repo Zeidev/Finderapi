@@ -1,0 +1,44 @@
+{
+  "source": "trendyol",
+  "id": "757716475",
+  "name": "KAF-5551 Çok Fonksiyonlu Fırın ve Az Yağlı Pişirici | 15 L & 16 Program & Döner Sistem",
+  "url": "https://www.trendyol.com/kiwi/kaf-5551-cok-fonksiyonlu-firin-ve-az-yagli-pisirici-15-l-16-program-doner-sistem-p-757716475?boutiqueId=61&merchantId=405269",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 5763.99
+    },
+    {
+      "at": "2026-12-25T09:47:40+00:00",
+      "price": 5763.99,
+      "old_price": 6649.05,
+      "discount_pct": 13.3,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T09:47:40+00:00",
+      "ended_at": null,
+      "max_discount_pct": 13.3,
+      "last_seen_at": "2026-12-25T09:47:40+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 5763.99,
+    "all_time_high": 5763.99,
+    "avg_price": 5763.99,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 13.3,
+    "max_discount_pct": 13.3,
+    "last_discount_at": "2026-12-25T09:47:40+00:00"
+  }
+}
