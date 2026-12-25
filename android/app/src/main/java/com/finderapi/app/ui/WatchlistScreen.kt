@@ -20,7 +20,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.BookmarkRemove
 import androidx.compose.material.icons.rounded.NotificationsActive
 import androidx.compose.material.icons.rounded.OpenInNew
-import androidx.compose.material3.ElevatedCard
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -30,8 +31,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -46,55 +45,30 @@ fun WatchlistScreen(
     onOpenUrl: (String) -> Unit,
 ) {
     val droppedCount = watched.count { it.lastPrice < it.watchedPrice }
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(bottom = 28.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp),
-    ) {
-        item(key = "header") { WatchlistHeader(watched.size, droppedCount) }
-        if (watched.isEmpty()) {
-            item(key = "empty") { WatchlistEmpty() }
-        }
-        items(watched, key = { it.key }) { item ->
-            WatchedCard(
-                item = item,
-                onRemove = { onRemove(item.key) },
-                onOpenUrl = { onOpenUrl(item.url) },
-                modifier = Modifier.animateItem(),
-            )
-        }
-    }
-}
-
-@Composable
-private fun WatchlistHeader(count: Int, droppedCount: Int) {
-    val gradient = Brush.linearGradient(
-        colors = listOf(MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.tertiary),
-    )
-    Box(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(bottomStart = 36.dp, bottomEnd = 36.dp))
-            .background(gradient)
-            .padding(start = 20.dp, end = 20.dp, top = 30.dp, bottom = 26.dp),
-    ) {
-        Column {
-            Text(
-                "Takip listesi",
-                style = MaterialTheme.typography.headlineMedium,
-                fontWeight = FontWeight.Bold,
-                color = Color.White,
-            )
-            Spacer(Modifier.height(2.dp))
-            Text(
-                "Fiyatı düşünce bildirim alırsın",
-                style = MaterialTheme.typography.labelMedium,
-                color = Color.White.copy(alpha = 0.85f),
-            )
-            Spacer(Modifier.height(16.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                StatPill("$count", "takip edilen")
-                if (droppedCount > 0) StatPill("$droppedCount", "fiyatı düştü")
+    Column(Modifier.fillMaxSize()) {
+        CompactTopBar(
+            title = "Takip",
+            subtitle = when {
+                watched.isEmpty() -> "Fiyatı düşünce haber verelim"
+                droppedCount > 0 -> "${watched.size} ürün · $droppedCount fiyat düşüşü"
+                else -> "${watched.size} ürün takipte"
+            },
+        )
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(top = 4.dp, bottom = 28.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            if (watched.isEmpty()) {
+                item(key = "empty") { WatchlistEmpty() }
+            }
+            items(watched, key = { it.key }) { item ->
+                WatchedCard(
+                    item = item,
+                    onRemove = { onRemove(item.key) },
+                    onOpenUrl = { onOpenUrl(item.url) },
+                    modifier = Modifier.animateItem(),
+                )
             }
         }
     }
@@ -106,13 +80,21 @@ private fun WatchlistEmpty() {
         modifier = Modifier.fillMaxWidth().padding(horizontal = 32.dp, vertical = 56.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Icon(
-            Icons.Rounded.NotificationsActive,
-            contentDescription = null,
-            tint = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.size(56.dp),
-        )
-        Spacer(Modifier.height(12.dp))
+        Box(
+            modifier = Modifier
+                .size(72.dp)
+                .clip(RoundedCornerShape(24.dp))
+                .background(MaterialTheme.colorScheme.primaryContainer),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(
+                Icons.Rounded.NotificationsActive,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                modifier = Modifier.size(34.dp),
+            )
+        }
+        Spacer(Modifier.height(14.dp))
         Text("Henüz takip ettiğin ürün yok", style = MaterialTheme.typography.titleMedium)
         Spacer(Modifier.height(4.dp))
         Text(
@@ -131,17 +113,19 @@ private fun WatchedCard(
     modifier: Modifier = Modifier,
 ) {
     val dropped = item.lastPrice < item.watchedPrice
-    ElevatedCard(
+    Card(
         onClick = onOpenUrl,
         shape = RoundedCornerShape(26.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        elevation = CardDefaults.cardElevation(defaultElevation = 0.dp, pressedElevation = 3.dp),
         modifier = modifier.fillMaxWidth().padding(horizontal = 16.dp),
     ) {
         Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(
                 modifier = Modifier
-                    .size(76.dp)
-                    .clip(RoundedCornerShape(16.dp))
-                    .background(MaterialTheme.colorScheme.surfaceVariant),
+                    .size(72.dp)
+                    .clip(RoundedCornerShape(18.dp))
+                    .background(MaterialTheme.colorScheme.surfaceContainerHigh),
             ) {
                 if (item.image != null) {
                     AsyncImage(
@@ -190,7 +174,6 @@ private fun WatchedCard(
         }
         Row(
             modifier = Modifier.padding(start = 12.dp, end = 12.dp, bottom = 12.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             FilledTonalButton(onClick = onOpenUrl) {
                 Text("Ürüne git")

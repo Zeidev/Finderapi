@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -22,13 +23,13 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Bookmark
 import androidx.compose.material.icons.rounded.BookmarkBorder
 import androidx.compose.material.icons.rounded.Star
-import androidx.compose.material3.ElevatedCard
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -56,6 +57,40 @@ import com.finderapi.app.data.DealDto
 import com.finderapi.app.data.HistoryPointDto
 import java.util.Locale
 
+private val TR = Locale("tr", "TR")
+
+@Composable
+fun CompactTopBar(
+    title: String,
+    subtitle: String? = null,
+    actions: @Composable RowScope.() -> Unit = {},
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 20.dp, end = 8.dp, top = 10.dp, bottom = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(
+                title,
+                style = MaterialTheme.typography.headlineSmall,
+                fontWeight = FontWeight.Bold,
+            )
+            if (!subtitle.isNullOrBlank()) {
+                Text(
+                    subtitle,
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+        }
+        actions()
+    }
+}
+
 @Composable
 fun TagChip(text: String, container: Color, content: Color, modifier: Modifier = Modifier) {
     Box(
@@ -69,51 +104,19 @@ fun TagChip(text: String, container: Color, content: Color, modifier: Modifier =
 }
 
 @Composable
-fun StatPill(value: String, label: String) {
-    Row(
-        modifier = Modifier
+fun DiscountBadge(discountPct: Double, modifier: Modifier = Modifier) {
+    if (discountPct < 1.0) return
+    Box(
+        modifier = modifier
             .clip(RoundedCornerShape(50))
-            .background(Color.White.copy(alpha = 0.18f))
-            .padding(horizontal = 14.dp, vertical = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
+            .background(MaterialTheme.colorScheme.primary)
+            .padding(horizontal = 9.dp, vertical = 4.dp),
     ) {
-        Text(value, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, color = Color.White)
-        Spacer(Modifier.width(6.dp))
-        Text(label, style = MaterialTheme.typography.labelMedium, color = Color.White.copy(alpha = 0.9f))
-    }
-}
-
-@Composable
-fun SectionHeader(category: DealCategory, count: Int, modifier: Modifier = Modifier) {
-    Row(
-        modifier = modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 14.dp, bottom = 4.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(
-            modifier = Modifier
-                .size(32.dp)
-                .clip(CircleShape)
-                .background(MaterialTheme.colorScheme.primaryContainer),
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(
-                category.icon,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                modifier = Modifier.size(18.dp),
-            )
-        }
-        Spacer(Modifier.width(10.dp))
         Text(
-            category.label,
-            style = MaterialTheme.typography.titleMedium,
-            fontWeight = FontWeight.SemiBold,
-        )
-        Spacer(Modifier.width(8.dp))
-        Text(
-            "$count ürün",
-            style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            "%${formatPercent(discountPct)}",
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onPrimary,
+            fontWeight = FontWeight.Bold,
         )
     }
 }
@@ -129,17 +132,19 @@ fun DealCard(
     val lowest = deal.analysis?.allTimeLow ?: deal.lowestPrice
     val isLowest = lowest != null && lowest > 0.0 && deal.price <= lowest + 0.01
 
-    ElevatedCard(
+    Card(
         onClick = onClick,
         shape = RoundedCornerShape(26.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        elevation = CardDefaults.cardElevation(defaultElevation = 0.dp, pressedElevation = 3.dp),
         modifier = modifier.fillMaxWidth().padding(horizontal = 16.dp),
     ) {
         Row(Modifier.padding(12.dp)) {
             Box(
                 modifier = Modifier
-                    .size(110.dp)
-                    .clip(RoundedCornerShape(18.dp))
-                    .background(MaterialTheme.colorScheme.surfaceVariant),
+                    .size(108.dp)
+                    .clip(RoundedCornerShape(20.dp))
+                    .background(MaterialTheme.colorScheme.surfaceContainerHigh),
             ) {
                 if (deal.images.isNotEmpty()) {
                     AsyncImage(
@@ -149,52 +154,36 @@ fun DealCard(
                         modifier = Modifier.fillMaxSize(),
                     )
                 }
-                if (deal.discountPct >= 1.0) {
-                    Box(
-                        modifier = Modifier
-                            .align(Alignment.BottomStart)
-                            .padding(6.dp)
-                            .clip(RoundedCornerShape(50))
-                            .background(MaterialTheme.colorScheme.primary)
-                            .padding(horizontal = 9.dp, vertical = 4.dp),
-                    ) {
-                        Text(
-                            "%${formatPercent(deal.discountPct)}",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onPrimary,
-                            fontWeight = FontWeight.Bold,
-                        )
-                    }
-                }
+                DiscountBadge(
+                    discountPct = deal.discountPct,
+                    modifier = Modifier.align(Alignment.TopStart).padding(6.dp),
+                )
             }
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
-                Row(verticalAlignment = Alignment.Top) {
-                    Column(Modifier.weight(1f)) {
-                        if (deal.brand.isNotBlank()) {
-                            Text(
-                                deal.brand.uppercase(Locale("tr", "TR")),
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.primary,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
-                            )
-                        }
-                        Text(
-                            deal.name,
-                            style = MaterialTheme.typography.titleSmall,
-                            fontWeight = FontWeight.SemiBold,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-                    WatchButton(isWatched = isWatched, onClick = onToggleWatch)
-                }
-                Spacer(Modifier.height(6.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
+                        if (deal.brand.isNotBlank()) deal.brand.uppercase(TR) else sourceLabel(deal.source),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f),
+                    )
+                    WatchButton(isWatched = isWatched, onClick = onToggleWatch)
+                }
+                Text(
+                    deal.name,
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Spacer(Modifier.height(8.dp))
+                Row(verticalAlignment = Alignment.Bottom) {
+                    Text(
                         formatPrice(deal.price),
-                        style = MaterialTheme.typography.titleMedium,
+                        style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.onSurface,
                     )
@@ -206,6 +195,7 @@ fun DealCard(
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             textDecoration = TextDecoration.LineThrough,
                             maxLines = 1,
+                            modifier = Modifier.padding(bottom = 3.dp),
                         )
                     }
                 }
@@ -251,9 +241,81 @@ fun DealCard(
 }
 
 @Composable
+fun FeaturedCard(
+    deal: DealDto,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Card(
+        onClick = onClick,
+        shape = RoundedCornerShape(24.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        elevation = CardDefaults.cardElevation(defaultElevation = 0.dp, pressedElevation = 3.dp),
+        modifier = modifier.width(168.dp),
+    ) {
+        Column {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(116.dp)
+                    .background(MaterialTheme.colorScheme.surfaceContainerHigh),
+            ) {
+                if (deal.images.isNotEmpty()) {
+                    AsyncImage(
+                        model = deal.images.first(),
+                        contentDescription = deal.name,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize(),
+                    )
+                }
+                DiscountBadge(
+                    discountPct = deal.discountPct,
+                    modifier = Modifier.align(Alignment.TopStart).padding(8.dp),
+                )
+            }
+            Column(Modifier.padding(horizontal = 10.dp, vertical = 9.dp)) {
+                Text(
+                    if (deal.brand.isNotBlank()) deal.brand.uppercase(TR) else sourceLabel(deal.source),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.primary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Text(
+                    deal.name,
+                    style = MaterialTheme.typography.bodyMedium,
+                    fontWeight = FontWeight.Medium,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.height(40.dp),
+                )
+                Spacer(Modifier.height(4.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        formatPrice(deal.price),
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.Bold,
+                    )
+                    deal.oldPrice?.let { old ->
+                        Spacer(Modifier.width(5.dp))
+                        Text(
+                            formatPrice(old),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textDecoration = TextDecoration.LineThrough,
+                            maxLines = 1,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
 private fun WatchButton(isWatched: Boolean, onClick: () -> Unit) {
     val scale by animateFloatAsState(
-        targetValue = if (isWatched) 1.22f else 1f,
+        targetValue = if (isWatched) 1.2f else 1f,
         animationSpec = spring(
             dampingRatio = Spring.DampingRatioMediumBouncy,
             stiffness = Spring.StiffnessMediumLow,
@@ -263,7 +325,7 @@ private fun WatchButton(isWatched: Boolean, onClick: () -> Unit) {
     IconButton(
         onClick = onClick,
         modifier = Modifier
-            .size(36.dp)
+            .size(32.dp)
             .graphicsLayer {
                 scaleX = scale
                 scaleY = scale
@@ -273,6 +335,7 @@ private fun WatchButton(isWatched: Boolean, onClick: () -> Unit) {
             imageVector = if (isWatched) Icons.Rounded.Bookmark else Icons.Rounded.BookmarkBorder,
             contentDescription = if (isWatched) "Takipten çıkar" else "Takip et",
             tint = if (isWatched) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.size(20.dp),
         )
     }
 }
@@ -341,9 +404,9 @@ private fun ShimmerBlock(modifier: Modifier) {
         ),
         label = "shimmerProgress",
     )
-    val base = MaterialTheme.colorScheme.surfaceVariant
+    val base = MaterialTheme.colorScheme.surfaceContainerHigh
     val brush = Brush.linearGradient(
-        colors = listOf(base.copy(alpha = 0.55f), base.copy(alpha = 0.22f), base.copy(alpha = 0.55f)),
+        colors = listOf(base.copy(alpha = 0.85f), base.copy(alpha = 0.45f), base.copy(alpha = 0.85f)),
         start = Offset(progress * 900f - 300f, 0f),
         end = Offset(progress * 900f, 500f),
     )
@@ -359,8 +422,8 @@ fun DealsSkeleton(modifier: Modifier = Modifier) {
         ShimmerBlock(
             Modifier
                 .fillMaxWidth()
-                .height(132.dp)
-                .clip(RoundedCornerShape(28.dp)),
+                .height(64.dp)
+                .clip(RoundedCornerShape(20.dp)),
         )
         repeat(5) {
             Row(
@@ -373,7 +436,7 @@ fun DealsSkeleton(modifier: Modifier = Modifier) {
                 ShimmerBlock(
                     Modifier
                         .size(104.dp)
-                        .clip(RoundedCornerShape(18.dp)),
+                        .clip(RoundedCornerShape(20.dp)),
                 )
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {

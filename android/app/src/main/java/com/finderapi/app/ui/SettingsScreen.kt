@@ -37,8 +37,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -53,14 +51,18 @@ fun SettingsScreen(state: FeedScreenState, onSyncNow: () -> Unit) {
     val notifications by AppSettings.notifications.collectAsStateWithLifecycle()
     val lastSyncAt by AppSettings.lastSyncAt.collectAsStateWithLifecycle()
 
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .verticalScroll(rememberScrollState())
-            .padding(bottom = 28.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        SettingsHeader()
+    Column(Modifier.fillMaxSize()) {
+        CompactTopBar(
+            title = "Ayarlar",
+            subtitle = "Tema, bildirimler ve veri",
+        )
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .padding(top = 6.dp, bottom = 28.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
 
         SettingsCard(icon = Icons.Rounded.Palette, title = "Görünüm") {
             Text(
@@ -139,7 +141,7 @@ fun SettingsScreen(state: FeedScreenState, onSyncNow: () -> Unit) {
             InfoRow("Sürüm", BuildConfig.VERSION_NAME)
             Spacer(Modifier.height(4.dp))
             Text(
-                "Finderapi, Trendyol, Hepsiburada ve Trendyolmilla fırsatlarını tek listede toplar; " +
+                "Finder, Trendyol, Hepsiburada ve Trendyolmilla fırsatlarını tek listede toplar; " +
                     "gerçek indirimleri geçmiş fiyat geçmişine bakarak ayırt eder.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -151,34 +153,6 @@ fun SettingsScreen(state: FeedScreenState, onSyncNow: () -> Unit) {
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
-    }
-}
-
-@Composable
-private fun SettingsHeader() {
-    val gradient = Brush.linearGradient(
-        colors = listOf(MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.tertiary),
-    )
-    Box(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(bottomStart = 36.dp, bottomEnd = 36.dp))
-            .background(gradient)
-            .padding(start = 20.dp, end = 20.dp, top = 30.dp, bottom = 26.dp),
-    ) {
-        Column {
-            Text(
-                "Ayarlar",
-                style = MaterialTheme.typography.headlineMedium,
-                fontWeight = FontWeight.Bold,
-                color = Color.White,
-            )
-            Spacer(Modifier.height(2.dp))
-            Text(
-                "Tema, bildirimler ve veri özeti",
-                style = MaterialTheme.typography.labelMedium,
-                color = Color.White.copy(alpha = 0.85f),
-            )
         }
     }
 }
