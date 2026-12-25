@@ -35,6 +35,11 @@ jobs:
       - name: Scan and update feed
         env:
           NEON_DATABASE_URL: ${{ secrets.NEON_DATABASE_URL }}
+          HEPSIBURADA_COOKIE: ${{ secrets.HEPSIBURADA_COOKIE }}
+          HEPSIBURADA_X_ANON_ID: ${{ secrets.HEPSIBURADA_X_ANON_ID }}
+          HEPSIBURADA_X_LEO_ANON_ID: ${{ secrets.HEPSIBURADA_X_LEO_ANON_ID }}
+          HEPSIBURADA_USER_AGENT: ${{ secrets.HEPSIBURADA_USER_AGENT }}
+          HEPSIBURADA_PRESET: ${{ secrets.HEPSIBURADA_PRESET }}
         run: python -m finder --out feed
 
       - name: Commit feed
@@ -44,7 +49,10 @@ jobs:
           git add feed
           git diff --cached --quiet || git commit -m "chore(feed): update deals"
           for i in 1 2 3; do
-            git pull --rebase origin main && git push && break
+            if git pull --rebase origin main; then
+              git push && break
+            fi
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done
 
