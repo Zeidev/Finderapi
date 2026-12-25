@@ -15,6 +15,7 @@ import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import com.finderapi.app.MainActivity
 import com.finderapi.app.R
+import com.finderapi.app.data.AppSettings
 import com.finderapi.app.data.FeedRepository
 import com.finderapi.app.data.local.AppDatabase
 import com.finderapi.app.data.local.WatchedDealEntity
@@ -48,10 +49,11 @@ class SyncWorker(
                     ),
                 )
 
-                if (priceDropped) {
+                if (priceDropped && AppSettings.notifications.value) {
                     notifyPriceDrop(applicationContext, item, deal.price)
                 }
             }
+            AppSettings.setLastSyncAt(now)
             Result.success()
         } catch (exc: Exception) {
             Result.retry()

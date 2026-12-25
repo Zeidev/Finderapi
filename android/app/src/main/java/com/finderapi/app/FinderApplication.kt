@@ -6,6 +6,7 @@ import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.NetworkType
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
+import com.finderapi.app.data.AppSettings
 import com.finderapi.app.work.SyncWorker
 import com.finderapi.app.work.ensureNotificationChannel
 import java.util.concurrent.TimeUnit
@@ -13,6 +14,7 @@ import java.util.concurrent.TimeUnit
 class FinderApplication : Application() {
     override fun onCreate() {
         super.onCreate()
+        AppSettings.init(this)
         ensureNotificationChannel(this)
         scheduleSync()
     }

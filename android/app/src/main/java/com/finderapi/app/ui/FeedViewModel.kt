@@ -3,11 +3,16 @@ package com.finderapi.app.ui
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import androidx.work.Constraints
+import androidx.work.NetworkType
+import androidx.work.OneTimeWorkRequestBuilder
+import androidx.work.WorkManager
 import com.finderapi.app.data.DealDto
 import com.finderapi.app.data.FeedDto
 import com.finderapi.app.data.FeedRepository
 import com.finderapi.app.data.local.AppDatabase
 import com.finderapi.app.data.local.WatchedDealEntity
+import com.finderapi.app.work.SyncWorker
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -17,18 +22,30 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.util.Locale
 
+enum class SortOption(val label: String) {
+    RECOMMENDED("Önerilen"),
+    DISCOUNT("En yüksek indirim"),
+    PRICE_ASC("Fiyat: artan"),
+    PRICE_DESC("Fiyat: azalan"),
+}
+
 data class Filters(
     val source: String = "all",
+    val category: String = DealCategory.ALL.id,
     val query: String = "",
     val minDiscount: Double = 0.0,
     val onlyVerified: Boolean = false,
+    val sort: SortOption = SortOption.RECOMMENDED,
 )
 
 data class FeedScreenState(
     val loading: Boolean = true,
+    val refreshing: Boolean = false,
     val error: String? = null,
     val feed: FeedDto? = null,
     val deals: List<DealDto> = emptyList(),
+    val categoryCounts: Map<String, Int> = emptyMap(),
+    val availableCategories: List<DealCategory> = DealCategory.filters,
     val filters: Filters = Filters(),
 )
 
@@ -48,21 +65,30 @@ class FeedViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     fun refresh() {
-        _state.update { it.copy(loading = true, error = null) }
+        val hasFeed = _state.value.feed != null
+        _state.update { it.copy(loading = !hasFeed, refreshing = hasFeed, error = null) }
         viewModelScope.launch {
             try {
                 val feed = repository.load()
                 _state.update { current ->
+                    val deals = visibleDeals(feed.deals, current.filters)
                     current.copy(
                         loading = false,
+                        refreshing = false,
                         error = null,
                         feed = feed,
-                        deals = applyFilters(feed.deals, current.filters),
+                        deals = deals,
+                        categoryCounts = categoryCounts(feed.deals, current.filters),
+                        availableCategories = categoriesIn(feed.deals),
                     )
                 }
             } catch (exc: Exception) {
                 _state.update {
-                    it.copy(loading = false, error = exc.message ?: "Bağlantı hatası")
+                    it.copy(
+                        loading = false,
+                        refreshing = false,
+                        error = exc.message ?: "Bağlantı hatası",
+                    )
                 }
             }
         }
@@ -73,9 +99,22 @@ class FeedViewModel(application: Application) : AndroidViewModel(application) {
             val filters = transform(current.filters)
             current.copy(
                 filters = filters,
-                deals = applyFilters(current.feed?.deals.orEmpty(), filters),
+                deals = visibleDeals(current.feed?.deals.orEmpty(), filters),
+                categoryCounts = categoryCounts(current.feed?.deals.orEmpty(), filters),
             )
         }
+    }
+
+    fun syncNow() {
+        val request = OneTimeWorkRequestBuilder<SyncWorker>()
+            .setConstraints(
+                Constraints.Builder()
+                    .setRequiredNetworkType(NetworkType.CONNECTED)
+                    .build(),
+            )
+            .build()
+        WorkManager.getInstance(getApplication()).enqueue(request)
+        refresh()
     }
 
     fun toggleWatch(deal: DealDto) {
@@ -107,13 +146,38 @@ class FeedViewModel(application: Application) : AndroidViewModel(application) {
     }
 }
 
-private fun applyFilters(deals: List<DealDto>, filters: Filters): List<DealDto> {
-    val needle = filters.query.trim().lowercase(Locale.ROOT)
-    return deals.filter { deal ->
+private fun visibleDeals(deals: List<DealDto>, filters: Filters): List<DealDto> {
+    val needle = filters.query.trim().lowercase(Locale("tr", "TR"))
+    val filtered = deals.filter { deal ->
         (filters.source == "all" || deal.source == filters.source) &&
+            (filters.category == DealCategory.ALL.id || deal.categoryGroup().id == filters.category) &&
             (!filters.onlyVerified || deal.verified) &&
             deal.discountPct >= filters.minDiscount &&
-            (needle.isEmpty() || deal.name.lowercase(Locale.ROOT).contains(needle) ||
-                deal.brand.lowercase(Locale.ROOT).contains(needle))
+            (needle.isEmpty() || deal.name.lowercase(Locale("tr", "TR")).contains(needle) ||
+                deal.brand.lowercase(Locale("tr", "TR")).contains(needle))
     }
+    return when (filters.sort) {
+        SortOption.RECOMMENDED -> filtered.sortedWith(
+            compareBy<DealDto> { !it.verified }.thenByDescending { it.discountPct },
+        )
+        SortOption.DISCOUNT -> filtered.sortedByDescending { it.discountPct }
+        SortOption.PRICE_ASC -> filtered.sortedBy { it.price }
+        SortOption.PRICE_DESC -> filtered.sortedByDescending { it.price }
+    }
+}
+
+private fun categoryCounts(deals: List<DealDto>, filters: Filters): Map<String, Int> {
+    val base = deals.filter { deal ->
+        (filters.source == "all" || deal.source == filters.source) &&
+            (!filters.onlyVerified || deal.verified) &&
+            deal.discountPct >= filters.minDiscount
+    }
+    val counts = mutableMapOf<String, Int>()
+    base.forEach { deal -> counts[deal.categoryGroup().id] = (counts[deal.categoryGroup().id] ?: 0) + 1 }
+    return counts
+}
+
+private fun categoriesIn(deals: List<DealDto>): List<DealCategory> {
+    val present = deals.map { it.categoryGroup() }.toSet()
+    return listOf(DealCategory.ALL) + DealCategory.filters.filter { it in present }
 }

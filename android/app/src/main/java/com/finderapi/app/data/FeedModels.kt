@@ -64,6 +64,9 @@ data class DealDto(
     @SerialName("rating_count") val ratingCount: Int = 0,
     @SerialName("lowest_price") val lowestPrice: Double? = null,
     @SerialName("previous_price") val previousPrice: Double? = null,
+    val merchant: String? = null,
+    val stale: Boolean = false,
+    @SerialName("stale_since") val staleSince: String? = null,
     val history: List<HistoryPointDto> = emptyList(),
     val analysis: DealAnalysisDto? = null,
 ) {
