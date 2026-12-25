@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "689225161",
+  "name": "Yenilenmiş iPhone Se 2020 64 GB Siyah Cep Telefonu (12 Ay Garantili) - A Kalite",
+  "url": "https://www.trendyol.com/apple/yenilenmis-iphone-se-2020-64-gb-siyah-cep-telefonu-12-ay-garantili-a-kalite-p-689225161?boutiqueId=61&merchantId=848995",
+  "history": [
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 5499.0,
+      "old_price": 10000.0,
+      "discount_pct": 45.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 45.0,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 5499.0,
+    "all_time_high": 5499.0,
+    "avg_price": 5499.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 45.0,
+    "max_discount_pct": 45.0,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

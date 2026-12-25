@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "904975085",
+  "name": "Watch 5E eSim'li Akıllı Çocuk Saati Görüntülü ve Sesli Arama, GPS, SOS, Konum Takibi (Turkcell eSIM)",
+  "url": "https://www.trendyol.com/wiky-watch/watch-5e-esim-li-akilli-cocuk-saati-goruntulu-ve-sesli-arama-gps-sos-konum-takibi-turkcell-esim-p-904975085?boutiqueId=61&merchantId=4428",
+  "history": [
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 6947.42,
+      "old_price": 8390.0,
+      "discount_pct": 17.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 17.2,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 6947.42,
+    "all_time_high": 6947.42,
+    "avg_price": 6947.42,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 17.2,
+    "max_discount_pct": 17.2,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

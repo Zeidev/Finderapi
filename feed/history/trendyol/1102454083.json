@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "1102454083",
+  "name": "Kadın Siyah Rugan Günlük Bağcıklı Leopar Detaylı Sneaker Şık Kaliteli Yürüyüş Spor Ayakkabısı",
+  "url": "https://www.trendyol.com/luxeon/kadin-siyah-rugan-gunluk-bagcikli-leopar-detayli-sneaker-sik-kaliteli-yuruyus-spor-ayakkabisi-p-1102454083?boutiqueId=61&merchantId=540738",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 1472.49
+    },
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 1472.49,
+      "old_price": 1722.21,
+      "discount_pct": 14.5,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1472.49,
+    "all_time_high": 1472.49,
+    "avg_price": 1472.49,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

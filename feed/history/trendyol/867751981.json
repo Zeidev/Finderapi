@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "867751981",
+  "name": "Air Pro 2 Anc Gürültü Engelleyici Bluetooth Kulaklık IOS Android Tüm Telefonlar ile Uyumlu Kulaklık",
+  "url": "https://www.trendyol.com/barbanti-mobile/air-pro-2-anc-gurultu-engelleyici-bluetooth-kulaklik-ios-android-tum-telefonlar-ile-uyumlu-kulaklik-p-867751981?boutiqueId=61&merchantId=768423",
+  "history": [
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 701.1,
+      "old_price": 779.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 701.1,
+    "all_time_high": 701.1,
+    "avg_price": 701.1,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

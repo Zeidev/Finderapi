@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1137882994",
+  "name": "Inferno Unisex Triko Sneaker Spor Ayakkabı – Hafif Taban, Günlük & Yürüyüş Modeli",
+  "url": "https://www.trendyol.com/infinite8/inferno-unisex-triko-sneaker-spor-ayakkabi-hafif-taban-gunluk-yuruyus-modeli-p-1137882994?boutiqueId=61&merchantId=1181696",
+  "history": [
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 500.0,
+      "old_price": 850.0,
+      "discount_pct": 41.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 41.2,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 500.0,
+    "all_time_high": 500.0,
+    "avg_price": 500.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 41.2,
+    "max_discount_pct": 41.2,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

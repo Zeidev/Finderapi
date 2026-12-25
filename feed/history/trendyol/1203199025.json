@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1203199025",
+  "name": "Extos Sd Unisex Kahverengi Spor Ayakkabı",
+  "url": "https://www.trendyol.com/puma/extos-sd-unisex-kahverengi-spor-ayakkabi-p-1203199025?boutiqueId=61&merchantId=106871",
+  "history": [
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 3400.0,
+      "old_price": 4000.0,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3400.0,
+    "all_time_high": 3400.0,
+    "avg_price": 3400.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

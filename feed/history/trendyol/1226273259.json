@@ -1,0 +1,42 @@
+{
+  "source": "trendyol",
+  "id": "1226273259",
+  "name": "Libre EDP 90 ML Çanta Hediyeli Makyaj Parfüm Seti 7829999999351",
+  "url": "https://www.trendyol.com/yves-saint-laurent/libre-edp-90-ml-canta-hediyeli-makyaj-parfum-seti-7829999999351-p-1226273259?boutiqueId=61&merchantId=236430",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 12990.0
+    },
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 12990.0,
+      "old_price": 16660.0,
+      "discount_pct": 22.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 22.0,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 12990.0,
+    "all_time_high": 12990.0,
+    "avg_price": 12990.0,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 22.0,
+    "max_discount_pct": 22.0,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "121656086",
+  "name": "Tommy Girl EDT 50 ml Kadın Parfüm",
+  "url": "https://www.trendyol.com/tommy-hilfiger/tommy-girl-edt-50-ml-kadin-parfum-p-121656086?boutiqueId=61&merchantId=1245890",
+  "history": [
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 1116.0,
+      "old_price": 1240.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1116.0,
+    "all_time_high": 1116.0,
+    "avg_price": 1116.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

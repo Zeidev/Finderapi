@@ -1,0 +1,45 @@
+{
+  "source": "trendyol",
+  "id": "333518996",
+  "name": "Aircooking Döner Hazne 10 Ön Ayarlı Dijital 12 Litre Kapasiteli 1800 W Sıcak Hava Fritözü Siyah",
+  "url": "https://www.trendyol.com/johnson/aircooking-doner-hazne-10-on-ayarli-dijital-12-litre-kapasiteli-1800-w-sicak-hava-fritozu-siyah-p-333518996?boutiqueId=61&merchantId=105096",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 7977.53
+    },
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 7977.53,
+      "old_price": 12999.0,
+      "discount_pct": 38.6,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 30 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 38.6,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 7977.53,
+    "all_time_high": 7977.53,
+    "avg_price": 7977.53,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 38.6,
+    "max_discount_pct": 38.6,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "163923248",
+  "name": "Vn000d3hy281 Old Skool Siyah Lifestyle Ayakkabı",
+  "url": "https://www.trendyol.com/vans/vn000d3hy281-old-skool-siyah-lifestyle-ayakkabi-p-163923248?boutiqueId=61&merchantId=106871",
+  "history": [
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 2336.65,
+      "old_price": 2749.0,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2336.65,
+    "all_time_high": 2336.65,
+    "avg_price": 2336.65,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source": "trendyol",
+  "id": "1185305171",
+  "name": "Balloon Fit Su İtici Kapitone Fermuarlı Mont",
+  "url": "https://www.trendyol.com/defacto/balloon-fit-su-itici-kapitone-fermuarli-mont-p-1185305171?boutiqueId=61&merchantId=1188",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 1279.99
+    },
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 1279.99,
+      "old_price": 1599.99,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1279.99,
+    "all_time_high": 1279.99,
+    "avg_price": 1279.99,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}

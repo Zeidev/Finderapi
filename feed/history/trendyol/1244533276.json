@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "1244533276",
+  "name": "Kahverengi Omuz Çantası 1913976-70230",
+  "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 959.99
+    },
+    {
+      "at": "2026-12-25T13:07:53+00:00",
+      "price": 959.99,
+      "old_price": 1599.99,
+      "discount_pct": 40.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T13:07:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 40.0,
+      "last_seen_at": "2026-12-25T13:07:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 959.99,
+    "all_time_high": 959.99,
+    "avg_price": 959.99,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 40.0,
+    "max_discount_pct": 40.0,
+    "last_discount_at": "2026-12-25T13:07:53+00:00"
+  }
+}
