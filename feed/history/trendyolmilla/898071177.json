@@ -1,0 +1,39 @@
+{
+  "source": "trendyolmilla",
+  "id": "898071177",
+  "name": "Koyu Kahverengi Süet Mary Jane Kadın 4 cm Dengeli Blok Topuklu Sandalet TAKSS25TO00075",
+  "url": "https://www.trendyol.com/trendyolmilla-shoes/koyu-kahverengi-suet-mary-jane-kadin-4-cm-dengeli-blok-topuklu-sandalet-takss25to00075-p-898071177?boutiqueId=651724&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-25T23:29:35+00:00",
+      "price": 402.99,
+      "old_price": 469.0,
+      "discount_pct": 14.1,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T23:29:35+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.1,
+      "last_seen_at": "2026-12-25T23:29:35+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 402.99,
+    "all_time_high": 402.99,
+    "avg_price": 402.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.1,
+    "max_discount_pct": 14.1,
+    "last_discount_at": "2026-12-25T23:29:35+00:00"
+  }
+}

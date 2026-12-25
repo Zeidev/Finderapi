@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:08:54+00:00",
+  "generated_at": "2026-12-25T23:29:35+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 100,
-    "verified_count": 55,
-    "products_tracked": 176,
-    "avg_discount_pct": 21.7,
+    "deal_count": 101,
+    "verified_count": 56,
+    "products_tracked": 177,
+    "avg_discount_pct": 21.6,
     "price_drop_count": 0
   },
   "by_source": {
@@ -29,11 +29,11 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 2,
-      "verified": 2,
-      "avg_discount_pct": 17.1,
+      "deals": 3,
+      "verified": 3,
+      "avg_discount_pct": 16.1,
       "max_discount_pct": 20.4,
-      "average_rating": 3.8
+      "average_rating": 4.0
     }
   },
   "top_discounts": [

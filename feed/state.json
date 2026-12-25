@@ -3401,7 +3401,7 @@
           ]
         }
       ],
-      "last_seen": "2026-12-25T19:08:54+00:00",
+      "last_seen": "2026-12-25T23:29:35+00:00",
       "last_price": 859.0,
       "verified": true,
       "description": "",
@@ -3413,7 +3413,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 20.4,
-          "last_seen_at": "2026-12-25T19:08:54+00:00"
+          "last_seen_at": "2026-12-25T23:29:35+00:00"
         }
       ]
     },
@@ -3437,7 +3437,7 @@
           ]
         }
       ],
-      "last_seen": "2026-12-25T19:08:54+00:00",
+      "last_seen": "2026-12-25T23:29:35+00:00",
       "last_price": 249.0,
       "verified": true,
       "description": "",
@@ -3449,7 +3449,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 13.8,
-          "last_seen_at": "2026-12-25T19:08:54+00:00"
+          "last_seen_at": "2026-12-25T23:29:35+00:00"
         }
       ]
     },
@@ -5173,6 +5173,40 @@
       "last_price": 6147.0,
       "verified": false,
       "episodes": []
+    },
+    "trendyolmilla:898071177": {
+      "first_seen": "2026-12-25T23:29:35+00:00",
+      "lowest_price": 402.99,
+      "highest_price": 402.99,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-25T23:29:35+00:00",
+          "price": 402.99,
+          "old_price": 469.0,
+          "discount_pct": 14.1,
+          "verified": true,
+          "trust_signals": [
+            "Büyük Fırsat Ürünü",
+            "Son 14 Günün En Düşük Fiyatı",
+            "Bugün Fiyatı Düşenler"
+          ]
+        }
+      ],
+      "last_seen": "2026-12-25T23:29:35+00:00",
+      "last_price": 402.99,
+      "verified": true,
+      "episodes": [
+        {
+          "started_at": "2026-12-25T23:29:35+00:00",
+          "ended_at": null,
+          "max_discount_pct": 14.1,
+          "last_seen_at": "2026-12-25T23:29:35+00:00"
+        }
+      ],
+      "description": "",
+      "description_iframe": null,
+      "description_fetched": true
     }
   }
 }

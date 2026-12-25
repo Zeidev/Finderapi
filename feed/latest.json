@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-25T19:08:54+00:00",
+  "generated_at": "2026-12-25T23:29:35+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "stats": {
-    "deal_count": 100,
-    "verified_count": 55,
+    "deal_count": 101,
+    "verified_count": 56,
     "by_source": {
       "trendyol": {
         "deal_count": 71,
@@ -19,8 +19,8 @@
         "verified_count": 0
       },
       "trendyolmilla": {
-        "deal_count": 2,
-        "verified_count": 2
+        "deal_count": 3,
+        "verified_count": 3
       }
     }
   },
@@ -1674,7 +1674,9 @@
         "avg_discount_pct": 66.7,
         "max_discount_pct": 66.7,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -1756,7 +1758,9 @@
         "avg_discount_pct": 58.9,
         "max_discount_pct": 58.9,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -1829,7 +1833,9 @@
         "avg_discount_pct": 54.2,
         "max_discount_pct": 54.2,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -1901,7 +1907,9 @@
         "avg_discount_pct": 54.2,
         "max_discount_pct": 54.2,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -1975,7 +1983,9 @@
         "avg_discount_pct": 53.0,
         "max_discount_pct": 53.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2040,7 +2050,9 @@
         "avg_discount_pct": 50.0,
         "max_discount_pct": 50.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2114,7 +2126,9 @@
         "avg_discount_pct": 43.7,
         "max_discount_pct": 43.7,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2185,7 +2199,9 @@
         "avg_discount_pct": 40.0,
         "max_discount_pct": 40.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2253,7 +2269,9 @@
         "avg_discount_pct": 34.2,
         "max_discount_pct": 34.2,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2318,7 +2336,9 @@
         "avg_discount_pct": 31.7,
         "max_discount_pct": 31.7,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2391,7 +2411,9 @@
         "avg_discount_pct": 30.0,
         "max_discount_pct": 30.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2460,7 +2482,9 @@
         "avg_discount_pct": 27.3,
         "max_discount_pct": 27.3,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2526,7 +2550,9 @@
         "avg_discount_pct": 26.7,
         "max_discount_pct": 26.7,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2601,7 +2627,9 @@
         "avg_discount_pct": 25.8,
         "max_discount_pct": 25.8,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2671,7 +2699,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2740,7 +2770,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2809,7 +2841,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2879,7 +2913,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -2949,7 +2985,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3013,7 +3051,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3080,7 +3120,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3149,7 +3191,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3218,7 +3262,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3290,7 +3336,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3360,7 +3408,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3425,7 +3475,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3490,7 +3542,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3560,7 +3614,9 @@
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3629,7 +3685,9 @@
         "avg_discount_pct": 22.2,
         "max_discount_pct": 22.2,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3694,7 +3752,9 @@
         "avg_discount_pct": 20.3,
         "max_discount_pct": 20.3,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3767,7 +3827,9 @@
         "avg_discount_pct": 20.0,
         "max_discount_pct": 20.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3841,7 +3903,9 @@
         "avg_discount_pct": 20.0,
         "max_discount_pct": 20.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3910,7 +3974,9 @@
         "avg_discount_pct": 18.6,
         "max_discount_pct": 18.6,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -3977,7 +4043,9 @@
         "avg_discount_pct": 17.4,
         "max_discount_pct": 17.4,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4057,7 +4125,9 @@
         "avg_discount_pct": 17.4,
         "max_discount_pct": 17.4,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4125,7 +4195,9 @@
         "avg_discount_pct": 17.1,
         "max_discount_pct": 17.1,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4193,7 +4265,9 @@
         "avg_discount_pct": 17.1,
         "max_discount_pct": 17.1,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4264,7 +4338,9 @@
         "avg_discount_pct": 16.5,
         "max_discount_pct": 16.5,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4355,7 +4431,9 @@
         "avg_discount_pct": 16.1,
         "max_discount_pct": 16.1,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4421,7 +4499,9 @@
         "avg_discount_pct": 15.5,
         "max_discount_pct": 15.5,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4489,7 +4569,9 @@
         "avg_discount_pct": 15.0,
         "max_discount_pct": 15.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4561,7 +4643,9 @@
         "avg_discount_pct": 14.6,
         "max_discount_pct": 14.6,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4638,7 +4722,9 @@
         "avg_discount_pct": 13.3,
         "max_discount_pct": 13.3,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4703,7 +4789,9 @@
         "avg_discount_pct": 12.7,
         "max_discount_pct": 12.7,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4795,7 +4883,9 @@
         "avg_discount_pct": 12.7,
         "max_discount_pct": 12.7,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4860,7 +4950,9 @@
         "avg_discount_pct": 12.5,
         "max_discount_pct": 12.5,
         "last_discount_at": "2026-12-25T13:24:20+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -4932,7 +5024,9 @@
         "avg_discount_pct": 11.7,
         "max_discount_pct": 11.7,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5019,7 +5113,9 @@
         "avg_discount_pct": 11.6,
         "max_discount_pct": 11.6,
         "last_discount_at": "2026-12-25T13:07:53+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5088,7 +5184,9 @@
         "avg_discount_pct": 11.1,
         "max_discount_pct": 11.1,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5160,7 +5258,9 @@
         "avg_discount_pct": 10.0,
         "max_discount_pct": 10.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5249,7 +5349,9 @@
         "avg_discount_pct": 10.0,
         "max_discount_pct": 10.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5314,7 +5416,9 @@
         "avg_discount_pct": 10.0,
         "max_discount_pct": 10.0,
         "last_discount_at": "2026-12-25T19:08:54+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5386,7 +5490,9 @@
         "avg_discount_pct": 10.0,
         "max_discount_pct": 10.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5442,7 +5548,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5502,7 +5610,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5563,7 +5673,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5620,7 +5732,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5685,7 +5799,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5746,7 +5862,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5802,7 +5920,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5862,7 +5982,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5919,7 +6041,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -5994,7 +6118,9 @@
         "avg_discount_pct": 10.0,
         "max_discount_pct": 10.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -6052,7 +6178,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -6106,7 +6234,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -6167,7 +6297,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -6225,7 +6357,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -6283,7 +6417,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -6344,7 +6480,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -6405,7 +6543,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyol",
@@ -6466,7 +6606,9 @@
         "avg_discount_pct": 0,
         "max_discount_pct": 0,
         "last_discount_at": null
-      }
+      },
+      "stale": true,
+      "stale_since": "2026-12-25T19:08:54+00:00"
     },
     {
       "source": "trendyolmilla",
@@ -6525,7 +6667,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 20.4,
-          "last_seen_at": "2026-12-25T19:08:54+00:00"
+          "last_seen_at": "2026-12-25T23:29:35+00:00"
         }
       ],
       "analysis": {
@@ -6538,6 +6680,77 @@
         "avg_discount_pct": 20.4,
         "max_discount_pct": 20.4,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
+      }
+    },
+    {
+      "source": "trendyolmilla",
+      "id": "898071177",
+      "name": "Koyu Kahverengi Süet Mary Jane Kadın 4 cm Dengeli Blok Topuklu Sandalet TAKSS25TO00075",
+      "brand": "Trendyolmilla Shoes",
+      "category": "Klasik Topuklu Ayakkabı",
+      "url": "https://www.trendyol.com/trendyolmilla-shoes/koyu-kahverengi-suet-mary-jane-kadin-4-cm-dengeli-blok-topuklu-sandalet-takss25to00075-p-898071177?boutiqueId=651724&merchantId=968",
+      "price": 402.99,
+      "old_price": 469.0,
+      "discount_pct": 14.1,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1647/prod/PLM/20250311/2018925/2021916/2029892/60b34062-8363-466b-8909-95a72f4adc10/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1648/prod/PLM/20250311/2018925/2021916/2029892/5622accf-a359-4b85-8b90-95b380296d35/0_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1650/prod/PLM/20250314/2018925/2021916/2032883/0dd6ac48-10b8-4bfd-84a1-df0cc348f5ca/0_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1651/prod/PLM/20250314/2018925/2021916/2032883/321d216b-73ce-4bd0-9b36-6a4a65b49682/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1650/prod/PLM/20250314/2018925/2021916/2032883/763717dd-208f-4d05-8a20-3a74f4d52a24/2_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1652/prod/PLM/20250314/2018925/2021916/2032883/f4862d3a-c82f-45e7-82e6-2798f21a37fe/3_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1745/product/media/images/prod/PIM/20251012/19/a49315bd-eba8-4753-84c8-0a4bd44ca0e5/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": 4.199626865671642,
+      "rating_count": 536,
+      "merchant": "968",
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ],
+      "lowest_window": 14,
+      "sponsored": false,
+      "query": "ayakkabı",
+      "verified": true,
+      "first_seen": "2026-12-25T23:29:35+00:00",
+      "lowest_price": 402.99,
+      "highest_price": 402.99,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-25T23:29:35+00:00",
+          "price": 402.99,
+          "old_price": 469.0,
+          "discount_pct": 14.1,
+          "verified": true,
+          "trust_signals": [
+            "Büyük Fırsat Ürünü",
+            "Son 14 Günün En Düşük Fiyatı",
+            "Bugün Fiyatı Düşenler"
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "started_at": "2026-12-25T23:29:35+00:00",
+          "ended_at": null,
+          "max_discount_pct": 14.1,
+          "last_seen_at": "2026-12-25T23:29:35+00:00"
+        }
+      ],
+      "analysis": {
+        "all_time_low": 402.99,
+        "all_time_high": 402.99,
+        "avg_price": 402.99,
+        "price_changes": 1,
+        "discount_count": 1,
+        "active_discount": true,
+        "avg_discount_pct": 14.1,
+        "max_discount_pct": 14.1,
+        "last_discount_at": "2026-12-25T23:29:35+00:00"
       }
     },
     {
@@ -6596,7 +6809,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 13.8,
-          "last_seen_at": "2026-12-25T19:08:54+00:00"
+          "last_seen_at": "2026-12-25T23:29:35+00:00"
         }
       ],
       "analysis": {
