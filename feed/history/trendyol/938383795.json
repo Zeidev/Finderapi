@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "938383795",
+  "name": "Çelik Hazneli 500W Pamuk Şeker Makinesi FR-PM01 CottoFun",
+  "url": "https://www.trendyol.com/fressi/celik-hazneli-500w-pamuk-seker-makinesi-fr-pm01-cottofun-p-938383795?boutiqueId=61&merchantId=1091741",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 1823.0,
+      "old_price": 2199.0,
+      "discount_pct": 17.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 17.1,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1823.0,
+    "all_time_high": 1823.0,
+    "avg_price": 1823.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 17.1,
+    "max_discount_pct": 17.1,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}

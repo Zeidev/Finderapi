@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "886436355",
+  "name": "Aphrodisiac Etkili - Red 50 ml Edp Kadın Parfüm - Tutkulu Ve Çekici Bir Koku",
+  "url": "https://www.trendyol.com/lost-scent/aphrodisiac-etkili-red-50-ml-edp-kadin-parfum-tutkulu-ve-cekici-bir-koku-p-886436355?boutiqueId=61&merchantId=1146336",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 604.79,
+      "old_price": 919.2,
+      "discount_pct": 34.2,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 34.2,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 604.79,
+    "all_time_high": 604.79,
+    "avg_price": 604.79,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 34.2,
+    "max_discount_pct": 34.2,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}

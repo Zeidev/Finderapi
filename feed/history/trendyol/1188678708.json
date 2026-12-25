@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1188678708",
+  "name": "Kadın Siyah İçi Kürklü Su Ve Rüzgara Dayanıklı Kapüşonlu Kışlık Mont & Kaban",
+  "url": "https://www.trendyol.com/gizrain/kadin-siyah-ici-kurklu-su-ve-ruzgara-dayanikli-kapusonlu-kislik-mont-kaban-p-1188678708?boutiqueId=61&merchantId=1217711",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 1619.92,
+      "old_price": 1799.91,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1619.92,
+    "all_time_high": 1619.92,
+    "avg_price": 1619.92,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}

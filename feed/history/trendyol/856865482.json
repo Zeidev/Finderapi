@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "856865482",
+  "name": "Kadın Siyah Oversize Dik Yaka Şişme Mont",
+  "url": "https://www.trendyol.com/lia-blanco-s/kadin-siyah-oversize-dik-yaka-sisme-mont-p-856865482?boutiqueId=61&merchantId=654815",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 1319.77,
+      "old_price": 1759.69,
+      "discount_pct": 25.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 25.0,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1319.77,
+    "all_time_high": 1319.77,
+    "avg_price": 1319.77,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 25.0,
+    "max_discount_pct": 25.0,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}

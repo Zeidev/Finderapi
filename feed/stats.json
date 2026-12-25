@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:24:20+00:00",
+  "generated_at": "2026-12-25T19:08:54+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 99,
-    "verified_count": 59,
-    "products_tracked": 156,
-    "avg_discount_pct": 22.5,
-    "price_drop_count": 1
+    "deal_count": 100,
+    "verified_count": 55,
+    "products_tracked": 176,
+    "avg_discount_pct": 21.7,
+    "price_drop_count": 0
   },
   "by_source": {
     "trendyol": {
       "deals": 71,
-      "verified": 58,
-      "avg_discount_pct": 24.1,
+      "verified": 53,
+      "avg_discount_pct": 23.0,
       "max_discount_pct": 66.7,
       "average_rating": 4.2
     },
@@ -29,11 +29,11 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 1,
-      "verified": 1,
-      "avg_discount_pct": 13.8,
-      "max_discount_pct": 13.8,
-      "average_rating": 3.4
+      "deals": 2,
+      "verified": 2,
+      "avg_discount_pct": 17.1,
+      "max_discount_pct": 20.4,
+      "average_rating": 3.8
     }
   },
   "top_discounts": [
@@ -84,6 +84,15 @@
     },
     {
       "source": "trendyol",
+      "id": "1207462735",
+      "name": "PERFUMES ONYX NOIR EDP 100 ML",
+      "price": 1374.0,
+      "old_price": 2748.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/thalia/perfumes-onyx-noir-edp-100-ml-p-1207462735?boutiqueId=61&merchantId=144133"
+    },
+    {
+      "source": "trendyol",
       "id": "1103245976",
       "name": "Caven III TDP 409170-01 Unisex Spor Ayakkabı",
       "price": 2499.5,
@@ -111,15 +120,6 @@
     },
     {
       "source": "trendyol",
-      "id": "1137882994",
-      "name": "Inferno Unisex Triko Sneaker Spor Ayakkabı – Hafif Taban, Günlük & Yürüyüş Modeli",
-      "price": 500.0,
-      "old_price": 850.0,
-      "discount_pct": 41.2,
-      "url": "https://www.trendyol.com/infinite8/inferno-unisex-triko-sneaker-spor-ayakkabi-hafif-taban-gunluk-yuruyus-modeli-p-1137882994?boutiqueId=61&merchantId=1181696"
-    },
-    {
-      "source": "trendyol",
       "id": "1215816050",
       "name": "Regular Fit Su İtici Kapitone Fermuarlı Mont",
       "price": 1559.99,
@@ -128,15 +128,5 @@
       "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
     }
   ],
-  "price_drops": [
-    {
-      "source": "trendyol",
-      "id": "1176684597",
-      "name": "Qrevo 2 Pro Mop Yıkamalı Çöp İstasyonlu Robot Süpürge 25.000 Pa, Döner Mop - Beyaz",
-      "price": 42755.0,
-      "previous_price": 42778.0,
-      "discount_pct": 12.7,
-      "url": "https://www.trendyol.com/roborock/qrevo-2-pro-mop-yikamali-cop-istasyonlu-robot-supurge-25-000-pa-doner-mop-beyaz-p-1176684597?boutiqueId=61&merchantId=200893"
-    }
-  ]
+  "price_drops": []
 }

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "49870762",
+  "name": "Anna Kadın Çift Taraflı Siyah Omuz Çantası",
+  "url": "https://www.trendyol.com/lacoste/anna-kadin-cift-tarafli-siyah-omuz-cantasi-p-49870762?boutiqueId=61&merchantId=1920",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 7492.0,
+      "old_price": 9990.0,
+      "discount_pct": 25.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 25.0,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 7492.0,
+    "all_time_high": 7492.0,
+    "avg_price": 7492.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 25.0,
+    "max_discount_pct": 25.0,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}

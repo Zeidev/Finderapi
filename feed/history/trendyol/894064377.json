@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "894064377",
+  "name": "Uniseks Çocuk Ürünü, Yıldızli Spor Ayakkabı",
+  "url": "https://www.trendyol.com/juhr/uniseks-cocuk-urunu-yildizli-spor-ayakkabi-p-894064377?boutiqueId=61&merchantId=833202",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 324.47,
+      "old_price": 437.14,
+      "discount_pct": 25.8,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 25.8,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 324.47,
+    "all_time_high": 324.47,
+    "avg_price": 324.47,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 25.8,
+    "max_discount_pct": 25.8,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}

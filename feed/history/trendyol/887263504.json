@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "887263504",
+  "name": "Eclyptix 2000 Kadın Spor Ayakkabı JI2847",
+  "url": "https://www.trendyol.com/adidas/eclyptix-2000-kadin-spor-ayakkabi-ji2847-p-887263504?boutiqueId=61&merchantId=61",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 2924.35
+    },
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 2924.35,
+      "old_price": 4499.0,
+      "discount_pct": 35.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2924.35,
+    "all_time_high": 2924.35,
+    "avg_price": 2924.35,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

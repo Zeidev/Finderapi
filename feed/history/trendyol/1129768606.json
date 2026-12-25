@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1129768606",
+  "name": "SCM-2994 Pro Espresso Kahve Makinesi 20 Bar Basınçlı 6 İçecek Hazırlama Buharlı Süt Köpürtücülü",
+  "url": "https://www.trendyol.com/sinbo/scm-2994-pro-espresso-kahve-makinesi-20-bar-basincli-6-icecek-hazirlama-buharli-sut-kopurtuculu-p-1129768606?boutiqueId=61&merchantId=514546",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 6147.0,
+      "old_price": 6830.0,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 6147.0,
+    "all_time_high": 6147.0,
+    "avg_price": 6147.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

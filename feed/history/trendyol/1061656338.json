@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1061656338",
+  "name": "S19 Max Pro S BIOCOMPASS Köknar Yeşili",
+  "url": "https://www.trendyol.com/reeder/s19-max-pro-s-biocompass-koknar-yesili-p-1061656338?boutiqueId=61&merchantId=1154399",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 8799.0,
+      "old_price": 12000.0,
+      "discount_pct": 26.7,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 26.7,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 8799.0,
+    "all_time_high": 8799.0,
+    "avg_price": 8799.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 26.7,
+    "max_discount_pct": 26.7,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}

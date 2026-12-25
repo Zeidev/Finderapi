@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1263602641",
+  "name": "Harley Püskül ve Metal Halka Detaylı Kadın Bowling Çanta",
+  "url": "https://www.trendyol.com/senza-vedere/harley-puskul-ve-metal-halka-detayli-kadin-bowling-canta-p-1263602641?boutiqueId=61&merchantId=1052780",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 819.99,
+      "old_price": 1199.99,
+      "discount_pct": 31.7,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 31.7,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 819.99,
+    "all_time_high": 819.99,
+    "avg_price": 819.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 31.7,
+    "max_discount_pct": 31.7,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}

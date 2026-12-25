@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "942198796",
+  "name": "S8 Pro Plus Çöp İstasyonlu Robot Süpürge 10.000 Pa, Titreşimli Mop - Beyaz",
+  "url": "https://www.trendyol.com/roborock/s8-pro-plus-cop-istasyonlu-robot-supurge-10-000-pa-titresimli-mop-beyaz-p-942198796?boutiqueId=61&merchantId=750535",
+  "history": [
+    {
+      "at": "2026-12-25T19:08:54+00:00",
+      "price": 22467.0,
+      "old_price": 26318.0,
+      "discount_pct": 14.6,
+      "verified": true,
+      "trust_signals": [
+        "Bugün Fiyatı Düşenler",
+        "Son 14 Günün En Düşük Fiyatı",
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-25T19:08:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.6,
+      "last_seen_at": "2026-12-25T19:08:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 22467.0,
+    "all_time_high": 22467.0,
+    "avg_price": 22467.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.6,
+    "max_discount_pct": 14.6,
+    "last_discount_at": "2026-12-25T19:08:54+00:00"
+  }
+}
