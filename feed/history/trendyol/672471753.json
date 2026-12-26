@@ -2,7 +2,7 @@
   "source": "trendyol",
   "id": "672471753",
   "name": "Pro 2 Kablosuz Kulak İçi Bluetooth Kulaklık Mikrofonlu Dokunmatik Kontrollü iOS ve Android Uyumlu",
-  "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286",
+  "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245",
   "history": [
     {
       "at": "2026-12-25T08:43:34+00:00",
@@ -25,6 +25,14 @@
       "discount_pct": 10.0,
       "verified": false,
       "trust_signals": []
+    },
+    {
+      "at": "2026-12-26T16:33:54+00:00",
+      "price": 506.7,
+      "old_price": 563.0,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
     }
   ],
   "episodes": [
@@ -38,8 +46,8 @@
   "analysis": {
     "all_time_low": 502.2,
     "all_time_high": 507.6,
-    "avg_price": 504.0,
-    "price_changes": 3,
+    "avg_price": 504.68,
+    "price_changes": 4,
     "discount_count": 1,
     "active_discount": false,
     "avg_discount_pct": 10.0,

@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "357109161",
+  "name": "Boncuk Işlemeli Mavi Kapitone Mont",
+  "url": "https://www.trendyol.com/gz-design/boncuk-islemeli-mavi-kapitone-mont-p-357109161?boutiqueId=61&merchantId=107434",
+  "history": [
+    {
+      "at": "2026-12-26T16:33:54+00:00",
+      "price": 4504.99,
+      "old_price": 5299.99,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 4504.99,
+    "all_time_high": 4504.99,
+    "avg_price": 4504.99,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

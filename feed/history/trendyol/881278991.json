@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "881278991",
+  "name": "Jasmine Parfüm 100 ML EDP",
+  "url": "https://www.trendyol.com/penti/jasmine-parfum-100-ml-edp-p-881278991?boutiqueId=61&merchantId=4442",
+  "history": [
+    {
+      "at": "2026-12-26T16:33:54+00:00",
+      "price": 299.99,
+      "old_price": 599.99,
+      "discount_pct": 50.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T16:33:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 50.0,
+      "last_seen_at": "2026-12-26T16:33:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 299.99,
+    "all_time_high": 299.99,
+    "avg_price": 299.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 50.0,
+    "max_discount_pct": 50.0,
+    "last_discount_at": "2026-12-26T16:33:54+00:00"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "1149170801",
+  "name": "Y11D 6/256GB Akıllı Telefon Siyah",
+  "url": "https://www.trendyol.com/vivo/y11d-6-256gb-akilli-telefon-siyah-p-1149170801?boutiqueId=61&merchantId=933338",
+  "history": [
+    {
+      "at": "2026-12-26T16:33:54+00:00",
+      "price": 17043.3,
+      "old_price": 23999.0,
+      "discount_pct": 29.0,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T16:33:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 29.0,
+      "last_seen_at": "2026-12-26T16:33:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 17043.3,
+    "all_time_high": 17043.3,
+    "avg_price": 17043.3,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 29.0,
+    "max_discount_pct": 29.0,
+    "last_discount_at": "2026-12-26T16:33:54+00:00"
+  }
+}

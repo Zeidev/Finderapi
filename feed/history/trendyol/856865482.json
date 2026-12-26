@@ -26,23 +26,31 @@
         "Son 14 Günün En Düşük Fiyatı",
         "Bugün Fiyatı Düşenler"
       ]
+    },
+    {
+      "at": "2026-12-26T16:33:54+00:00",
+      "price": 1319.77,
+      "old_price": 1759.69,
+      "discount_pct": 25.0,
+      "verified": false,
+      "trust_signals": []
     }
   ],
   "episodes": [
     {
       "started_at": "2026-12-25T19:08:54+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-26T16:33:54+00:00",
       "max_discount_pct": 25.0,
-      "last_seen_at": "2026-12-26T10:26:29+00:00"
+      "last_seen_at": "2026-12-26T16:33:54+00:00"
     }
   ],
   "analysis": {
     "all_time_low": 1154.86,
     "all_time_high": 1319.77,
-    "avg_price": 1237.32,
-    "price_changes": 2,
+    "avg_price": 1264.8,
+    "price_changes": 3,
     "discount_count": 1,
-    "active_discount": true,
+    "active_discount": false,
     "avg_discount_pct": 25.0,
     "max_discount_pct": 25.0,
     "last_discount_at": "2026-12-25T19:08:54+00:00"

@@ -1,0 +1,38 @@
+{
+  "source": "trendyolmilla",
+  "id": "1096045041",
+  "name": "Yeşil-Çok Renkli Balon Kol Detaylı Bele Oturan Asimetrik Fitted Gömlek TWOSS25GO00155",
+  "url": "https://www.trendyol.com/trendyolmilla/yesil-cok-renkli-balon-kol-detayli-bele-oturan-asimetrik-fitted-gomlek-twoss25go00155-p-1096045041?boutiqueId=651724&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-26T16:33:54+00:00",
+      "price": 485.99,
+      "old_price": 559.0,
+      "discount_pct": 13.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T16:33:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 13.1,
+      "last_seen_at": "2026-12-26T16:33:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 485.99,
+    "all_time_high": 485.99,
+    "avg_price": 485.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 13.1,
+    "max_discount_pct": 13.1,
+    "last_discount_at": "2026-12-26T16:33:54+00:00"
+  }
+}

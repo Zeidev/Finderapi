@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1252255335",
+  "name": "Si Kadın Parfüm Seti 7829999999396",
+  "url": "https://www.trendyol.com/giorgio-armani/si-kadin-parfum-seti-7829999999396-p-1252255335?boutiqueId=61&merchantId=236420",
+  "history": [
+    {
+      "at": "2026-12-26T16:33:54+00:00",
+      "price": 3282.5,
+      "old_price": 5050.0,
+      "discount_pct": 35.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T16:33:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 35.0,
+      "last_seen_at": "2026-12-26T16:33:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3282.5,
+    "all_time_high": 3282.5,
+    "avg_price": 3282.5,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 35.0,
+    "max_discount_pct": 35.0,
+    "last_discount_at": "2026-12-26T16:33:54+00:00"
+  }
+}

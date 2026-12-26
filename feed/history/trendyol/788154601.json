@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "788154601",
+  "name": "Beyaz Unisex Sneaker JH176",
+  "url": "https://www.trendyol.com/eformoda-by-emre-yilmaz/beyaz-unisex-sneaker-jh176-p-788154601?boutiqueId=61&merchantId=386917",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 349.99
+    },
+    {
+      "at": "2026-12-26T16:33:54+00:00",
+      "price": 349.99,
+      "old_price": 399.14,
+      "discount_pct": 12.3,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T16:33:54+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.3,
+      "last_seen_at": "2026-12-26T16:33:54+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 349.99,
+    "all_time_high": 349.99,
+    "avg_price": 349.99,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.3,
+    "max_discount_pct": 12.3,
+    "last_discount_at": "2026-12-26T16:33:54+00:00"
+  }
+}
