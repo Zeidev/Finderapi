@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "1220964333",
+  "name": "Watch S5 41mm Mavi Tek cam çözümüne sahip 1,32 inç AMOLED ekran (Xiaomi Türkiye Garantili)",
+  "url": "https://www.trendyol.com/xiaomi/watch-s5-41mm-mavi-tek-cam-cozumune-sahip-1-32-inc-amoled-ekran-xiaomi-turkiye-garantili-p-1220964333?boutiqueId=61&merchantId=984136",
+  "history": [
+    {
+      "at": "2026-12-25T08:43:34+00:00",
+      "price": 9999.0
+    },
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 9999.0,
+      "old_price": 11599.0,
+      "discount_pct": 13.8,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 13.8,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 9999.0,
+    "all_time_high": 9999.0,
+    "avg_price": 9999.0,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 13.8,
+    "max_discount_pct": 13.8,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

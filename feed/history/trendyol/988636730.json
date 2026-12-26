@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "988636730",
+  "name": "5000 Serisi Islak Kuru Robot Süpürge, Yüksek Emiş Gücü, Otomatik Boşaltma, HomeRun, Gri, XU5100/10",
+  "url": "https://www.trendyol.com/philips/5000-serisi-islak-kuru-robot-supurge-yuksek-emis-gucu-otomatik-bosaltma-homerun-gri-xu5100-10-p-988636730?boutiqueId=61&merchantId=1072855",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 20683.02,
+      "old_price": 25000.0,
+      "discount_pct": 17.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 17.3,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 20683.02,
+    "all_time_high": 20683.02,
+    "avg_price": 20683.02,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 17.3,
+    "max_discount_pct": 17.3,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

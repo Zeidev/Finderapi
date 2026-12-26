@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "988558365",
+  "name": "Fermuarlı Ve Astarlı Yumuşak Deri Günlük Geniş Kadın Çanta",
+  "url": "https://www.trendyol.com/nevnihal/fermuarli-ve-astarli-yumusak-deri-gunluk-genis-kadin-canta-p-988558365?boutiqueId=61&merchantId=1119821",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 349.0,
+      "old_price": 525.0,
+      "discount_pct": 33.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 33.5,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 349.0,
+    "all_time_high": 349.0,
+    "avg_price": 349.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 33.5,
+    "max_discount_pct": 33.5,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

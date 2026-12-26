@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1143104535",
+  "name": "ADDITION I Kadın Kahve / Bej Günlük Spor Ayakkabısı",
+  "url": "https://www.trendyol.com/slazenger/addition-i-kadin-kahve-bej-gunluk-spor-ayakkabisi-p-1143104535?boutiqueId=61&merchantId=4662",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 1214.91,
+      "old_price": 1349.9,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1214.91,
+    "all_time_high": 1214.91,
+    "avg_price": 1214.91,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

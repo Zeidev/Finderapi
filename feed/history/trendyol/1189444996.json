@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1189444996",
+  "name": "Kadın Bordo Düğüm Detaylı Kiraz Charm Aksesuarlı Çapraz Askılı El ve Omuz Çantası",
+  "url": "https://www.trendyol.com/lasso/kadin-bordo-dugum-detayli-kiraz-charm-aksesuarli-capraz-askili-el-ve-omuz-cantasi-p-1189444996?boutiqueId=61&merchantId=736265",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 944.91,
+      "old_price": 1149.9,
+      "discount_pct": 17.8,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 17.8,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 944.91,
+    "all_time_high": 944.91,
+    "avg_price": 944.91,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 17.8,
+    "max_discount_pct": 17.8,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

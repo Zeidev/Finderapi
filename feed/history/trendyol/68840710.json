@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "68840710",
+  "name": "Apple Watch Uyumlu Deri Kordon 42-44-45mm Slim LE01N",
+  "url": "https://www.trendyol.com/bouletta/apple-watch-uyumlu-deri-kordon-42-44-45mm-slim-le01n-p-68840710?boutiqueId=61&merchantId=108273",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 1440.0,
+      "old_price": 1800.0,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1440.0,
+    "all_time_high": 1440.0,
+    "avg_price": 1440.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

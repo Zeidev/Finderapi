@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "1045595871",
+  "name": "X300 Pro 16 GB Ram 512 GB",
+  "url": "https://www.trendyol.com/vivo/x300-pro-16-gb-ram-512-gb-p-1045595871?boutiqueId=61&merchantId=933338",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 76999.0,
+      "old_price": 94999.0,
+      "discount_pct": 18.9,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 10 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.9,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 76999.0,
+    "all_time_high": 76999.0,
+    "avg_price": 76999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.9,
+    "max_discount_pct": 18.9,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

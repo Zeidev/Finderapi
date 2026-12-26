@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1195087099",
+  "name": "Daısy Kadın Kürklü Kaz Tüyü Parlak Şişme Mont Siyah",
+  "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 6799.99,
+      "old_price": 7999.99,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 6799.99,
+    "all_time_high": 6799.99,
+    "avg_price": 6799.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

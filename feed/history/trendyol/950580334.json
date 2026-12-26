@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "950580334",
+  "name": "UA Fat Tire Venture Pro",
+  "url": "https://www.trendyol.com/under-armour/ua-fat-tire-venture-pro-p-950580334?boutiqueId=61&merchantId=926688",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 3700.0,
+      "old_price": 7400.0,
+      "discount_pct": 50.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 50.0,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3700.0,
+    "all_time_high": 3700.0,
+    "avg_price": 3700.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 50.0,
+    "max_discount_pct": 50.0,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1203217872",
+  "name": "Kadın Kahverengi Günlük Sneaker Spor Ayakkabı 090",
+  "url": "https://www.trendyol.com/solazer/kadin-kahverengi-gunluk-sneaker-spor-ayakkabi-090-p-1203217872?boutiqueId=61&merchantId=256998",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 339.9,
+      "old_price": 826.07,
+      "discount_pct": 58.9,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 58.9,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 339.9,
+    "all_time_high": 339.9,
+    "avg_price": 339.9,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 58.9,
+    "max_discount_pct": 58.9,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

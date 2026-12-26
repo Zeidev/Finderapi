@@ -1,0 +1,38 @@
+{
+  "source": "trendyolmilla",
+  "id": "1205885927",
+  "name": "Siyah Yumuşak Dokulu Kadın Püsküllü Şal TAKAW27SL00001",
+  "url": "https://www.trendyol.com/trendyolmilla-shoes/siyah-yumusak-dokulu-kadin-puskullu-sal-takaw27sl00001-p-1205885927?boutiqueId=651724&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 644.99,
+      "old_price": 729.0,
+      "discount_pct": 11.5,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 11.5,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 644.99,
+    "all_time_high": 644.99,
+    "avg_price": 644.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 11.5,
+    "max_discount_pct": 11.5,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

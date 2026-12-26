@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "666811870",
+  "name": "Siyah Kabartmalı Kumaş Shopper Çanta -Okul Omuz Çantası",
+  "url": "https://www.trendyol.com/woys/siyah-kabartmali-kumas-shopper-canta-okul-omuz-cantasi-p-666811870?boutiqueId=61&merchantId=203786",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 270.0,
+      "old_price": 300.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 270.0,
+    "all_time_high": 270.0,
+    "avg_price": 270.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

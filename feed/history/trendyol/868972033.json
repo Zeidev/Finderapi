@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "868972033",
+  "name": "Espresso Latte Cappuccino Kahve Makinesi Süt Köpürtücülü 20bar Basınçlı 1,2lt Em-01 Ristretto",
+  "url": "https://www.trendyol.com/fressi/espresso-latte-cappuccino-kahve-makinesi-sut-kopurtuculu-20bar-basincli-1-2lt-em-01-ristretto-p-868972033?boutiqueId=61&merchantId=4651",
+  "history": [
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 5046.0,
+      "old_price": 6499.0,
+      "discount_pct": 22.4,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T03:16:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 22.4,
+      "last_seen_at": "2026-12-26T03:16:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 5046.0,
+    "all_time_high": 5046.0,
+    "avg_price": 5046.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 22.4,
+    "max_discount_pct": 22.4,
+    "last_discount_at": "2026-12-26T03:16:50+00:00"
+  }
+}

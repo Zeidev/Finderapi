@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T23:29:35+00:00",
+  "generated_at": "2026-12-26T03:16:50+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 101,
-    "verified_count": 56,
-    "products_tracked": 177,
-    "avg_discount_pct": 21.6,
-    "price_drop_count": 0
+    "deal_count": 110,
+    "verified_count": 64,
+    "products_tracked": 199,
+    "avg_discount_pct": 21.1,
+    "price_drop_count": 1
   },
   "by_source": {
     "trendyol": {
-      "deals": 71,
-      "verified": 53,
-      "avg_discount_pct": 23.0,
+      "deals": 78,
+      "verified": 59,
+      "avg_discount_pct": 22.4,
       "max_discount_pct": 66.7,
       "average_rating": 4.2
     },
@@ -29,9 +29,9 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 3,
-      "verified": 3,
-      "avg_discount_pct": 16.1,
+      "deals": 5,
+      "verified": 5,
+      "avg_discount_pct": 14.0,
       "max_discount_pct": 20.4,
       "average_rating": 4.0
     }
@@ -48,6 +48,15 @@
     },
     {
       "source": "trendyol",
+      "id": "1120722567",
+      "name": "Konos Speed Trail ATR Kadın Ayakkabı",
+      "price": 7799.96,
+      "old_price": 19499.9,
+      "discount_pct": 60.0,
+      "url": "https://www.trendyol.com/columbia/konos-speed-trail-atr-kadin-ayakkabi-p-1120722567?boutiqueId=61&merchantId=492363"
+    },
+    {
+      "source": "trendyol",
       "id": "458904548",
       "name": "Mi Robot Vacuum S10t 8000pa Akıllı Robot Süpürge",
       "price": 11499.0,
@@ -57,12 +66,12 @@
     },
     {
       "source": "trendyol",
-      "id": "844048329",
-      "name": "Mirage Edp Kadın Parfüm 50ml | Çiçeksi -Odunsu- Kremsi | Portakal Çiçeği, Sümbülteber, Vanilya, Misk",
-      "price": 549.0,
-      "old_price": 1199.0,
-      "discount_pct": 54.2,
-      "url": "https://www.trendyol.com/illusione/mirage-edp-kadin-parfum-50ml-ciceksi-odunsu-kremsi-portakal-cicegi-sumbulteber-vanilya-misk-p-844048329?boutiqueId=61&merchantId=1194094"
+      "id": "1203217872",
+      "name": "Kadın Kahverengi Günlük Sneaker Spor Ayakkabı 090",
+      "price": 339.9,
+      "old_price": 826.07,
+      "discount_pct": 58.9,
+      "url": "https://www.trendyol.com/solazer/kadin-kahverengi-gunluk-sneaker-spor-ayakkabi-090-p-1203217872?boutiqueId=61&merchantId=256998"
     },
     {
       "source": "trendyol",
@@ -75,30 +84,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1194403383",
-      "name": "HİPNOSİA EDP Kadın Parfüm 50 ml Kalıcı Vanilya-Amber-Misk Oryantal Koku",
-      "price": 199.0,
-      "old_price": 423.5,
-      "discount_pct": 53.0,
-      "url": "https://www.trendyol.com/demesi/hipnosia-edp-kadin-parfum-50-ml-kalici-vanilya-amber-misk-oryantal-koku-p-1194403383?boutiqueId=61&merchantId=865176"
-    },
-    {
-      "source": "trendyol",
-      "id": "1207462735",
-      "name": "PERFUMES ONYX NOIR EDP 100 ML",
-      "price": 1374.0,
-      "old_price": 2748.0,
+      "id": "950580334",
+      "name": "UA Fat Tire Venture Pro",
+      "price": 3700.0,
+      "old_price": 7400.0,
       "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/thalia/perfumes-onyx-noir-edp-100-ml-p-1207462735?boutiqueId=61&merchantId=144133"
-    },
-    {
-      "source": "trendyol",
-      "id": "1103245976",
-      "name": "Caven III TDP 409170-01 Unisex Spor Ayakkabı",
-      "price": 2499.5,
-      "old_price": 4999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/puma/caven-iii-tdp-409170-01-unisex-spor-ayakkabi-p-1103245976?boutiqueId=61&merchantId=62"
+      "url": "https://www.trendyol.com/under-armour/ua-fat-tire-venture-pro-p-950580334?boutiqueId=61&merchantId=926688"
     },
     {
       "source": "trendyol",
@@ -126,7 +117,26 @@
       "old_price": 2599.99,
       "discount_pct": 40.0,
       "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
+    },
+    {
+      "source": "trendyol",
+      "id": "1244533276",
+      "name": "Kahverengi Omuz Çantası 1913976-70230",
+      "price": 959.99,
+      "old_price": 1599.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
     }
   ],
-  "price_drops": []
+  "price_drops": [
+    {
+      "source": "trendyol",
+      "id": "856865482",
+      "name": "Kadın Siyah Oversize Dik Yaka Şişme Mont",
+      "price": 1154.86,
+      "previous_price": 1319.77,
+      "discount_pct": 12.5,
+      "url": "https://www.trendyol.com/lia-blanco-s/kadin-siyah-oversize-dik-yaka-sisme-mont-p-856865482?boutiqueId=61&merchantId=654815"
+    }
+  ]
 }

@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "1120722567",
+  "name": "Konos Speed Trail ATR Kadın Ayakkabı",
+  "url": "https://www.trendyol.com/columbia/konos-speed-trail-atr-kadin-ayakkabi-p-1120722567?boutiqueId=61&merchantId=492363",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 7799.96
+    },
+    {
+      "at": "2026-12-26T03:16:50+00:00",
+      "price": 7799.96,
+      "old_price": 19499.9,
+      "discount_pct": 60.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 7799.96,
+    "all_time_high": 7799.96,
+    "avg_price": 7799.96,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}
