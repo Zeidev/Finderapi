@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1202644267",
+  "name": "Abra A5 V22.5.7 Intel Core 7 230H 8 GB RAM 500 GB SSD 4 GB RTX 3050 Windows 11 15,6\" FHD 144 Hz Oyun Bilgisayarı",
+  "url": "https://www.trendyol.com/monster/abra-a5-v22-5-7-intel-core-7-230h-8-gb-ram-500-gb-ssd-4-gb-rtx-3050-windows-11-15-6-fhd-144-hz-oyun-bilgisayari-p-1202644267?boutiqueId=689770&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 39999.0,
+      "old_price": 44579.0,
+      "discount_pct": 10.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.3,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 39999.0,
+    "all_time_high": 39999.0,
+    "avg_price": 39999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.3,
+    "max_discount_pct": 10.3,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

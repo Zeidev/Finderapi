@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "1244783399",
+  "name": "Kadın Manolya Mont 50328728-VR211",
+  "url": "https://www.trendyol.com/u-s-polo-assn/kadin-manolya-mont-50328728-vr211-p-1244783399?boutiqueId=61&merchantId=163",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 2124.97
+    },
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 2124.97,
+      "old_price": 4999.95,
+      "discount_pct": 57.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 57.5,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2124.97,
+    "all_time_high": 2124.97,
+    "avg_price": 2124.97,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 57.5,
+    "max_discount_pct": 57.5,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1178510759",
+  "name": "Kırmızı çift kollu retro el atarisi 400 oyunlu 3.0 inç ekran bluetooth yok - Elektronik",
+  "url": "https://www.trendyol.com/genel-markalar/kirmizi-cift-kollu-retro-el-atarisi-400-oyunlu-3-0-inc-ekran-bluetooth-yok-elektronik-p-1178510759?boutiqueId=61&merchantId=121458",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 378.9,
+      "old_price": 421.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Bugün Fiyatı Düşenler",
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 378.9,
+    "all_time_high": 378.9,
+    "avg_price": 378.9,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "source": "trendyol",
+  "id": "385262616",
+  "name": "Afrodizyak Etkili - Kadın Parfüm - Soleil Levant 100 ml Extrait De Parfum",
+  "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-kadin-parfum-soleil-levant-100-ml-extrait-de-parfum-p-385262616?boutiqueId=61&merchantId=1146336",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 1328.4,
+      "old_price": 1592.0,
+      "discount_pct": 16.6,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 10 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 16.6,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1328.4,
+    "all_time_high": 1328.4,
+    "avg_price": 1328.4,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 16.6,
+    "max_discount_pct": 16.6,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

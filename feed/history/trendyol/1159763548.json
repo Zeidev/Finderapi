@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1159763548",
+  "name": "Carey Kadın Sneaker",
+  "url": "https://www.trendyol.com/guess/carey-kadin-sneaker-p-1159763548?boutiqueId=61&merchantId=194194",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 3599.0,
+      "old_price": 4199.0,
+      "discount_pct": 14.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.3,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3599.0,
+    "all_time_high": 3599.0,
+    "avg_price": 3599.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.3,
+    "max_discount_pct": 14.3,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

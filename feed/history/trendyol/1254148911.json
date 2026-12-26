@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1254148911",
+  "name": "18 Pro 5g 512 GB 12 GB Ram (Xiaomi Türkiye Garantili) Kozmik Mavi",
+  "url": "https://www.trendyol.com/xiaomi/18-pro-5g-512-gb-12-gb-ram-xiaomi-turkiye-garantili-kozmik-mavi-p-1254148911?boutiqueId=61&merchantId=984136",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 119999.0,
+      "old_price": 134999.0,
+      "discount_pct": 11.1,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 11.1,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 119999.0,
+    "all_time_high": 119999.0,
+    "avg_price": 119999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 11.1,
+    "max_discount_pct": 11.1,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

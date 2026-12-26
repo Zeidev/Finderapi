@@ -1,0 +1,37 @@
+{
+  "source": "trendyolmilla",
+  "id": "1197708114",
+  "name": "Bordo Polo Yaka Fitted/Vücuda Oturan Slogan Baskılı Esnek Örme T-Shirt TWOAW27TS00120",
+  "url": "https://www.trendyol.com/trendyolmilla/bordo-polo-yaka-fitted-vucuda-oturan-slogan-baskili-esnek-orme-t-shirt-twoaw27ts00120-p-1197708114?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 259.0,
+      "old_price": 329.0,
+      "discount_pct": 21.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 21.3,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 259.0,
+    "all_time_high": 259.0,
+    "avg_price": 259.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 21.3,
+    "max_discount_pct": 21.3,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

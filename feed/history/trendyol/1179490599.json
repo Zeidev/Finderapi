@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1179490599",
+  "name": "Kadın Regular Fit Kapüşonlu Beyaz Şişme Mont",
+  "url": "https://www.trendyol.com/lacoste/kadin-regular-fit-kapusonlu-beyaz-sisme-mont-p-1179490599?boutiqueId=61&merchantId=1920",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 17242.0,
+      "old_price": 22990.0,
+      "discount_pct": 25.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 25.0,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 17242.0,
+    "all_time_high": 17242.0,
+    "avg_price": 17242.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 25.0,
+    "max_discount_pct": 25.0,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

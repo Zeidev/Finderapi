@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1042404740",
+  "name": "Victus 15-FB3038NT BX9U9EA 6GB RTX4050 AMD Ryzen 7 7445H 16GB 512GB SSD 15.6\" FHD 144Hz FreeDOS",
+  "url": "https://www.trendyol.com/hp/victus-15-fb3038nt-bx9u9ea-6gb-rtx4050-amd-ryzen-7-7445h-16gb-512gb-ssd-15-6-fhd-144hz-freedos-p-1042404740?boutiqueId=61&merchantId=114271",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 54899.0,
+      "old_price": 62999.0,
+      "discount_pct": 12.9,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.9,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 54899.0,
+    "all_time_high": 54899.0,
+    "avg_price": 54899.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.9,
+    "max_discount_pct": 12.9,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T03:16:50+00:00",
+  "generated_at": "2026-12-26T10:26:29+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 110,
-    "verified_count": 64,
-    "products_tracked": 199,
-    "avg_discount_pct": 21.1,
+    "deal_count": 115,
+    "verified_count": 70,
+    "products_tracked": 220,
+    "avg_discount_pct": 20.9,
     "price_drop_count": 1
   },
   "by_source": {
     "trendyol": {
-      "deals": 78,
-      "verified": 59,
-      "avg_discount_pct": 22.4,
-      "max_discount_pct": 66.7,
+      "deals": 82,
+      "verified": 64,
+      "avg_discount_pct": 22.1,
+      "max_discount_pct": 85.0,
       "average_rating": 4.2
     },
     "hepsiburada": {
@@ -29,14 +29,23 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 5,
-      "verified": 5,
-      "avg_discount_pct": 14.0,
-      "max_discount_pct": 20.4,
-      "average_rating": 4.0
+      "deals": 6,
+      "verified": 6,
+      "avg_discount_pct": 15.2,
+      "max_discount_pct": 21.3,
+      "average_rating": 4.1
     }
   },
   "top_discounts": [
+    {
+      "source": "trendyol",
+      "id": "1274421605",
+      "name": "Gold Aura Parfüm EDP 50 ml",
+      "price": 1499.0,
+      "old_price": 10000.0,
+      "discount_pct": 85.0,
+      "url": "https://www.trendyol.com/the-touch-by-seda-altin/gold-aura-parfum-edp-50-ml-p-1274421605?boutiqueId=61&merchantId=285256"
+    },
     {
       "source": "trendyol",
       "id": "1180513610",
@@ -66,12 +75,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1203217872",
-      "name": "Kadın Kahverengi Günlük Sneaker Spor Ayakkabı 090",
-      "price": 339.9,
-      "old_price": 826.07,
-      "discount_pct": 58.9,
-      "url": "https://www.trendyol.com/solazer/kadin-kahverengi-gunluk-sneaker-spor-ayakkabi-090-p-1203217872?boutiqueId=61&merchantId=256998"
+      "id": "1244783399",
+      "name": "Kadın Manolya Mont 50328728-VR211",
+      "price": 2124.97,
+      "old_price": 4999.95,
+      "discount_pct": 57.5,
+      "url": "https://www.trendyol.com/u-s-polo-assn/kadin-manolya-mont-50328728-vr211-p-1244783399?boutiqueId=61&merchantId=163"
     },
     {
       "source": "trendyol",
@@ -81,15 +90,6 @@
       "old_price": 1199.0,
       "discount_pct": 54.2,
       "url": "https://www.trendyol.com/illusione/lumiere-edp-kadin-parfum-50ml-tatli-vanilya-gurme-narenciye-muge-orkide-misk-p-1276159224?boutiqueId=61&merchantId=1194094"
-    },
-    {
-      "source": "trendyol",
-      "id": "950580334",
-      "name": "UA Fat Tire Venture Pro",
-      "price": 3700.0,
-      "old_price": 7400.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/under-armour/ua-fat-tire-venture-pro-p-950580334?boutiqueId=61&merchantId=926688"
     },
     {
       "source": "trendyol",

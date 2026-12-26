@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1274421605",
+  "name": "Gold Aura Parfüm EDP 50 ml",
+  "url": "https://www.trendyol.com/the-touch-by-seda-altin/gold-aura-parfum-edp-50-ml-p-1274421605?boutiqueId=61&merchantId=285256",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 1499.0,
+      "old_price": 10000.0,
+      "discount_pct": 85.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 85.0,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1499.0,
+    "all_time_high": 1499.0,
+    "avg_price": 1499.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 85.0,
+    "max_discount_pct": 85.0,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

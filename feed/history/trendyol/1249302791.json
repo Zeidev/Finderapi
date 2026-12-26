@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1249302791",
+  "name": "SHDEl Oyun Konsolu J36 Ultra | WiFi Destekli Retro Oyun Makinesi | 20.000+ Oyun | 3.5 İnç HD Ekran | 3000mAh - Siyah",
+  "url": "https://www.trendyol.com/shd/shdel-oyun-konsolu-j36-ultra-wifi-destekli-retro-oyun-makinesi-20-000-oyun-3-5-inc-hd-ekran-3000mah-siyah-p-1249302791?boutiqueId=61&merchantId=121458",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 3149.1,
+      "old_price": 3499.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T10:26:29+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-26T10:26:29+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3149.1,
+    "all_time_high": 3149.1,
+    "avg_price": 3149.1,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-26T10:26:29+00:00"
+  }
+}

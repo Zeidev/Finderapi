@@ -1,0 +1,32 @@
+{
+  "source": "trendyol",
+  "id": "882557595",
+  "name": "Ultraboost 5 Ayakkabı",
+  "url": "https://www.trendyol.com/adidas/ultraboost-5-ayakkabi-p-882557595?boutiqueId=61&merchantId=492363",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 7019.35
+    },
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 7019.35,
+      "old_price": 10799.0,
+      "discount_pct": 35.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 7019.35,
+    "all_time_high": 7019.35,
+    "avg_price": 7019.35,
+    "price_changes": 2,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

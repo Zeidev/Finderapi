@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1160926341",
+  "name": "Giglio Spor Omuz Çantası Pembe",
+  "url": "https://www.trendyol.com/shule-bags/giglio-spor-omuz-cantasi-pembe-p-1160926341?boutiqueId=61&merchantId=114814",
+  "history": [
+    {
+      "at": "2026-12-26T10:26:29+00:00",
+      "price": 794.9,
+      "old_price": 899.9,
+      "discount_pct": 11.7,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 794.9,
+    "all_time_high": 794.9,
+    "avg_price": 794.9,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}
