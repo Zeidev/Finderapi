@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "782775369",
+  "name": "Air Pro Cook Duo Tandır XXXL 8 Litre Airfryer Fritöz Space Gray Black 8 Kişilik",
+  "url": "https://www.trendyol.com/karaca/air-pro-cook-duo-tandir-xxxl-8-litre-airfryer-fritoz-space-gray-black-8-kisilik-p-782775369?boutiqueId=61&merchantId=253958",
+  "history": [
+    {
+      "at": "2026-12-26T20:36:39+00:00",
+      "price": 5399.1,
+      "old_price": 5999.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T20:36:39+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-26T20:36:39+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 5399.1,
+    "all_time_high": 5399.1,
+    "avg_price": 5399.1,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-26T20:36:39+00:00"
+  }
+}

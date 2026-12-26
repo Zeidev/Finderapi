@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1250170772",
+  "name": "24Y314-8 GRİ BEYAZ YÜKSEK TABAN SPOR AYAKKABI",
+  "url": "https://www.trendyol.com/guja/24y314-8-gri-beyaz-yuksek-taban-spor-ayakkabi-p-1250170772?boutiqueId=61&merchantId=741995",
+  "history": [
+    {
+      "at": "2026-12-26T20:36:39+00:00",
+      "price": 2660.0,
+      "old_price": 3000.0,
+      "discount_pct": 11.3,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2660.0,
+    "all_time_high": 2660.0,
+    "avg_price": 2660.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

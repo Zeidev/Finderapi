@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1047056276",
+  "name": "Kışlık Kürk Yaka Orta Boy Kadın Mont",
+  "url": "https://www.trendyol.com/toridas/kislik-kurk-yaka-orta-boy-kadin-mont-p-1047056276?boutiqueId=61&merchantId=895164",
+  "history": [
+    {
+      "at": "2026-12-26T20:36:39+00:00",
+      "price": 1740.98,
+      "old_price": 1952.67,
+      "discount_pct": 10.8,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1740.98,
+    "all_time_high": 1740.98,
+    "avg_price": 1740.98,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

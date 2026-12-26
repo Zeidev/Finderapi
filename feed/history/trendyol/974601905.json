@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "974601905",
+  "name": "Belted Midweight Puffer Kadın Siyah Mont",
+  "url": "https://www.trendyol.com/calvin-klein/belted-midweight-puffer-kadin-siyah-mont-p-974601905?boutiqueId=61&merchantId=824",
+  "history": [
+    {
+      "at": "2026-12-26T20:36:39+00:00",
+      "price": 8984.81,
+      "old_price": 11500.0,
+      "discount_pct": 21.9,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T20:36:39+00:00",
+      "ended_at": null,
+      "max_discount_pct": 21.9,
+      "last_seen_at": "2026-12-26T20:36:39+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 8984.81,
+    "all_time_high": 8984.81,
+    "avg_price": 8984.81,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 21.9,
+    "max_discount_pct": 21.9,
+    "last_discount_at": "2026-12-26T20:36:39+00:00"
+  }
+}

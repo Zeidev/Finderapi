@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1192959446",
+  "name": "Amaze Puff Kapüşonlu Kadın Kaz Tüyü Mont",
+  "url": "https://www.trendyol.com/columbia/amaze-puff-kapusonlu-kadin-kaz-tuyu-mont-p-1192959446?boutiqueId=61&merchantId=100",
+  "history": [
+    {
+      "at": "2026-12-26T20:36:39+00:00",
+      "price": 16999.15,
+      "old_price": 19999.0,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 16999.15,
+    "all_time_high": 16999.15,
+    "avg_price": 16999.15,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

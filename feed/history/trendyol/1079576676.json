@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1079576676",
+  "name": "Honor Pad 10/Pad 20/Pad 20 Pro 12.1 inç Kılıf Kalem Bölmeli Katlanabilir Akıllı Uyku Modlu Standlı Yumuşak Silikon",
+  "url": "https://www.trendyol.com/m-tk-moveteck/honor-pad-10-pad-20-pad-20-pro-12-1-inc-kilif-kalem-bolmeli-katlanabilir-akilli-uyku-modlu-standli-yumusak-silikon-p-1079576676?boutiqueId=61&merchantId=193621",
+  "history": [
+    {
+      "at": "2026-12-26T20:36:39+00:00",
+      "price": 782.91,
+      "old_price": 869.9,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T20:36:39+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-26T20:36:39+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 782.91,
+    "all_time_high": 782.91,
+    "avg_price": 782.91,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-26T20:36:39+00:00"
+  }
+}

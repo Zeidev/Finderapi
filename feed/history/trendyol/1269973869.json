@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1269973869",
+  "name": "Su ve Soğuğa Karşı Dayanıklı Erkek Kışlık Bot Outdoor Ayakkabısı XT-Evr Siyah",
+  "url": "https://www.trendyol.com/salomon/su-ve-soguga-karsi-dayanikli-erkek-kislik-bot-outdoor-ayakkabisi-xt-evr-siyah-p-1269973869?boutiqueId=61&merchantId=416518",
+  "history": [
+    {
+      "at": "2026-12-26T20:36:39+00:00",
+      "price": 5847.14,
+      "old_price": 6799.0,
+      "discount_pct": 14.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T20:36:39+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.0,
+      "last_seen_at": "2026-12-26T20:36:39+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 5847.14,
+    "all_time_high": 5847.14,
+    "avg_price": 5847.14,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.0,
+    "max_discount_pct": 14.0,
+    "last_discount_at": "2026-12-26T20:36:39+00:00"
+  }
+}

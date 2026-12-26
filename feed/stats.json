@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:33:54+00:00",
+  "generated_at": "2026-12-26T20:36:39+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 105,
-    "verified_count": 56,
-    "products_tracked": 234,
-    "avg_discount_pct": 21.2,
+    "deal_count": 99,
+    "verified_count": 50,
+    "products_tracked": 251,
+    "avg_discount_pct": 19.1,
     "price_drop_count": 1
   },
   "by_source": {
     "trendyol": {
-      "deals": 73,
-      "verified": 51,
-      "avg_discount_pct": 22.7,
+      "deals": 67,
+      "verified": 45,
+      "avg_discount_pct": 19.6,
       "max_discount_pct": 85.0,
-      "average_rating": 4.2
+      "average_rating": 4.3
     },
     "hepsiburada": {
       "deals": 27,
@@ -31,9 +31,9 @@
     "trendyolmilla": {
       "deals": 5,
       "verified": 5,
-      "avg_discount_pct": 14.3,
-      "max_discount_pct": 20.4,
-      "average_rating": 4.1
+      "avg_discount_pct": 15.8,
+      "max_discount_pct": 21.3,
+      "average_rating": 4.3
     }
   },
   "top_discounts": [
@@ -54,15 +54,6 @@
       "old_price": 599.9,
       "discount_pct": 66.7,
       "url": "https://www.trendyol.com/purpleart/kadin-haki-dugum-detayli-kapakli-capraz-canta-gunluk-omuz-cantasi-p-1180513610?boutiqueId=61&merchantId=512256"
-    },
-    {
-      "source": "trendyol",
-      "id": "1120722567",
-      "name": "Konos Speed Trail ATR Kadın Ayakkabı",
-      "price": 7799.96,
-      "old_price": 19499.9,
-      "discount_pct": 60.0,
-      "url": "https://www.trendyol.com/columbia/konos-speed-trail-atr-kadin-ayakkabi-p-1120722567?boutiqueId=61&merchantId=492363"
     },
     {
       "source": "trendyol",
@@ -93,15 +84,6 @@
     },
     {
       "source": "trendyol",
-      "id": "881278991",
-      "name": "Jasmine Parfüm 100 ML EDP",
-      "price": 299.99,
-      "old_price": 599.99,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/penti/jasmine-parfum-100-ml-edp-p-881278991?boutiqueId=61&merchantId=4442"
-    },
-    {
-      "source": "trendyol",
       "id": "279708971",
       "name": "Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber",
       "price": 619.0,
@@ -126,6 +108,24 @@
       "old_price": 1599.99,
       "discount_pct": 40.0,
       "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZ4NTK",
+      "name": "Mango Kids Kapüşonlu kapitone anorak",
+      "price": 1099.99,
+      "old_price": 1799.99,
+      "discount_pct": 38.9,
+      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZ55Z5",
+      "name": "Mango Kids Kapüşonlu kapitone anorak",
+      "price": 1099.99,
+      "old_price": 1799.99,
+      "discount_pct": 38.9,
+      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ55Z5"
     }
   ],
   "price_drops": [
@@ -133,8 +133,8 @@
       "source": "trendyol",
       "id": "672471753",
       "name": "Pro 2 Kablosuz Kulak İçi Bluetooth Kulaklık Mikrofonlu Dokunmatik Kontrollü iOS ve Android Uyumlu",
-      "price": 506.7,
-      "previous_price": 507.6,
+      "price": 503.23,
+      "previous_price": 506.7,
       "discount_pct": 10.0,
       "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
     }

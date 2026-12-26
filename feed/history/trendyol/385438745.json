@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "385438745",
+  "name": "Afrodizyak Etkili - Love Story 100 ml Extrait De Parfum Kadın Parfüm",
+  "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-love-story-100-ml-extrait-de-parfum-kadin-parfum-p-385438745?boutiqueId=61&merchantId=1146336",
+  "history": [
+    {
+      "at": "2026-12-26T20:36:39+00:00",
+      "price": 1414.54,
+      "old_price": 1592.0,
+      "discount_pct": 11.1,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-26T20:36:39+00:00",
+      "ended_at": null,
+      "max_discount_pct": 11.1,
+      "last_seen_at": "2026-12-26T20:36:39+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1414.54,
+    "all_time_high": 1414.54,
+    "avg_price": 1414.54,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 11.1,
+    "max_discount_pct": 11.1,
+    "last_discount_at": "2026-12-26T20:36:39+00:00"
+  }
+}
