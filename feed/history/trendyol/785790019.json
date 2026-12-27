@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "785790019",
+  "name": "Miskul Tahare Unisex Parfüm 50 ml",
+  "url": "https://www.trendyol.com/miskhane/miskul-tahare-unisex-parfum-50-ml-p-785790019?boutiqueId=61&merchantId=355051",
+  "history": [
+    {
+      "at": "2026-12-27T00:16:56+00:00",
+      "price": 682.5,
+      "old_price": 975.0,
+      "discount_pct": 30.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T00:16:56+00:00",
+      "ended_at": null,
+      "max_discount_pct": 30.0,
+      "last_seen_at": "2026-12-27T00:16:56+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 682.5,
+    "all_time_high": 682.5,
+    "avg_price": 682.5,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 30.0,
+    "max_discount_pct": 30.0,
+    "last_discount_at": "2026-12-27T00:16:56+00:00"
+  }
+}

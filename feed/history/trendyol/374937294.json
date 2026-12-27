@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "374937294",
+  "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
+  "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500",
+  "history": [
+    {
+      "at": "2026-12-27T00:16:56+00:00",
+      "price": 19325.0,
+      "old_price": 38650.0,
+      "discount_pct": 50.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 19325.0,
+    "all_time_high": 19325.0,
+    "avg_price": 19325.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

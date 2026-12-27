@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1273897871",
+  "name": "LOLİTA Yumuşak Dokunuşlu Oversize Premium Peluş Mont",
+  "url": "https://www.trendyol.com/ginger-love/lolita-yumusak-dokunuslu-oversize-premium-pelus-mont-p-1273897871?boutiqueId=61&merchantId=1027814",
+  "history": [
+    {
+      "at": "2026-12-27T00:16:56+00:00",
+      "price": 1399.0,
+      "old_price": 2199.0,
+      "discount_pct": 36.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T00:16:56+00:00",
+      "ended_at": null,
+      "max_discount_pct": 36.4,
+      "last_seen_at": "2026-12-27T00:16:56+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1399.0,
+    "all_time_high": 1399.0,
+    "avg_price": 1399.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 36.4,
+    "max_discount_pct": 36.4,
+    "last_discount_at": "2026-12-27T00:16:56+00:00"
+  }
+}

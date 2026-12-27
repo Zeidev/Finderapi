@@ -1,0 +1,37 @@
+{
+  "source": "trendyolmilla",
+  "id": "1138877685",
+  "name": "Siyah %100 Pamuk Düz Regular Kalıp Asimetrik Yaka Kısa Kol Örme T-Shirt TWOAW27TS00007",
+  "url": "https://www.trendyol.com/trendyolmilla/siyah-100-pamuk-duz-regular-kalip-asimetrik-yaka-kisa-kol-orme-t-shirt-twoaw27ts00007-p-1138877685?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-27T00:16:56+00:00",
+      "price": 179.0,
+      "old_price": 209.0,
+      "discount_pct": 14.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T00:16:56+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.4,
+      "last_seen_at": "2026-12-27T00:16:56+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 179.0,
+    "all_time_high": 179.0,
+    "avg_price": 179.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.4,
+    "max_discount_pct": 14.4,
+    "last_discount_at": "2026-12-27T00:16:56+00:00"
+  }
+}

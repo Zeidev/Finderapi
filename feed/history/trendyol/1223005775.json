@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1223005775",
+  "name": "Kadın Leopar Desenli Şık Omuz Çantası",
+  "url": "https://www.trendyol.com/che-atelier/kadin-leopar-desenli-sik-omuz-cantasi-p-1223005775?boutiqueId=61&merchantId=537691",
+  "history": [
+    {
+      "at": "2026-12-27T00:16:56+00:00",
+      "price": 499.0,
+      "old_price": 599.0,
+      "discount_pct": 16.7,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 499.0,
+    "all_time_high": 499.0,
+    "avg_price": 499.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

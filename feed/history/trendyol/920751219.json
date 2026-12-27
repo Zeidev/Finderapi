@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "920751219",
+  "name": "Kadın Beyaz Siyah Sneaker Günlük Spor Ayakkabı 044",
+  "url": "https://www.trendyol.com/solazer/kadin-beyaz-siyah-sneaker-gunluk-spor-ayakkabi-044-p-920751219?boutiqueId=61&merchantId=256998",
+  "history": [
+    {
+      "at": "2026-12-27T00:16:56+00:00",
+      "price": 549.9,
+      "old_price": 907.51,
+      "discount_pct": 39.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T00:16:56+00:00",
+      "ended_at": null,
+      "max_discount_pct": 39.4,
+      "last_seen_at": "2026-12-27T00:16:56+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 549.9,
+    "all_time_high": 549.9,
+    "avg_price": 549.9,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 39.4,
+    "max_discount_pct": 39.4,
+    "last_discount_at": "2026-12-27T00:16:56+00:00"
+  }
+}

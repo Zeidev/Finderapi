@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "969573869",
+  "name": "Tulpar T6 V3.7.3 Intel Core i9 13900HX 16GB RAM 500GB SSD RTX 5070 Ti Windows 11 16\" QHD+ 180 Hz",
+  "url": "https://www.trendyol.com/monster/tulpar-t6-v3-7-3-intel-core-i9-13900hx-16gb-ram-500gb-ssd-rtx-5070-ti-windows-11-16-qhd-180-hz-p-969573869?boutiqueId=61&merchantId=105286",
+  "history": [
+    {
+      "at": "2026-12-27T00:16:56+00:00",
+      "price": 119999.0,
+      "old_price": 139999.0,
+      "discount_pct": 14.3,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 119999.0,
+    "all_time_high": 119999.0,
+    "avg_price": 119999.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

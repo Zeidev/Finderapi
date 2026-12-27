@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T20:36:39+00:00",
+  "generated_at": "2026-12-27T00:16:56+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 99,
-    "verified_count": 50,
-    "products_tracked": 251,
-    "avg_discount_pct": 19.1,
-    "price_drop_count": 1
+    "deal_count": 106,
+    "verified_count": 58,
+    "products_tracked": 271,
+    "avg_discount_pct": 22.9,
+    "price_drop_count": 2
   },
   "by_source": {
     "trendyol": {
-      "deals": 67,
-      "verified": 45,
-      "avg_discount_pct": 19.6,
+      "deals": 75,
+      "verified": 54,
+      "avg_discount_pct": 24.7,
       "max_discount_pct": 85.0,
-      "average_rating": 4.3
+      "average_rating": 4.2
     },
     "hepsiburada": {
       "deals": 27,
@@ -29,9 +29,9 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 5,
-      "verified": 5,
-      "avg_discount_pct": 15.8,
+      "deals": 4,
+      "verified": 4,
+      "avg_discount_pct": 16.5,
       "max_discount_pct": 21.3,
       "average_rating": 4.3
     }
@@ -54,6 +54,15 @@
       "old_price": 599.9,
       "discount_pct": 66.7,
       "url": "https://www.trendyol.com/purpleart/kadin-haki-dugum-detayli-kapakli-capraz-canta-gunluk-omuz-cantasi-p-1180513610?boutiqueId=61&merchantId=512256"
+    },
+    {
+      "source": "trendyol",
+      "id": "982791513",
+      "name": "EVENA - Kadın Küçük Boy Kahverengi Tek Bölmeli Çıkarılabilir Ayarlı Çapraz Askılı Omuz Çantası",
+      "price": 3662.59,
+      "old_price": 9898.9,
+      "discount_pct": 63.0,
+      "url": "https://www.trendyol.com/aldo/evena-kadin-kucuk-boy-kahverengi-tek-bolmeli-cikarilabilir-ayarli-capraz-askili-omuz-cantasi-p-982791513?boutiqueId=61&merchantId=430075"
     },
     {
       "source": "trendyol",
@@ -84,51 +93,51 @@
     },
     {
       "source": "trendyol",
-      "id": "279708971",
-      "name": "Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber",
-      "price": 619.0,
-      "old_price": 1099.0,
-      "discount_pct": 43.7,
-      "url": "https://www.trendyol.com/imprime/muse-edp-kadin-parfum-50ml-ciceksi-meyveli-frenk-uzumu-lavanta-yasemin-vanilya-misk-amber-p-279708971?boutiqueId=61&merchantId=122143"
-    },
-    {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZDCAW",
-      "name": "Mango Tokalı Cepli Omuz Çantası",
-      "price": 1299.99,
-      "old_price": 2299.99,
-      "discount_pct": 43.5,
-      "url": "https://www.hepsiburada.com/mango-tokali-cepli-omuz-cantasi-p-HBCV0000HZDCAW"
+      "id": "637326428",
+      "name": "Poison Aphrodisiac Hypnotic Edt 100 Ml Kadın Parfüm",
+      "price": 499.0,
+      "old_price": 999.0,
+      "discount_pct": 50.1,
+      "url": "https://www.trendyol.com/viterbo-lazio/poison-aphrodisiac-hypnotic-edt-100-ml-kadin-parfum-p-637326428?boutiqueId=61&merchantId=115294"
     },
     {
       "source": "trendyol",
-      "id": "1244533276",
-      "name": "Kahverengi Omuz Çantası 1913976-70230",
-      "price": 959.99,
-      "old_price": 1599.99,
-      "discount_pct": 40.0,
-      "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
+      "id": "1189356145",
+      "name": "Kahverengi Suni Kürk Mont",
+      "price": 8999.5,
+      "old_price": 17999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/network/kahverengi-suni-kurk-mont-p-1189356145?boutiqueId=61&merchantId=267"
     },
     {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ4NTK",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
+      "source": "trendyol",
+      "id": "1200094427",
+      "name": "Siyah Çift Taraflı Mont",
+      "price": 7999.5,
+      "old_price": 15999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
     },
     {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ55Z5",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ55Z5"
+      "source": "trendyol",
+      "id": "374937294",
+      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
+      "price": 19325.0,
+      "old_price": 38650.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500"
     }
   ],
   "price_drops": [
+    {
+      "source": "trendyol",
+      "id": "988636730",
+      "name": "5000 Serisi Islak Kuru Robot Süpürge, Yüksek Emiş Gücü, Otomatik Boşaltma, HomeRun, Gri, XU5100/10",
+      "price": 20683.0,
+      "previous_price": 20683.02,
+      "discount_pct": 17.3,
+      "url": "https://www.trendyol.com/philips/5000-serisi-islak-kuru-robot-supurge-yuksek-emis-gucu-otomatik-bosaltma-homerun-gri-xu5100-10-p-988636730?boutiqueId=61&merchantId=293147"
+    },
     {
       "source": "trendyol",
       "id": "672471753",
@@ -136,7 +145,7 @@
       "price": 503.23,
       "previous_price": 506.7,
       "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
+      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286"
     }
   ]
 }
