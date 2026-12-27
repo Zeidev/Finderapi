@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1263745000",
+  "name": "Kadın el örgüsü büyük boy kahverengi hasır çanta/ kol çantası / el çantası",
+  "url": "https://www.trendyol.com/melosh/kadin-el-orgusu-buyuk-boy-kahverengi-hasir-canta-kol-cantasi-el-cantasi-p-1263745000?boutiqueId=61&merchantId=200649",
+  "history": [
+    {
+      "at": "2026-12-27T18:40:18+00:00",
+      "price": 4729.14,
+      "old_price": 5499.0,
+      "discount_pct": 14.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T18:40:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.0,
+      "last_seen_at": "2026-12-27T18:40:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 4729.14,
+    "all_time_high": 4729.14,
+    "avg_price": 4729.14,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.0,
+    "max_discount_pct": 14.0,
+    "last_discount_at": "2026-12-27T18:40:18+00:00"
+  }
+}

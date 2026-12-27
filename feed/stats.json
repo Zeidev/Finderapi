@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:46:48+00:00",
+  "generated_at": "2026-12-27T18:40:18+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 93,
-    "verified_count": 43,
-    "products_tracked": 292,
-    "avg_discount_pct": 20.4,
+    "deal_count": 101,
+    "verified_count": 53,
+    "products_tracked": 309,
+    "avg_discount_pct": 19.4,
     "price_drop_count": 1
   },
   "by_source": {
     "trendyol": {
-      "deals": 63,
-      "verified": 40,
-      "avg_discount_pct": 21.4,
+      "deals": 71,
+      "verified": 50,
+      "avg_discount_pct": 19.9,
       "max_discount_pct": 66.7,
-      "average_rating": 4.1
+      "average_rating": 4.2
     },
     "hepsiburada": {
       "deals": 27,
@@ -75,15 +75,6 @@
     },
     {
       "source": "trendyol",
-      "id": "374937294",
-      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
-      "price": 19325.0,
-      "old_price": 38650.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500"
-    },
-    {
-      "source": "trendyol",
       "id": "279708971",
       "name": "Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber",
       "price": 619.0,
@@ -111,21 +102,30 @@
     },
     {
       "source": "trendyol",
-      "id": "2851636",
-      "name": "Si Eau de Parfüm Çiçeksi Şipre 30 ml Kadın Parfüm 3605521816511",
-      "price": 3030.0,
-      "old_price": 5050.0,
-      "discount_pct": 40.0,
-      "url": "https://www.trendyol.com/giorgio-armani/si-eau-de-parfum-ciceksi-sipre-30-ml-kadin-parfum-3605521816511-p-2851636?boutiqueId=61&merchantId=236420"
-    },
-    {
-      "source": "trendyol",
       "id": "920751219",
       "name": "Kadın Beyaz Siyah Sneaker Günlük Spor Ayakkabı 044",
       "price": 549.9,
       "old_price": 907.51,
       "discount_pct": 39.4,
       "url": "https://www.trendyol.com/solazer/kadin-beyaz-siyah-sneaker-gunluk-spor-ayakkabi-044-p-920751219?boutiqueId=61&merchantId=256998"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZ4NTK",
+      "name": "Mango Kids Kapüşonlu kapitone anorak",
+      "price": 1099.99,
+      "old_price": 1799.99,
+      "discount_pct": 38.9,
+      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZ55Z5",
+      "name": "Mango Kids Kapüşonlu kapitone anorak",
+      "price": 1099.99,
+      "old_price": 1799.99,
+      "discount_pct": 38.9,
+      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ55Z5"
     }
   ],
   "price_drops": [
@@ -136,7 +136,7 @@
       "price": 503.23,
       "previous_price": 506.7,
       "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286"
+      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
     }
   ]
 }

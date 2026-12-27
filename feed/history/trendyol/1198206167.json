@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1198206167",
+  "name": "Kadın Charm'lı Teknik Kumaş Tote Çanta",
+  "url": "https://www.trendyol.com/parfois/kadin-charm-li-teknik-kumas-tote-canta-p-1198206167?boutiqueId=61&merchantId=1041846",
+  "history": [
+    {
+      "at": "2026-12-27T18:40:18+00:00",
+      "price": 1499.99,
+      "old_price": 2099.99,
+      "discount_pct": 28.6,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T18:40:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 28.6,
+      "last_seen_at": "2026-12-27T18:40:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1499.99,
+    "all_time_high": 1499.99,
+    "avg_price": 1499.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 28.6,
+    "max_discount_pct": 28.6,
+    "last_discount_at": "2026-12-27T18:40:18+00:00"
+  }
+}

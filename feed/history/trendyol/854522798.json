@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "854522798",
+  "name": "Huawei Matepad Se 11\" Inç 2024 Uyumlu Tablet Kılıf 360 Derece Tam Koruma Standlı Kapaklı Dönen Zırh",
+  "url": "https://www.trendyol.com/m-tk-moveteck/huawei-matepad-se-11-inc-2024-uyumlu-tablet-kilif-360-derece-tam-koruma-standli-kapakli-donen-zirh-p-854522798?boutiqueId=61&merchantId=193621",
+  "history": [
+    {
+      "at": "2026-12-27T18:40:18+00:00",
+      "price": 386.91,
+      "old_price": 429.9,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T18:40:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-27T18:40:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 386.91,
+    "all_time_high": 386.91,
+    "avg_price": 386.91,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-27T18:40:18+00:00"
+  }
+}

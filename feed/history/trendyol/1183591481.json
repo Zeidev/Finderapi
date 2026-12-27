@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1183591481",
+  "name": "Xiaomi Mi Pad 7/7 Pro Mi Pad 8/8 Pro 11.2 inç Uyumlu Kalem Bölmeli Bluetooth Türkçe Q Klavyeli Tablet Kılıfı",
+  "url": "https://www.trendyol.com/m-tk-moveteck/xiaomi-mi-pad-7-7-pro-mi-pad-8-8-pro-11-2-inc-uyumlu-kalem-bolmeli-bluetooth-turkce-q-klavyeli-tablet-kilifi-p-1183591481?boutiqueId=61&merchantId=193621",
+  "history": [
+    {
+      "at": "2026-12-27T18:40:18+00:00",
+      "price": 1439.91,
+      "old_price": 1599.9,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T18:40:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-27T18:40:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1439.91,
+    "all_time_high": 1439.91,
+    "avg_price": 1439.91,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-27T18:40:18+00:00"
+  }
+}

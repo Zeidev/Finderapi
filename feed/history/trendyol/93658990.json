@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "93658990",
+  "name": "408 Kadın 50 ml Parfüm Edp Floral",
+  "url": "https://www.trendyol.com/bargello/408-kadin-50-ml-parfum-edp-floral-p-93658990?boutiqueId=61&merchantId=138065",
+  "history": [
+    {
+      "at": "2026-12-27T18:40:18+00:00",
+      "price": 370.0,
+      "old_price": 599.99,
+      "discount_pct": 38.3,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T18:40:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 38.3,
+      "last_seen_at": "2026-12-27T18:40:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 370.0,
+    "all_time_high": 370.0,
+    "avg_price": 370.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 38.3,
+    "max_discount_pct": 38.3,
+    "last_discount_at": "2026-12-27T18:40:18+00:00"
+  }
+}

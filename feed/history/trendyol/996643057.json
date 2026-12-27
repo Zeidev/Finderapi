@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "996643057",
+  "name": "5000 Serisi Islak Kuru Robot Süpürge, Yüksek Emiş Gücü, Uzun Çalışma Süresi, Gri, XU5000/10",
+  "url": "https://www.trendyol.com/philips/5000-serisi-islak-kuru-robot-supurge-yuksek-emis-gucu-uzun-calisma-suresi-gri-xu5000-10-p-996643057?boutiqueId=61&merchantId=189840",
+  "history": [
+    {
+      "at": "2026-12-27T18:40:18+00:00",
+      "price": 12390.0,
+      "old_price": 17990.0,
+      "discount_pct": 31.1,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T18:40:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 31.1,
+      "last_seen_at": "2026-12-27T18:40:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 12390.0,
+    "all_time_high": 12390.0,
+    "avg_price": 12390.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 31.1,
+    "max_discount_pct": 31.1,
+    "last_discount_at": "2026-12-27T18:40:18+00:00"
+  }
+}
