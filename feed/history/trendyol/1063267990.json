@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1063267990",
+  "name": "Kadın Günlük Omuz Çantası | Modern Şık Model | Çok Bölmeli - Bej",
+  "url": "https://www.trendyol.com/flomnia/kadin-gunluk-omuz-cantasi-modern-sik-model-cok-bolmeli-bej-p-1063267990?boutiqueId=61&merchantId=1197665",
+  "history": [
+    {
+      "at": "2026-12-27T13:46:48+00:00",
+      "price": 1604.12,
+      "old_price": 1782.36,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1604.12,
+    "all_time_high": 1604.12,
+    "avg_price": 1604.12,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

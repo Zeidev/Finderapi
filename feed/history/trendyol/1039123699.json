@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1039123699",
+  "name": "Kadın Bondit Kumaş Spor Omuz Çantası",
+  "url": "https://www.trendyol.com/set-jones/kadin-bondit-kumas-spor-omuz-cantasi-p-1039123699?boutiqueId=61&merchantId=1108360",
+  "history": [
+    {
+      "at": "2026-12-27T13:46:48+00:00",
+      "price": 687.2,
+      "old_price": 859.0,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T13:46:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-27T13:46:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 687.2,
+    "all_time_high": 687.2,
+    "avg_price": 687.2,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-27T13:46:48+00:00"
+  }
+}

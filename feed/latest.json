@@ -1,18 +1,18 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T06:14:08+00:00",
+  "generated_at": "2026-12-27T13:46:48+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "stats": {
-    "deal_count": 102,
-    "verified_count": 52,
+    "deal_count": 93,
+    "verified_count": 43,
     "by_source": {
       "trendyol": {
-        "deal_count": 72,
-        "verified_count": 49
+        "deal_count": 63,
+        "verified_count": 40
       },
       "hepsiburada": {
         "deal_count": 27,
@@ -1606,73 +1606,6 @@
     },
     {
       "source": "trendyol",
-      "id": "1274421605",
-      "name": "Gold Aura Parfüm EDP 50 ml",
-      "brand": "The Touch By Seda Altın",
-      "category": "Parfüm",
-      "url": "https://www.trendyol.com/the-touch-by-seda-altin/gold-aura-parfum-edp-50-ml-p-1274421605?boutiqueId=61&merchantId=285256",
-      "price": 1499.0,
-      "old_price": 10000.0,
-      "discount_pct": 85.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2074/prod/QC_ENRICHMENT/20261224/14/b3d5e3f3-7c1c-3ce1-9b48-bd77e2402904/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2074/prod/QC_ENRICHMENT/20261224/14/dde4edbe-9cde-358c-a785-2bf1abe330f4/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2076/prod/QC_ENRICHMENT/20261224/14/c84a0025-ad7a-3222-bf3b-fe23fb984e4e/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": null,
-      "rating_count": 0,
-      "merchant": "285256",
-      "trust_signals": [
-        "Süper Fırsat Ürünü",
-        "Son 10 Günün En Düşük Fiyatı",
-        "super-deal"
-      ],
-      "lowest_window": 10,
-      "sponsored": false,
-      "query": "parfüm",
-      "verified": true,
-      "first_seen": "2026-12-26T10:26:29+00:00",
-      "lowest_price": 1499.0,
-      "highest_price": 1499.0,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:26:29+00:00",
-          "price": 1499.0,
-          "old_price": 10000.0,
-          "discount_pct": 85.0,
-          "verified": true,
-          "trust_signals": [
-            "Son 10 Günün En Düşük Fiyatı",
-            "Süper Fırsat Ürünü",
-            "super-deal"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-26T10:26:29+00:00",
-          "ended_at": null,
-          "max_discount_pct": 85.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 1499.0,
-        "all_time_high": 1499.0,
-        "avg_price": 1499.0,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 85.0,
-        "max_discount_pct": 85.0,
-        "last_discount_at": "2026-12-26T10:26:29+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
       "id": "1180513610",
       "name": "Kadın Haki Düğüm Detaylı Kapaklı Çapraz Çanta Günlük Omuz Çantası",
       "brand": "PurpleART",
@@ -1729,7 +1662,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 66.7,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -1742,71 +1675,6 @@
         "avg_discount_pct": 66.7,
         "max_discount_pct": 66.7,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "982791513",
-      "name": "EVENA - Kadın Küçük Boy Kahverengi Tek Bölmeli Çıkarılabilir Ayarlı Çapraz Askılı Omuz Çantası",
-      "brand": "Aldo",
-      "category": "El Çantası",
-      "url": "https://www.trendyol.com/aldo/evena-kadin-kucuk-boy-kahverengi-tek-bolmeli-cikarilabilir-ayarli-capraz-askili-omuz-cantasi-p-982791513?boutiqueId=61&merchantId=430075",
-      "price": 3662.59,
-      "old_price": 9898.9,
-      "discount_pct": 63.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1748/prod/QC_PREP/20250905/04/4dc94635-b03f-3aa2-bb04-64497a385154/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1749/prod/QC_PREP/20250905/04/518a8a3a-2584-32b4-b2a3-2c3b2a6b65e5/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1750/prod/QC_PREP/20250905/04/f2d5999a-990f-3f3a-9abc-0e1d9921d89b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1750/prod/QC_PREP/20250905/04/89a5622f-b089-3f3f-a70d-b79e067c0145/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1748/prod/QC_PREP/20250905/04/7e57ba88-9e16-3528-b3f6-b0275588c24f/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 5.0,
-      "rating_count": 2,
-      "merchant": "430075",
-      "trust_signals": [
-        "Geçen Yıldan Düşük Fiyatlar"
-      ],
-      "lowest_window": null,
-      "sponsored": true,
-      "query": "çanta",
-      "verified": true,
-      "first_seen": "2026-12-27T00:16:56+00:00",
-      "lowest_price": 3662.59,
-      "highest_price": 3662.59,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-27T00:16:56+00:00",
-          "price": 3662.59,
-          "old_price": 9898.9,
-          "discount_pct": 63.0,
-          "verified": true,
-          "trust_signals": [
-            "Geçen Yıldan Düşük Fiyatlar"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-27T00:16:56+00:00",
-          "ended_at": null,
-          "max_discount_pct": 63.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 3662.59,
-        "all_time_high": 3662.59,
-        "avg_price": 3662.59,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 63.0,
-        "max_discount_pct": 63.0,
-        "last_discount_at": "2026-12-27T00:16:56+00:00"
       }
     },
     {
@@ -1841,8 +1709,8 @@
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 4.250226244343891,
-      "rating_count": 2210,
+      "rating": 4.2516976007243095,
+      "rating_count": 2209,
       "merchant": "984136",
       "trust_signals": [
         "Son 14 Günün En Düşük Fiyatı"
@@ -1876,7 +1744,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 58.9,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -1949,7 +1817,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 54.2,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -1966,71 +1834,74 @@
     },
     {
       "source": "trendyol",
-      "id": "1083994298",
-      "name": "Doré EDP Kadın Parfüm 50ml | Tatlı-Gurme-Çiçeksi | Karamel, Yasemin, Vanilya",
+      "id": "1276159224",
+      "name": "Lumiére Edp Kadın Parfüm 50ml | Tatlı - Vanilya - Gurme | Narenciye, Müge, Orkide, Misk",
       "brand": "ILLUSIONE",
       "category": "Parfüm",
-      "url": "https://www.trendyol.com/illusione/dore-edp-kadin-parfum-50ml-tatli-gurme-ciceksi-karamel-yasemin-vanilya-p-1083994298?boutiqueId=61&merchantId=1194094",
+      "url": "https://www.trendyol.com/illusione/lumiere-edp-kadin-parfum-50ml-tatli-vanilya-gurme-narenciye-muge-orkide-misk-p-1276159224?boutiqueId=61&merchantId=1194094",
       "price": 549.0,
       "old_price": 1199.0,
       "discount_pct": 54.2,
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000451/product/media/images/prod/PIM/20261007/07/648d7685-553f-4eef-8e10-5f17c9130fa0/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000058/product/media/images/prod/PIM/20260115/06/e94ae2c2-1a5e-4f0c-ac53-50c29421e56f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000058/product/media/images/prod/PIM/20260115/06/e5d0cddf-eb5c-4040-a37e-fc693bd44127/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000057/product/media/images/prod/PIM/20260115/06/01df782f-19a8-417b-afb8-dd3e301d34fe/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000057/product/media/images/prod/PIM/20260115/06/942be1ec-fb6d-4d6c-880f-4af9134924b1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000057/product/media/images/prod/PIM/20260115/06/2e2452e6-6830-4bcf-8a94-83306fe0286d/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000330/product/media/images/prod/PIM/20260128/12/71e5b80e-50f1-466c-a1ac-b80eaa7cbfea/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261221/18/46bd0240-7e63-3ce9-87e2-2ed613d5297b/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2068/prod/QC_PREP/20261218/16/4184d84f-51fa-3bc3-9d30-92abf6e16d35/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2068/prod/QC_PREP/20261218/16/a683c018-3f43-353c-9e67-3f7947c95415/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2069/prod/QC_PREP/20261218/16/7a3bdf9e-aee8-3d3c-b42c-e1022f73d84b/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2070/prod/QC_PREP/20261218/16/60f72d46-5eb8-30bc-8301-5aaa5108cb29/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2069/prod/QC_PREP/20261218/16/684ec4d0-1803-34cc-ae03-b34415b0a22d/1_org_zoom.jpg"
       ],
-      "description": "",
+      "description": "Lumiere, narenciye fısıltılarıyla açılır, şafağın ilk ışıklarını anımsatan parlak melodilerle duyuları uyandırır. Bu üst notalar, yeni bir günün vaadini taşıyan hafif bir esinti gibidir. Kokunun kalbinde, müge ve orkidenin harika kokularıyla doğanın zamansız güzelliği öne çıkar, cilt üzerinde narin bir şiir gibi açılır. Kokunun derinliklerinde, misk, vanilya ve amberin sıcak ve şehvetli notaları yer alır, kullanıcıyı rahatlatıcı bir kucaklamayla sarar. Lumiere, büyüleyici melodisiyle kalpleri büyüleyen parlak bir yıldız olarak ortaya çıkar ve arkasında fısıldanan vaatlerden oluşan bir iz bırakır.",
       "description_iframe": null,
-      "rating": 4.065359477124184,
-      "rating_count": 459,
+      "rating": 4.143066610808546,
+      "rating_count": 4774,
       "merchant": "1194094",
       "trust_signals": [
         "Son 14 Günün En Düşük Fiyatı",
         "super-deal"
       ],
       "lowest_window": 14,
-      "sponsored": true,
+      "sponsored": false,
       "query": "parfüm",
       "verified": true,
-      "first_seen": "2026-12-27T06:14:08+00:00",
+      "first_seen": "2026-12-25T08:43:34+00:00",
       "lowest_price": 549.0,
       "highest_price": 549.0,
-      "previous_price": null,
+      "previous_price": 549.0,
       "history": [
         {
-          "at": "2026-12-27T06:14:08+00:00",
+          "at": "2026-12-25T08:43:34+00:00",
+          "price": 549.0
+        },
+        {
+          "at": "2026-12-25T09:47:40+00:00",
           "price": 549.0,
           "old_price": 1199.0,
           "discount_pct": 54.2,
           "verified": true,
           "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı",
+            "Son 10 Günün En Düşük Fiyatı",
             "super-deal"
           ]
         }
       ],
       "episodes": [
         {
-          "started_at": "2026-12-27T06:14:08+00:00",
+          "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 54.2,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
         "all_time_low": 549.0,
         "all_time_high": 549.0,
         "avg_price": 549.0,
-        "price_changes": 1,
+        "price_changes": 2,
         "discount_count": 1,
         "active_discount": true,
         "avg_discount_pct": 54.2,
         "max_discount_pct": 54.2,
-        "last_discount_at": "2026-12-27T06:14:08+00:00"
+        "last_discount_at": "2026-12-25T09:47:40+00:00"
       }
     },
     {
@@ -2055,15 +1926,15 @@
       ],
       "description": "IMPRIME Muse Sıcak, Çekici ve Göz Kamaştırıcı… Muse, çiçeklerden gelen ipeksi notaları, turunçgillerin canlandırıcı etkisi ile taçlandıran çiçeksi-meyveli kadın parfümüdür. Uzun ve sıcak yaz gecelerinin derinliğinden ilham alınarak geliştirilen parfüm, teninizde çekici, modern ve göz kamaştırıcı bir koku olarak taşıyacağınız en güzel aksesuar olma konusunda oldukça iddialı. Narenciyelerin ışıltılı dansı ile açılış yapan Muse, bugüzel dansı orta notalarda yaseminlerin zarafeti ile taçlandırıyor. Taban notalarındaki vanilya, amber ve miskin tatlı, narin ve ipeksi dokunuşları teninizde sedir ağacının yeşil tonları ile süsleniyor. Parfüme Dair Her Şey Parfümler, esanslar ve aromatik yağların bir araya gelerek oluşturduğu kompozisyonlardır. Parfümlerin yoğunluk ve kalıcılıkları içeriğinde kullanılan esans oranları ile doğru orantılı olarak değişmektedir. Kalıcı kadın parfümleri ve kalıcı erkek parfümleri genellikle %20 Esans oranı ile Eau de Perfume kategorisinde yer almaktadır. Çiçeksi kokular, oryantal (amber ve misk kokuları ağırlıklı), odunsu, aromatik, meyvemsi kokular ve ferahlık hissi uyandıran kokular parfümlerde en çok tercih edilen koku aileleridir. Parfümler 4000 yıl önce keşfedilmiş olup, tarihler boyunca insanların günümüzde taşıdığı en kadim öğelerden biri olmayı başarmıştır. Parfümler, sağladıkları koku uyarıları ile duygular ve anılarımızla beynimizin limbik sistemi tarafından işlenmektedir. Bu basit işleme sayesinde kokularla birlikte duygu durumumuz da şekillenebilmektedir. Örneğin; Ferahlatıcı parfümler, canlandırıcı etkisi ile günümüzü daha enerjik geçirmemizi sağlarken, oriental kokular biranda kendimizi sofistike ve çekici hissetmemize yardımcı olabilmektedir. Teninize, yaşam tarzınıza uygun parfümü bulmak başlangıçta çok zahmetli ve kolay olmayan bir süreçtir.Kendinize ait imza kokusunu bulmak için birçok parfüm denemeniz gerekebilmektedir. Parfümleri seçerken teninizle uyumluluğu, parfümden duyusal ve duygusal beklentileriniz, parfümün içeriği ve içeriğin size uygunluğu göz önünde bulundurulmalıdır. Parfüm seçerken dikkat etmemiz gereken önemli konulardan biri parfümün notalar arasında geçiş yapan dinamik formudur.Parfümler basitçe 3 temel nota üzerine kurulu koku kompozisyonlarıdır. Üst notalar ‘Deneyim’ notalarıdır. Etkisi kısa süren üst notalar, çiçeksi, meyvemsi, odunsu ve baharatlı vurgularla parfüm hakkında ilk izlenimi oluşturmaktadır. Bazen üst notalar koku seçerken yanılmamıza veya parfümle ilgili olumsuz ön yargılar kazanmamıza neden olabilmektedir. Parfümlerin gerçek notaları vücut sıcaklığı ile yavaş yavaş ortaya çıkan orta ve temel notalardır.Orta ve temek notaların kendini göstermesi 1 saati bulabileceğinden parfüm seçerken sabırlı olmaya özen göstermek önemli bir karar olabilmektedir.",
       "description_iframe": null,
-      "rating": 4.134231855022311,
-      "rating_count": 21962,
+      "rating": 4.1342074114540655,
+      "rating_count": 21966,
       "merchant": "122143",
       "trust_signals": [
         "Son 14 Günün En Düşük Fiyatı",
         "super-deal"
       ],
       "lowest_window": 14,
-      "sponsored": false,
+      "sponsored": true,
       "query": "parfüm",
       "verified": true,
       "first_seen": "2026-12-25T08:43:34+00:00",
@@ -2092,7 +1963,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 43.7,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2105,69 +1976,6 @@
         "avg_discount_pct": 43.7,
         "max_discount_pct": 43.7,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1270727339",
-      "name": "Siyah Kapüşonlu Peluş Şişme Mont, Hafif Sürgülü Yaka, Günlük Kullanım",
-      "brand": "COLİVRA",
-      "category": "Softshell & Polar",
-      "url": "https://www.trendyol.com/colivra/siyah-kapusonlu-pelus-sisme-mont-hafif-surgulu-yaka-gunluk-kullanim-p-1270727339?boutiqueId=61&merchantId=1307358",
-      "price": 899.0,
-      "old_price": 1500.0,
-      "discount_pct": 40.1,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2061/prod/QC_PREP/20261212/17/5004f83f-b1f0-3013-b679-fe514b625d3b/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": null,
-      "rating_count": 0,
-      "merchant": "1307358",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı",
-        "super-deal"
-      ],
-      "lowest_window": 14,
-      "sponsored": true,
-      "query": "mont",
-      "verified": true,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 899.0,
-      "highest_price": 899.0,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 899.0,
-          "old_price": 1500.0,
-          "discount_pct": 40.1,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı",
-            "super-deal"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-27T06:14:08+00:00",
-          "ended_at": null,
-          "max_discount_pct": 40.1,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 899.0,
-        "all_time_high": 899.0,
-        "avg_price": 899.0,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 40.1,
-        "max_discount_pct": 40.1,
-        "last_discount_at": "2026-12-27T06:14:08+00:00"
       }
     },
     {
@@ -2226,7 +2034,7 @@
           "started_at": "2026-12-25T13:07:53+00:00",
           "ended_at": null,
           "max_discount_pct": 40.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2234,6 +2042,75 @@
         "all_time_high": 959.99,
         "avg_price": 959.99,
         "price_changes": 2,
+        "discount_count": 1,
+        "active_discount": true,
+        "avg_discount_pct": 40.0,
+        "max_discount_pct": 40.0,
+        "last_discount_at": "2026-12-25T13:07:53+00:00"
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "2851636",
+      "name": "Si Eau de Parfüm Çiçeksi Şipre 30 ml Kadın Parfüm 3605521816511",
+      "brand": "Giorgio Armani",
+      "category": "Parfüm",
+      "url": "https://www.trendyol.com/giorgio-armani/si-eau-de-parfum-ciceksi-sipre-30-ml-kadin-parfum-3605521816511-p-2851636?boutiqueId=61&merchantId=236420",
+      "price": 3030.0,
+      "old_price": 5050.0,
+      "discount_pct": 40.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1854/prod/QC_ENRICHMENT/20260416/10/056ec900-6a7d-3623-ad1d-1d28d4620743/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1856/prod/QC_ENRICHMENT/20260416/10/07ed2193-b7db-3a09-a4ab-9f6398a57a09/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1854/prod/QC_ENRICHMENT/20260416/10/6af4e9e9-86f8-3fd4-953e-10fa162a89cc/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1855/prod/QC_ENRICHMENT/20260416/10/35f2fb4b-6d5b-3960-a34c-b5057083e995/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1854/prod/QC_ENRICHMENT/20260416/10/377f22d5-bb02-3cc9-b2cf-a370850e1bf9/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1856/prod/QC_ENRICHMENT/20260416/10/1907d85d-a65d-3cf0-b9d9-b778a4d43f88/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1856/prod/QC_ENRICHMENT/20260416/10/1c63b206-6355-300c-bde4-9589d14ae77d/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": 4.157735085945399,
+      "rating_count": 989,
+      "merchant": "236420",
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ],
+      "lowest_window": 14,
+      "sponsored": true,
+      "query": "parfüm",
+      "verified": true,
+      "first_seen": "2026-12-25T13:07:53+00:00",
+      "lowest_price": 3030.0,
+      "highest_price": 3030.0,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-25T13:07:53+00:00",
+          "price": 3030.0,
+          "old_price": 5050.0,
+          "discount_pct": 40.0,
+          "verified": true,
+          "trust_signals": [
+            "Son 14 Günün En Düşük Fiyatı",
+            "Süper Fırsat Ürünü",
+            "super-deal"
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "started_at": "2026-12-25T13:07:53+00:00",
+          "ended_at": null,
+          "max_discount_pct": 40.0,
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
+        }
+      ],
+      "analysis": {
+        "all_time_low": 3030.0,
+        "all_time_high": 3030.0,
+        "avg_price": 3030.0,
+        "price_changes": 1,
         "discount_count": 1,
         "active_discount": true,
         "avg_discount_pct": 40.0,
@@ -2296,7 +2173,7 @@
           "started_at": "2026-12-27T00:16:56+00:00",
           "ended_at": null,
           "max_discount_pct": 39.4,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2309,6 +2186,72 @@
         "avg_discount_pct": 39.4,
         "max_discount_pct": 39.4,
         "last_discount_at": "2026-12-27T00:16:56+00:00"
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "87832608",
+      "name": "324 Kadın Parfüm Oriental Edp 50ml Brgpen324",
+      "brand": "Bargello",
+      "category": "Parfüm",
+      "url": "https://www.trendyol.com/bargello/324-kadin-parfum-oriental-edp-50ml-brgpen324-p-87832608?boutiqueId=61&merchantId=334474",
+      "price": 370.0,
+      "old_price": 600.0,
+      "discount_pct": 38.3,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1832/prod/QC_ENRICHMENT/20260227/16/2ded522b-1f74-3b0a-bdb3-197dba76d629/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1704/prod/QC_ENRICHMENT/20250703/19/25569604-5319-3ce2-8b2b-6f6725dab9c8/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1705/prod/QC_ENRICHMENT/20250703/19/8a39dfbc-5053-3254-bc39-7527f0a86e32/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1706/prod/QC_ENRICHMENT/20250703/19/8613531f-36a6-3008-8002-db5de621a93a/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": 4.579276462706566,
+      "rating_count": 2239,
+      "merchant": "334474",
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Geçen Yıldan Düşük Fiyatlar"
+      ],
+      "lowest_window": 14,
+      "sponsored": true,
+      "query": "parfüm",
+      "verified": true,
+      "first_seen": "2026-12-26T03:16:50+00:00",
+      "lowest_price": 370.0,
+      "highest_price": 370.0,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-26T03:16:50+00:00",
+          "price": 370.0,
+          "old_price": 600.0,
+          "discount_pct": 38.3,
+          "verified": true,
+          "trust_signals": [
+            "Geçen Yıldan Düşük Fiyatlar",
+            "Son 14 Günün En Düşük Fiyatı"
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "started_at": "2026-12-26T03:16:50+00:00",
+          "ended_at": null,
+          "max_discount_pct": 38.3,
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
+        }
+      ],
+      "analysis": {
+        "all_time_low": 370.0,
+        "all_time_high": 370.0,
+        "avg_price": 370.0,
+        "price_changes": 1,
+        "discount_count": 1,
+        "active_discount": true,
+        "avg_discount_pct": 38.3,
+        "max_discount_pct": 38.3,
+        "last_discount_at": "2026-12-26T03:16:50+00:00"
       }
     },
     {
@@ -2337,9 +2280,9 @@
       "rating_count": 19,
       "merchant": "527455",
       "trust_signals": [
-        "Büyük Fırsat Ürünü",
         "Son 14 Günün En Düşük Fiyatı",
         "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
         "super-deal"
       ],
       "lowest_window": 14,
@@ -2370,7 +2313,7 @@
           "started_at": "2026-12-26T03:16:50+00:00",
           "ended_at": null,
           "max_discount_pct": 31.1,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2383,83 +2326,6 @@
         "avg_discount_pct": 31.1,
         "max_discount_pct": 31.1,
         "last_discount_at": "2026-12-26T03:16:50+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1226988634",
-      "name": "16-inch MacBook Pro with PROLED XDR display: Apple M5 Max chip with 18‑core CPU and 32‑core GPU, 36GB, 2TB SSD - Silver",
-      "brand": "Apple",
-      "category": "Macbook Dizüstü Bilgisayar",
-      "url": "https://www.trendyol.com/apple/16-inch-macbook-pro-with-proled-xdr-display-apple-m5-max-chip-with-18-core-cpu-and-32-core-gpu-36gb-2tb-ssd-silver-p-1226988634?boutiqueId=689770&merchantId=968",
-      "price": 299999.0,
-      "old_price": 429539.0,
-      "discount_pct": 30.2,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000472/product/media/images/prod/PIM/20261030/13/71791c96-8d06-4591-9a34-e85a75d6f623/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000473/product/media/images/prod/PIM/20261030/13/caed0e55-e689-40da-b49e-71d38d22495b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000474/product/media/images/prod/PIM/20261030/13/f41233eb-1abb-43f8-b34e-661067eba288/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000472/product/media/images/prod/PIM/20261030/13/0fc58763-91c3-4c86-a740-a6fe5593c5f2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000474/product/media/images/prod/PIM/20261030/13/705332e7-7f9f-46a9-82e7-35d5b092cbfb/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000474/product/media/images/prod/PIM/20261030/13/e5faeaa9-8f01-49e2-9a2b-43b3d13b5512/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000472/product/media/images/prod/PIM/20261030/13/f0f85e11-a727-4b4f-be4c-8222de44fd45/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000473/product/media/images/prod/PIM/20261030/13/5f0d969b-c2e4-46d4-918c-607239aa996e/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000472/product/media/images/prod/PIM/20261030/13/d8fbc579-301c-45b5-accb-59d9341091d8/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": "https://cdn.dsmcdn.com/ty1000037/product/resources/icecat-media-v3.html?barcode=195951198835&lang=tr",
-      "rating": null,
-      "rating_count": 0,
-      "merchant": "968",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı",
-        "Süper Fırsat Ürünü",
-        "super-deal"
-      ],
-      "lowest_window": 14,
-      "sponsored": true,
-      "query": "laptop",
-      "verified": true,
-      "first_seen": "2026-12-25T08:43:34+00:00",
-      "lowest_price": 299999.0,
-      "highest_price": 299999.0,
-      "previous_price": 299999.0,
-      "history": [
-        {
-          "at": "2026-12-25T08:43:34+00:00",
-          "price": 299999.0
-        },
-        {
-          "at": "2026-12-25T09:47:40+00:00",
-          "price": 299999.0,
-          "old_price": 429539.0,
-          "discount_pct": 30.2,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı",
-            "Süper Fırsat Ürünü",
-            "super-deal"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-25T09:47:40+00:00",
-          "ended_at": null,
-          "max_discount_pct": 30.2,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 299999.0,
-        "all_time_high": 299999.0,
-        "avg_price": 299999.0,
-        "price_changes": 2,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 30.2,
-        "max_discount_pct": 30.2,
-        "last_discount_at": "2026-12-25T09:47:40+00:00"
       }
     },
     {
@@ -2479,12 +2345,12 @@
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 4.375,
-      "rating_count": 120,
+      "rating": 4.380165289256198,
+      "rating_count": 121,
       "merchant": "1140381",
       "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı",
-        "Geçen Yıldan Düşük Fiyatlar"
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı"
       ],
       "lowest_window": 14,
       "sponsored": true,
@@ -2518,7 +2384,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 30.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2586,7 +2452,7 @@
           "started_at": "2026-12-27T06:14:08+00:00",
           "ended_at": null,
           "max_discount_pct": 29.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2626,9 +2492,9 @@
       "rating_count": 48,
       "merchant": "527455",
       "trust_signals": [
-        "Büyük Fırsat Ürünü",
         "Son 10 Günün En Düşük Fiyatı",
         "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
         "super-deal"
       ],
       "lowest_window": 10,
@@ -2659,7 +2525,7 @@
           "started_at": "2026-12-26T03:16:50+00:00",
           "ended_at": null,
           "max_discount_pct": 28.4,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2676,45 +2542,45 @@
     },
     {
       "source": "trendyol",
-      "id": "1182791912",
-      "name": "Queen Mizrahi - Sexy Lady 50 ML Edp Kadın Parfüm %35 Esans Yüksek Kalıcılık Etkili Çekicilik - Kokun Konuşur Tanırlar Seni",
-      "brand": "GoldMi",
-      "category": "Parfüm",
-      "url": "https://www.trendyol.com/goldmi/queen-mizrahi-sexy-lady-50-ml-edp-kadin-parfum-35-esans-yuksek-kalicilik-etkili-cekicilik-kokun-konusur-tanirlar-seni-p-1182791912?boutiqueId=61&merchantId=1239969",
-      "price": 1424.25,
-      "old_price": 1899.0,
+      "id": "1219908794",
+      "name": "Rebeca Günlük Sneaker Kadın Spor Ayakkabı",
+      "brand": "Khayt",
+      "category": "Sneaker",
+      "url": "https://www.trendyol.com/khayt/rebeca-gunluk-sneaker-kadin-spor-ayakkabi-p-1219908794?boutiqueId=61&merchantId=108397",
+      "price": 899.9,
+      "old_price": 1199.9,
       "discount_pct": 25.0,
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2072/prod/QC_ENRICHMENT/20261221/22/f0ac59a2-43fc-3e2a-b707-fd4bd0b51d62/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2063/prod/QC_ENRICHMENT/20261213/18/0f3ad892-e123-334c-a0d7-44f10643c072/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261213/18/ef380e33-78a2-3d87-8479-da202038e830/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261213/18/2efabb54-40ae-33fb-a53b-a35caa515f2f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261213/18/be24af0b-d932-31c0-9e7b-bc5bff08e31f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261213/18/f56131a7-e862-3e88-b838-bf09273afe59/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261213/18/6fb0248a-729f-3e0a-bd40-664d609dc63b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261213/18/8e475383-47f6-3d81-9a64-fd1ed7e09e38/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2101/prod/QC_ENRICHMENT/20261224/19/5f687053-9320-3786-a16c-88b3ea99ec94/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2103/prod/QC_ENRICHMENT/20261224/19/b4f001f4-3c23-3dbe-a26a-2614df846079/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2103/prod/QC_ENRICHMENT/20261224/19/d3d0ad9d-59ba-3a69-8a6b-7dd16dc4a806/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2102/prod/QC_ENRICHMENT/20261224/19/315b2da6-5fff-3a17-97e4-a004521798d7/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2103/prod/QC_ENRICHMENT/20261224/19/4f982360-3619-36f3-ae42-34e1f80694ee/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2101/prod/QC_ENRICHMENT/20261224/19/93a85986-dc93-3e16-9c89-d2182f79d4c7/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2101/prod/QC_ENRICHMENT/20261224/19/b57584b9-5246-38e2-8a66-26bb6c94fd0b/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2101/prod/QC_ENRICHMENT/20261224/19/e79eabb8-18a1-34ed-b3a2-bd2ff7b2a5a0/1_org_zoom.jpg"
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 4.565217391304348,
-      "rating_count": 46,
-      "merchant": "1239969",
+      "rating": 1.0,
+      "rating_count": 1,
+      "merchant": "108397",
       "trust_signals": [
         "Son 14 Günün En Düşük Fiyatı"
       ],
       "lowest_window": 14,
       "sponsored": true,
-      "query": "parfüm",
+      "query": "spor ayakkabı",
       "verified": true,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 1424.25,
-      "highest_price": 1424.25,
+      "first_seen": "2026-12-27T13:46:48+00:00",
+      "lowest_price": 899.9,
+      "highest_price": 899.9,
       "previous_price": null,
       "history": [
         {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 1424.25,
-          "old_price": 1899.0,
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 899.9,
+          "old_price": 1199.9,
           "discount_pct": 25.0,
           "verified": true,
           "trust_signals": [
@@ -2724,22 +2590,22 @@
       ],
       "episodes": [
         {
-          "started_at": "2026-12-27T06:14:08+00:00",
+          "started_at": "2026-12-27T13:46:48+00:00",
           "ended_at": null,
           "max_discount_pct": 25.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
-        "all_time_low": 1424.25,
-        "all_time_high": 1424.25,
-        "avg_price": 1424.25,
+        "all_time_low": 899.9,
+        "all_time_high": 899.9,
+        "avg_price": 899.9,
         "price_changes": 1,
         "discount_count": 1,
         "active_discount": true,
         "avg_discount_pct": 25.0,
         "max_discount_pct": 25.0,
-        "last_discount_at": "2026-12-27T06:14:08+00:00"
+        "last_discount_at": "2026-12-27T13:46:48+00:00"
       }
     },
     {
@@ -2804,7 +2670,7 @@
           "started_at": "2026-12-25T13:24:20+00:00",
           "ended_at": null,
           "max_discount_pct": 22.3,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2868,7 +2734,7 @@
           "started_at": "2026-12-26T20:36:39+00:00",
           "ended_at": null,
           "max_discount_pct": 21.9,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -2913,9 +2779,9 @@
       "rating_count": 13,
       "merchant": "230835",
       "trust_signals": [
-        "Büyük Fırsat Ürünü",
         "Son 14 Günün En Düşük Fiyatı",
         "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
         "super-deal"
       ],
       "lowest_window": 14,
@@ -2946,7 +2812,7 @@
           "started_at": "2026-12-26T10:26:29+00:00",
           "ended_at": null,
           "max_discount_pct": 21.7,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3021,7 +2887,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 21.3,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3099,7 +2965,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 20.3,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3171,7 +3037,7 @@
           "started_at": "2026-12-25T19:08:54+00:00",
           "ended_at": null,
           "max_discount_pct": 20.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3188,70 +3054,74 @@
     },
     {
       "source": "trendyol",
-      "id": "929180850",
-      "name": "Ruby Prestige Çiçeksi ve Meyvemsi Kalıcı Kadın Parfüm 100ml",
-      "brand": "Armasari",
-      "category": "Parfüm",
-      "url": "https://www.trendyol.com/armasari/ruby-prestige-ciceksi-ve-meyvemsi-kalici-kadin-parfum-100ml-p-929180850?boutiqueId=61&merchantId=349368",
-      "price": 480.0,
-      "old_price": 600.0,
+      "id": "1039123699",
+      "name": "Kadın Bondit Kumaş Spor Omuz Çantası",
+      "brand": "Set Jones",
+      "category": "Omuz Çantası",
+      "url": "https://www.trendyol.com/set-jones/kadin-bondit-kumas-spor-omuz-cantasi-p-1039123699?boutiqueId=61&merchantId=1108360",
+      "price": 687.2,
+      "old_price": 859.0,
       "discount_pct": 20.0,
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1947/prod/QC_ENRICHMENT/20260825/12/521a60d6-34f8-3b82-a35b-b81f9dd197e3/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1915/prod/QC_ENRICHMENT/20260717/10/76baaad9-3f40-3fc9-af31-70707304d9cc/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1923/prod/QC_ENRICHMENT/20260717/10/535ac397-d185-3f30-939d-f176ed5245f2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_ENRICHMENT/20260717/10/0bdbad05-91d7-3c10-9fbe-a871671a5cf1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1934/prod/QC_ENRICHMENT/20260717/10/cd57b591-5778-36f0-8585-0560a9b22895/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1941/prod/QC_ENRICHMENT/20260717/10/5dd6db3a-9f82-37bc-9899-bec3c7ea0798/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1943/prod/QC_ENRICHMENT/20260717/10/c8638edd-e94b-30ea-9a24-40aaafae81fc/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1901/prod/QC_ENRICHMENT/20260717/10/c9bed346-b689-375a-a1ab-7f2b85ec0da4/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2023/prod/QC_ENRICHMENT/20261118/10/d0c412bc-dd25-3155-9b9f-01099e4abd04/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2023/prod/QC_ENRICHMENT/20261118/10/9556dfe8-2903-3ad6-b730-799d1c82bb21/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2024/prod/QC_ENRICHMENT/20261118/10/518e16a9-75ae-301c-9b51-d96af475db2c/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2023/prod/QC_ENRICHMENT/20261118/10/0c78fffc-da2f-347c-9d05-6d0a959640de/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2025/prod/QC_ENRICHMENT/20261118/10/2165b450-4b79-331b-bd90-c3ec01aab81a/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2024/prod/QC_ENRICHMENT/20261118/10/286a01de-644d-3f7a-a973-5ae2973b138e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2024/prod/QC_ENRICHMENT/20261118/10/67e0da40-8289-307a-b6d5-c96b312c3924/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2023/prod/QC_ENRICHMENT/20261118/10/93b4c8d5-b774-3c0f-b2ba-b6b788dbd483/1_org_zoom.jpg"
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 3.9318181818181817,
-      "rating_count": 2508,
-      "merchant": "349368",
+      "rating": 4.703045685279188,
+      "rating_count": 394,
+      "merchant": "1108360",
       "trust_signals": [
-        "Son 10 Günün En Düşük Fiyatı"
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Süper Fırsat Ürünü",
+        "super-deal"
       ],
-      "lowest_window": 10,
+      "lowest_window": null,
       "sponsored": true,
-      "query": "parfüm",
+      "query": "çanta",
       "verified": true,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 480.0,
-      "highest_price": 480.0,
+      "first_seen": "2026-12-27T13:46:48+00:00",
+      "lowest_price": 687.2,
+      "highest_price": 687.2,
       "previous_price": null,
       "history": [
         {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 480.0,
-          "old_price": 600.0,
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 687.2,
+          "old_price": 859.0,
           "discount_pct": 20.0,
           "verified": true,
           "trust_signals": [
-            "Son 10 Günün En Düşük Fiyatı"
+            "Geçen Yıldan Düşük Fiyatlar",
+            "Süper Fırsat Ürünü",
+            "super-deal"
           ]
         }
       ],
       "episodes": [
         {
-          "started_at": "2026-12-27T06:14:08+00:00",
+          "started_at": "2026-12-27T13:46:48+00:00",
           "ended_at": null,
           "max_discount_pct": 20.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
-        "all_time_low": 480.0,
-        "all_time_high": 480.0,
-        "avg_price": 480.0,
+        "all_time_low": 687.2,
+        "all_time_high": 687.2,
+        "avg_price": 687.2,
         "price_changes": 1,
         "discount_count": 1,
         "active_discount": true,
         "avg_discount_pct": 20.0,
         "max_discount_pct": 20.0,
-        "last_discount_at": "2026-12-27T06:14:08+00:00"
+        "last_discount_at": "2026-12-27T13:46:48+00:00"
       }
     },
     {
@@ -3313,7 +3183,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 20.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3326,6 +3196,74 @@
         "avg_discount_pct": 20.0,
         "max_discount_pct": 20.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "929180850",
+      "name": "Ruby Prestige Çiçeksi ve Meyvemsi Kalıcı Kadın Parfüm 100ml",
+      "brand": "Armasari",
+      "category": "Parfüm",
+      "url": "https://www.trendyol.com/armasari/ruby-prestige-ciceksi-ve-meyvemsi-kalici-kadin-parfum-100ml-p-929180850?boutiqueId=61&merchantId=349368",
+      "price": 480.0,
+      "old_price": 600.0,
+      "discount_pct": 20.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1947/prod/QC_ENRICHMENT/20260825/12/521a60d6-34f8-3b82-a35b-b81f9dd197e3/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1915/prod/QC_ENRICHMENT/20260717/10/76baaad9-3f40-3fc9-af31-70707304d9cc/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1923/prod/QC_ENRICHMENT/20260717/10/535ac397-d185-3f30-939d-f176ed5245f2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_ENRICHMENT/20260717/10/0bdbad05-91d7-3c10-9fbe-a871671a5cf1/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1934/prod/QC_ENRICHMENT/20260717/10/cd57b591-5778-36f0-8585-0560a9b22895/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1941/prod/QC_ENRICHMENT/20260717/10/5dd6db3a-9f82-37bc-9899-bec3c7ea0798/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1943/prod/QC_ENRICHMENT/20260717/10/c8638edd-e94b-30ea-9a24-40aaafae81fc/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1901/prod/QC_ENRICHMENT/20260717/10/c9bed346-b689-375a-a1ab-7f2b85ec0da4/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": 3.9318181818181817,
+      "rating_count": 2508,
+      "merchant": "349368",
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ],
+      "lowest_window": 10,
+      "sponsored": true,
+      "query": "parfüm",
+      "verified": true,
+      "first_seen": "2026-12-27T06:14:08+00:00",
+      "lowest_price": 480.0,
+      "highest_price": 480.0,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-27T06:14:08+00:00",
+          "price": 480.0,
+          "old_price": 600.0,
+          "discount_pct": 20.0,
+          "verified": true,
+          "trust_signals": [
+            "Son 10 Günün En Düşük Fiyatı"
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "started_at": "2026-12-27T06:14:08+00:00",
+          "ended_at": null,
+          "max_discount_pct": 20.0,
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
+        }
+      ],
+      "analysis": {
+        "all_time_low": 480.0,
+        "all_time_high": 480.0,
+        "avg_price": 480.0,
+        "price_changes": 1,
+        "discount_count": 1,
+        "active_discount": true,
+        "avg_discount_pct": 20.0,
+        "max_discount_pct": 20.0,
+        "last_discount_at": "2026-12-27T06:14:08+00:00"
       }
     },
     {
@@ -3380,7 +3318,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 17.4,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3417,14 +3355,14 @@
       ],
       "description": "Yues Retro Mini Oyun Konsolu ile Nostaljik Oyun Keyfi Klasik oyunların heyecanını yeniden yaşayın! Yues retro mini oyun konsolu, dahili oyunları ve kutudan çıkan iki kablolu oyun koluyla televizyon başında keyifli vakit geçirmek isteyenler için tasarlanmıştır. Nostaljik görünümü ve kompakt gövdesiyle oyun köşenizde kolayca yer bulur. AV girişi bulunan uyumlu televizyonunuza bağlayarak oyun menüsünden seçiminizi yapabilir, iki kişilik modu destekleyen oyunlarda eğlenceyi arkadaşınızla veya ailenizle paylaşabilirsiniz. ÖNE ÇIKAN ÖZELLİKLER • Dahili klasik oyunlar: Konsolun içerisindeki oyunlara menü üzerinden erişebilirsiniz. • İki kablolu oyun kolu: Uyumlu oyunlarda iki kişilik oyun deneyimi sunar. Kollar için pil veya şarj gerekmez. • AV TV bağlantısı: Kutu içeriğindeki AV kablosuyla uygun televizyonlara görüntü ve ses aktarımı sağlar. • Kompakt tasarım: Küçük gövdesi TV ünitesinde fazla yer kaplamaz. • Klasik kontrol düzeni: Yön tuşları, A/B, turbo, Start ve Select tuşlarıyla kullanılır. • Pratik kurulum: Oyun kollarını, AV kablosunu ve güç adaptörünü bağlayarak kullanıma başlayabilirsiniz. TELEVİZYON UYUMLULUĞU Ürün, kompozit AV/RCA girişini destekleyen televizyonlarla kullanılmak üzere tasarlanmıştır. Satın almadan önce televizyonunuzun bağlantı girişlerini kontrol edin. Konsolda HDMI çıkışı bulunmaz. Yalnızca HDMI girişi olan televizyonlarda ayrıca uygun bir aktif AV’den HDMI’a görüntü dönüştürücü gerekir. Dönüştürücü ve HDMI kablosu kutuya dahil değildir. Televizyon ve dönüştürücü uyumluluğu modele göre değişebilir. KUTU İÇERİĞİ • 1 adet Yues retro mini oyun konsolu • 2 adet kablolu oyun kolu • 1 adet AV görüntü ve ses kablosu • 1 adet güç adaptörü • 1 adet kullanım kılavuzu KURULUM VE KULLANIM Konsol kapalıyken oyun kollarını ön taraftaki bağlantı yuvalarına takın. AV kablosunun jak ucunu konsolun AV OUT bağlantısına yerleştirin. Sarı RCA ucu televizyonun görüntü girişine, kırmızı RCA ucu uygun ses girişine bağlayın. Kutu içeriğindeki güç adaptörünü konsolun DC IN girişine ve prize bağlayın. Televizyonun kaynak menüsünden ilgili AV girişini seçin. Konsolu Power düğmesiyle açın ve oyun menüsünden seçiminizi yapın. KULLANIM NOTLARI • İki kişilik kullanım, seçilen oyunun desteğine bağlıdır. • Dahili oyunlar kullanıcı tarafından değiştirilemez. • Ürünü verilen uygun güç adaptörüyle kullanın. • Cihazı sıvıdan, aşırı sıcak ve soğuktan koruyun. • Temizlikten önce elektrik bağlantısını kesin. • Hasarlı kablo veya adaptörle kullanmayın; cihazı kendiniz sökmeyin. • Çocuklar ürünü yetişkin gözetiminde kullanmalıdır.",
       "description_iframe": null,
-      "rating": 4.1749174917491745,
-      "rating_count": 303,
+      "rating": 4.163934426229508,
+      "rating_count": 305,
       "merchant": "558316",
       "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı",
-        "Süper Fırsat Ürünü",
         "Büyük Fırsat Ürünü",
         "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
         "super-deal"
       ],
       "lowest_window": 14,
@@ -3460,7 +3398,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 17.4,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3477,151 +3415,73 @@
     },
     {
       "source": "trendyol",
-      "id": "988636730",
-      "name": "5000 Serisi Islak Kuru Robot Süpürge, Yüksek Emiş Gücü, Otomatik Boşaltma, HomeRun, Gri, XU5100/10",
-      "brand": "Philips",
-      "category": "Robot Süpürge",
-      "url": "https://www.trendyol.com/philips/5000-serisi-islak-kuru-robot-supurge-yuksek-emis-gucu-otomatik-bosaltma-homerun-gri-xu5100-10-p-988636730?boutiqueId=61&merchantId=293147",
-      "price": 20683.0,
-      "old_price": 24999.0,
-      "discount_pct": 17.3,
+      "id": "1257133494",
+      "name": "WiFi Destekli Retro Oyun Konsolu R36S PLUS 15.000+ Konsol Oyunu Yeni Nesil El Atarisi Hd Ekran YouTube, Video ve Müzik Oynatıcı J50",
+      "brand": "KETENOFFİCİAL",
+      "category": "Diğer Oyun Konsolları",
+      "url": "https://www.trendyol.com/ketenofficial/wifi-destekli-retro-oyun-konsolu-r36s-plus-15-000-konsol-oyunu-yeni-nesil-el-atarisi-hd-ekran-youtube-video-ve-muzik-oynatici-j50-p-1257133494?boutiqueId=61&merchantId=350822",
+      "price": 2420.66,
+      "old_price": 2899.0,
+      "discount_pct": 16.5,
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000458/product/media/images/prod/PIM/20261014/11/043a0c83-8944-4de7-a0ab-d7a5f1c77c2f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1813/prod/QC_ENRICHMENT/20260120/11/d167118e-59e6-387d-a814-0e86af9221d8/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1814/prod/QC_ENRICHMENT/20260120/11/88c959ef-bfdf-382f-85bf-a97f9c2ea774/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1812/prod/QC_ENRICHMENT/20260120/11/c4c40c55-5c5f-3197-96b0-e27e0c611d0a/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1812/prod/QC_ENRICHMENT/20260120/11/08bbe359-ba5b-39ff-9ccc-1ee9a07098ae/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1812/prod/QC_ENRICHMENT/20260120/11/c22d2093-ffd0-3f0e-8111-92ea5917590b/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2035/prod/QC_PREP/20261128/12/fba1d3dc-c754-30da-813c-9a7e3dc487fd/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2037/prod/QC_PREP/20261128/12/0f2db547-29de-3780-8b08-8871f18d9e46/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2037/prod/QC_PREP/20261128/12/fe5486c3-abc6-3965-aa45-721ed7361f85/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2036/prod/QC_PREP/20261128/12/ffdac41b-e9b5-3709-8e33-d5b3cad1fc01/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2035/prod/QC_PREP/20261128/12/d37fd9ff-c245-3326-bc35-abf16b21dae0/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2037/prod/QC_PREP/20261128/12/f629810f-f721-3346-8247-900a98ea1f7c/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2036/prod/QC_PREP/20261128/12/5965f349-6e89-3ba9-9672-ccb05cc90f81/1_org_zoom.jpg"
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 4.044585987261146,
-      "rating_count": 157,
-      "merchant": "293147",
+      "rating": 5.0,
+      "rating_count": 2,
+      "merchant": "350822",
       "trust_signals": [
-        "Son 10 Günün En Düşük Fiyatı",
-        "Geçen Yıldan Düşük Fiyatlar"
+        "Son 14 Günün En Düşük Fiyatı"
       ],
-      "lowest_window": 10,
-      "sponsored": false,
-      "query": "robot süpürge",
+      "lowest_window": 14,
+      "sponsored": true,
+      "query": "oyun konsolu",
       "verified": true,
-      "first_seen": "2026-12-26T03:16:50+00:00",
-      "lowest_price": 20683.0,
-      "highest_price": 20683.02,
-      "previous_price": 20683.02,
+      "first_seen": "2026-12-25T09:26:57+00:00",
+      "lowest_price": 2420.66,
+      "highest_price": 2420.66,
+      "previous_price": 2420.66,
       "history": [
         {
-          "at": "2026-12-26T03:16:50+00:00",
-          "price": 20683.02,
-          "old_price": 25000.0,
-          "discount_pct": 17.3,
-          "verified": true,
-          "trust_signals": [
-            "Son 30 Günün En Düşük Fiyatı",
-            "Geçen Yıldan Düşük Fiyatlar"
-          ]
+          "at": "2026-12-25T09:26:57+00:00",
+          "price": 2420.66
         },
         {
-          "at": "2026-12-27T00:16:56+00:00",
-          "price": 20683.0,
-          "old_price": 24999.0,
-          "discount_pct": 17.3,
+          "at": "2026-12-25T09:47:40+00:00",
+          "price": 2420.66,
+          "old_price": 2899.0,
+          "discount_pct": 16.5,
           "verified": true,
           "trust_signals": [
-            "Geçen Yıldan Düşük Fiyatlar",
-            "Son 10 Günün En Düşük Fiyatı"
+            "Son 14 Günün En Düşük Fiyatı"
           ]
         }
       ],
       "episodes": [
         {
-          "started_at": "2026-12-26T03:16:50+00:00",
+          "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
-          "max_discount_pct": 17.3,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "max_discount_pct": 16.5,
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
-        "all_time_low": 20683.0,
-        "all_time_high": 20683.02,
-        "avg_price": 20683.01,
+        "all_time_low": 2420.66,
+        "all_time_high": 2420.66,
+        "avg_price": 2420.66,
         "price_changes": 2,
         "discount_count": 1,
         "active_discount": true,
-        "avg_discount_pct": 17.3,
-        "max_discount_pct": 17.3,
-        "last_discount_at": "2026-12-26T03:16:50+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "368287095",
-      "name": "Orjinal Siyah Su Geçirmez Kumaş Kadın Kısa Kaban Mont Women Waterproof Fabric Coat",
-      "brand": "Lumberjack",
-      "category": "Mont",
-      "url": "https://www.trendyol.com/lumberjack/orjinal-siyah-su-gecirmez-kumas-kadin-kisa-kaban-mont-women-waterproof-fabric-coat-p-368287095?boutiqueId=61&merchantId=148920",
-      "price": 2156.57,
-      "old_price": 2596.35,
-      "discount_pct": 16.9,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty562/product/media/images/20221014/15/193440439/596345550/1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty561/product/media/images/20221014/15/193440439/596345550/2/2_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty566/product/media/images/20221014/15/193440439/596345550/3/3_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty562/product/media/images/20221014/15/193440439/596345550/4/4_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 4.049180327868853,
-      "rating_count": 61,
-      "merchant": "148920",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı",
-        "Süper Fırsat Ürünü",
-        "Büyük Fırsat Ürünü",
-        "super-deal"
-      ],
-      "lowest_window": 14,
-      "sponsored": false,
-      "query": "mont",
-      "verified": true,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 2156.57,
-      "highest_price": 2156.57,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 2156.57,
-          "old_price": 2596.35,
-          "discount_pct": 16.9,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı",
-            "Süper Fırsat Ürünü",
-            "Büyük Fırsat Ürünü",
-            "super-deal"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-27T06:14:08+00:00",
-          "ended_at": null,
-          "max_discount_pct": 16.9,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 2156.57,
-        "all_time_high": 2156.57,
-        "avg_price": 2156.57,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 16.9,
-        "max_discount_pct": 16.9,
-        "last_discount_at": "2026-12-27T06:14:08+00:00"
+        "avg_discount_pct": 16.5,
+        "max_discount_pct": 16.5,
+        "last_discount_at": "2026-12-25T09:47:40+00:00"
       }
     },
     {
@@ -3665,8 +3525,8 @@
       "rating_count": 263,
       "merchant": "984136",
       "trust_signals": [
-        "Süper Fırsat Ürünü",
         "Geçen Yıldan Düşük Fiyatlar",
+        "Süper Fırsat Ürünü",
         "super-deal"
       ],
       "lowest_window": null,
@@ -3700,7 +3560,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 16.1,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3712,142 +3572,6 @@
         "active_discount": true,
         "avg_discount_pct": 16.1,
         "max_discount_pct": 16.1,
-        "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1187536787",
-      "name": "Pad X9b Max 2.9Ghz 4GB 128GB 13''Android Tablet Gri",
-      "brand": "Honor",
-      "category": "Tablet",
-      "url": "https://www.trendyol.com/honor/pad-x9b-max-2-9ghz-4gb-128gb-13-android-tablet-gri-p-1187536787?boutiqueId=61&merchantId=107638",
-      "price": 10819.0,
-      "old_price": 12799.0,
-      "discount_pct": 15.5,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1945/prod/QC_PREP/20260818/17/398c391f-5f0d-3be8-96d2-3955a7f5e379/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1946/prod/QC_PREP/20260818/17/6f9a3f44-c5c1-3d0f-8ee1-2c6b4be28a87/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1944/prod/QC_PREP/20260818/17/198341ed-fc7c-386f-b3a2-d9fdc793bea9/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1945/prod/QC_PREP/20260818/17/33732a8e-f33e-3111-bc8b-d7c13087becb/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1946/prod/QC_PREP/20260818/17/868199cf-2a22-34f7-96a5-9314917f3843/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1946/prod/QC_PREP/20260818/17/d7a116d2-43c2-3bbb-848d-e4dea711ea6a/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": "https://cdn.dsmcdn.com/ty1000037/product/resources/icecat-media-v3.html?barcode=6942785107427&lang=tr",
-      "rating": 4.571428571428571,
-      "rating_count": 28,
-      "merchant": "107638",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı"
-      ],
-      "lowest_window": 14,
-      "sponsored": false,
-      "query": "tablet",
-      "verified": true,
-      "first_seen": "2026-12-25T09:47:40+00:00",
-      "lowest_price": 10819.0,
-      "highest_price": 10819.0,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-25T09:47:40+00:00",
-          "price": 10819.0,
-          "old_price": 12799.0,
-          "discount_pct": 15.5,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-25T09:47:40+00:00",
-          "ended_at": null,
-          "max_discount_pct": 15.5,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 10819.0,
-        "all_time_high": 10819.0,
-        "avg_price": 10819.0,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 15.5,
-        "max_discount_pct": 15.5,
-        "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "886435401",
-      "name": "Aphrodisiac Etkili Crystal Exrait Kadın Parfüm 60 ml",
-      "brand": "Le Cardes",
-      "category": "Parfüm",
-      "url": "https://www.trendyol.com/le-cardes/aphrodisiac-etkili-crystal-exrait-kadin-parfum-60-ml-p-886435401?boutiqueId=61&merchantId=1146336",
-      "price": 1214.87,
-      "old_price": 1432.0,
-      "discount_pct": 15.2,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1771/prod/QC_ENRICHMENT/20251011/02/ab2f5809-e88f-3105-8914-8836f592a4ca/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1620/prod/QC/20250104/15/13b29c9a-243b-344f-afc7-8885c27c18f1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1622/prod/QC/20250104/15/5272d3ec-107f-3106-8e89-eb4b346f5aec/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1620/prod/QC/20250104/15/f96db004-03df-3dda-abfe-a1c9b52bfff5/1_org_zoom.jpg"
-      ],
-      "description": "Le Cardes Sentier De Nuit, sofistike dokunuşlarlahazırlanmış, duyuları harekete geçiren ve baş döndüren etkisiyle dikkat çekenbir parfüm. Fransız zarafetinin modern yorumuyla harmanlanan bu eşsiz koku, heranınızı özel ve unutulmaz kılmak için tasarlandı. Koku Notaları ve Hikayesi: Üst Notalar: Litchi, rhubarb, bergamot ve Hindistan cevizinin ferah ve tatlı açılışı, tazeleyici bir başlangıç yapmanızı sağlar. Bu canlı kombinasyon, günün her saatinde enerji dolu hissetmenize yardımcı olur. Orta Notalar: Türk gülünün büyüleyici derinliği, şakayığın zarafeti ve misk ile vanilyanın sıcak dokunuşları, parfüme romantik ve baştan çıkarıcı bir karakter kazandırır. Temel Notalar: Cashmeran’ın kadifemsi yumuşaklığı, tütsünün mistik havası, sedirin zarafeti ve Haiti vetiverinin doğal, topraksı alt tonlarıyla koku, teninizde kalıcı ve etkileyici bir iz bırakır.",
-      "description_iframe": null,
-      "rating": 4.608695652173912,
-      "rating_count": 46,
-      "merchant": "1146336",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı",
-        "super-deal"
-      ],
-      "lowest_window": 14,
-      "sponsored": true,
-      "query": "parfüm",
-      "verified": true,
-      "first_seen": "2026-12-25T08:43:34+00:00",
-      "lowest_price": 1214.87,
-      "highest_price": 1214.87,
-      "previous_price": 1214.87,
-      "history": [
-        {
-          "at": "2026-12-25T08:43:34+00:00",
-          "price": 1214.87
-        },
-        {
-          "at": "2026-12-25T09:47:40+00:00",
-          "price": 1214.87,
-          "old_price": 1432.0,
-          "discount_pct": 15.2,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı",
-            "super-deal"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-25T09:47:40+00:00",
-          "ended_at": null,
-          "max_discount_pct": 15.2,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 1214.87,
-        "all_time_high": 1214.87,
-        "avg_price": 1214.87,
-        "price_changes": 2,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 15.2,
-        "max_discount_pct": 15.2,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
       }
     },
@@ -3904,7 +3628,7 @@
           "started_at": "2026-12-27T00:16:56+00:00",
           "ended_at": null,
           "max_discount_pct": 15.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -3917,299 +3641,6 @@
         "avg_discount_pct": 15.0,
         "max_discount_pct": 15.0,
         "last_discount_at": "2026-12-27T00:16:56+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "970174292",
-      "name": "Ombre Hakiki Deri Kişiye Özel İsim Baskılı El Çantası",
-      "brand": "Getto Deri",
-      "category": "El Çantası",
-      "url": "https://www.trendyol.com/getto-deri/ombre-hakiki-deri-kisiye-ozel-isim-baskili-el-cantasi-p-970174292?boutiqueId=61&merchantId=889949",
-      "price": 4249.9,
-      "old_price": 4999.88,
-      "discount_pct": 15.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1930/prod/QC_ENRICHMENT/20260811/14/cfad3ad1-8c50-329c-80eb-0b6318ba13a5/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1921/prod/QC_ENRICHMENT/20260811/14/d92a0c4e-5347-32a8-bd31-93d977c0e1a0/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1906/prod/QC_ENRICHMENT/20260811/14/cabd0e38-8b99-3d5c-ad57-9f41ad973807/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1922/prod/QC_ENRICHMENT/20260811/14/f5355187-9378-38b9-bfc9-20b5b058c1ff/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1908/prod/QC_ENRICHMENT/20260811/14/6362e992-3714-35c0-a2b2-6615c715c78c/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1906/prod/QC_ENRICHMENT/20260811/14/d0d37ac8-c3d5-389a-807b-da6476ceac46/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1910/prod/QC_ENRICHMENT/20260811/14/006ce5f9-c2e8-32fd-8084-d4a35a52d56a/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 4.333333333333333,
-      "rating_count": 3,
-      "merchant": "889949",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı"
-      ],
-      "lowest_window": 14,
-      "sponsored": true,
-      "query": "çanta",
-      "verified": true,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 4249.9,
-      "highest_price": 4249.9,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 4249.9,
-          "old_price": 4999.88,
-          "discount_pct": 15.0,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-27T06:14:08+00:00",
-          "ended_at": null,
-          "max_discount_pct": 15.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 4249.9,
-        "all_time_high": 4249.9,
-        "avg_price": 4249.9,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 15.0,
-        "max_discount_pct": 15.0,
-        "last_discount_at": "2026-12-27T06:14:08+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1045595871",
-      "name": "X300 Pro 16 GB Ram 512 GB",
-      "brand": "vivo",
-      "category": "Android Cep Telefonu",
-      "url": "https://www.trendyol.com/vivo/x300-pro-16-gb-ram-512-gb-p-1045595871?boutiqueId=61&merchantId=933338",
-      "price": 80999.0,
-      "old_price": 94999.0,
-      "discount_pct": 14.7,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/18/06f06b34-25fa-369f-976d-d553d07a0ac6/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/18/7ee61be9-f0c8-3ec4-bde1-53798b85696d/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/18/afc99b34-4072-3a7d-8dfe-73580374932b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/18/b2dd5a52-70a4-3191-84e3-83b5301b5f9e/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/18/00f3a381-ee37-3cf2-8300-ca4e8db0a36e/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 5.0,
-      "rating_count": 2,
-      "merchant": "933338",
-      "trust_signals": [
-        "Geçen Yıldan Düşük Fiyatlar"
-      ],
-      "lowest_window": null,
-      "sponsored": true,
-      "query": "cep telefonu",
-      "verified": true,
-      "first_seen": "2026-12-26T03:16:50+00:00",
-      "lowest_price": 76999.0,
-      "highest_price": 80999.0,
-      "previous_price": 76999.0,
-      "history": [
-        {
-          "at": "2026-12-26T03:16:50+00:00",
-          "price": 76999.0,
-          "old_price": 94999.0,
-          "discount_pct": 18.9,
-          "verified": true,
-          "trust_signals": [
-            "Süper Fırsat Ürünü",
-            "Büyük Fırsat Ürünü",
-            "Geçen Yıldan Düşük Fiyatlar",
-            "Son 10 Günün En Düşük Fiyatı",
-            "super-deal"
-          ]
-        },
-        {
-          "at": "2026-12-27T00:16:56+00:00",
-          "price": 80999.0,
-          "old_price": 94999.0,
-          "discount_pct": 14.7,
-          "verified": true,
-          "trust_signals": [
-            "Geçen Yıldan Düşük Fiyatlar"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-26T03:16:50+00:00",
-          "ended_at": null,
-          "max_discount_pct": 18.9,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 76999.0,
-        "all_time_high": 80999.0,
-        "avg_price": 78999.0,
-        "price_changes": 2,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 18.9,
-        "max_discount_pct": 18.9,
-        "last_discount_at": "2026-12-26T03:16:50+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1192797097",
-      "name": "Pad 20 8GB 256GB Paperlike Edition Wifi 12\" Gri Klavyeli Kılıf + Kalem",
-      "brand": "Honor",
-      "category": "Tablet",
-      "url": "https://www.trendyol.com/honor/pad-20-8gb-256gb-paperlike-edition-wifi-12-gri-klavyeli-kilif-kalem-p-1192797097?boutiqueId=61&merchantId=107638",
-      "price": 24499.0,
-      "old_price": 28499.0,
-      "discount_pct": 14.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1988/prod/QC_ENRICHMENT/20261023/10/b5855d2a-0502-3bd4-a45c-5934bb8ddbc0/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1988/prod/QC_ENRICHMENT/20261023/10/6e82d24a-7830-3468-a2d1-cfe56a7fedd6/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1949/prod/QC_PREP/20260828/18/17e4b5b7-703c-3af9-a50b-ff2d0608d77c/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1947/prod/QC_PREP/20260828/18/5ad1b09c-fbaa-3276-9e95-0e79f88bf1a1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1948/prod/QC_PREP/20260828/18/775fabe6-7c76-37dc-a5de-39711e868c9d/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1948/prod/QC_PREP/20260828/18/4d9e55b7-f2f8-35cc-8083-aaea97c1d9f8/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1949/prod/QC_PREP/20260828/18/3db58ba0-cc6d-3384-963d-f067d928571d/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 4.576923076923077,
-      "rating_count": 26,
-      "merchant": "107638",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı"
-      ],
-      "lowest_window": 14,
-      "sponsored": false,
-      "query": "tablet",
-      "verified": true,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 24499.0,
-      "highest_price": 24499.0,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 24499.0,
-          "old_price": 28499.0,
-          "discount_pct": 14.0,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-27T06:14:08+00:00",
-          "ended_at": null,
-          "max_discount_pct": 14.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 24499.0,
-        "all_time_high": 24499.0,
-        "avg_price": 24499.0,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 14.0,
-        "max_discount_pct": 14.0,
-        "last_discount_at": "2026-12-27T06:14:08+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "886436355",
-      "name": "Aphrodisiac Etkili - Red 50 ml Edp Kadın Parfüm - Tutkulu Ve Çekici Bir Koku",
-      "brand": "Lost Scent",
-      "category": "Parfüm",
-      "url": "https://www.trendyol.com/lost-scent/aphrodisiac-etkili-red-50-ml-edp-kadin-parfum-tutkulu-ve-cekici-bir-koku-p-886436355?boutiqueId=61&merchantId=1185514",
-      "price": 592.69,
-      "old_price": 685.1,
-      "discount_pct": 13.5,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1619/prod/QC/20241226/00/7a7097fe-ea15-3560-8a88-d7bd75bf2dc9/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1619/prod/QC/20241226/00/dd8f5b35-8c04-3a5a-8aaf-0f9e76a0d03d/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1619/prod/QC/20241226/00/0be4dbe4-43ba-39d8-81b2-82c7bba8adfe/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1619/prod/QC/20241226/00/106bb932-6ee4-34ae-8bf7-48fb172c1b7c/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 4.436868686868687,
-      "rating_count": 396,
-      "merchant": "1185514",
-      "trust_signals": [
-        "Büyük Fırsat Ürünü",
-        "Geçen Yıldan Düşük Fiyatlar",
-        "Son 10 Günün En Düşük Fiyatı"
-      ],
-      "lowest_window": 10,
-      "sponsored": true,
-      "query": "parfüm",
-      "verified": true,
-      "first_seen": "2026-12-25T19:08:54+00:00",
-      "lowest_price": 592.69,
-      "highest_price": 604.79,
-      "previous_price": 604.79,
-      "history": [
-        {
-          "at": "2026-12-25T19:08:54+00:00",
-          "price": 604.79,
-          "old_price": 919.2,
-          "discount_pct": 34.2,
-          "verified": true,
-          "trust_signals": [
-            "Geçen Yıldan Düşük Fiyatlar",
-            "Son 14 Günün En Düşük Fiyatı",
-            "super-deal"
-          ]
-        },
-        {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 592.69,
-          "old_price": 685.1,
-          "discount_pct": 13.5,
-          "verified": true,
-          "trust_signals": [
-            "Büyük Fırsat Ürünü",
-            "Geçen Yıldan Düşük Fiyatlar",
-            "Son 10 Günün En Düşük Fiyatı"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-25T19:08:54+00:00",
-          "ended_at": null,
-          "max_discount_pct": 34.2,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 592.69,
-        "all_time_high": 604.79,
-        "avg_price": 598.74,
-        "price_changes": 2,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 34.2,
-        "max_discount_pct": 34.2,
-        "last_discount_at": "2026-12-25T19:08:54+00:00"
       }
     },
     {
@@ -4237,9 +3668,9 @@
       "rating_count": 184,
       "merchant": "405269",
       "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
         "Süper Fırsat Ürünü",
         "Büyük Fırsat Ürünü",
-        "Son 14 Günün En Düşük Fiyatı",
         "super-deal"
       ],
       "lowest_window": 14,
@@ -4274,7 +3705,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 13.3,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -4287,140 +3718,6 @@
         "avg_discount_pct": 13.3,
         "max_discount_pct": 13.3,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1042404740",
-      "name": "Victus 15-FB3038NT BX9U9EA 6GB RTX4050 AMD Ryzen 7 7445H 16GB 512GB SSD 15.6\" FHD 144Hz FreeDOS",
-      "brand": "HP",
-      "category": "Oyuncu Dizüstü Bilgisayarı",
-      "url": "https://www.trendyol.com/hp/victus-15-fb3038nt-bx9u9ea-6gb-rtx4050-amd-ryzen-7-7445h-16gb-512gb-ssd-15-6-fhd-144hz-freedos-p-1042404740?boutiqueId=61&merchantId=114271",
-      "price": 54899.0,
-      "old_price": 62999.0,
-      "discount_pct": 12.9,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1782/prod/QC_PREP/20251030/10/05d79570-88e0-31b7-ac5c-0d89e9e03d6b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1782/prod/QC_PREP/20251030/10/ff2940a2-bbca-3d07-9e3d-0cb4908396f2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1782/prod/QC_PREP/20251030/10/fb121ab5-7061-3547-931e-b659f251648e/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1782/prod/QC_PREP/20251030/10/9b2d3963-c5e2-31bd-bec1-673f67285b13/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1782/prod/QC_PREP/20251030/10/53c1560e-2a8f-3649-a218-0800258493be/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000505/product/media/images/prod/PIM/20261123/10/0ec85725-c2cc-4f42-ac1e-197bb97ad45f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000505/product/media/images/prod/PIM/20261123/10/5ca4b908-b8e7-474c-841f-718a7d8d1bb0/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000505/product/media/images/prod/PIM/20261123/10/7e9d4f61-f2b7-4e71-91e0-0531504e569b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000506/product/media/images/prod/PIM/20261123/10/5979c15d-2564-4f61-894f-ea6e5e063acd/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 4.375,
-      "rating_count": 56,
-      "merchant": "114271",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı"
-      ],
-      "lowest_window": 14,
-      "sponsored": false,
-      "query": "laptop",
-      "verified": true,
-      "first_seen": "2026-12-26T10:26:29+00:00",
-      "lowest_price": 54899.0,
-      "highest_price": 54899.0,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:26:29+00:00",
-          "price": 54899.0,
-          "old_price": 62999.0,
-          "discount_pct": 12.9,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-26T10:26:29+00:00",
-          "ended_at": null,
-          "max_discount_pct": 12.9,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 54899.0,
-        "all_time_high": 54899.0,
-        "avg_price": 54899.0,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 12.9,
-        "max_discount_pct": 12.9,
-        "last_discount_at": "2026-12-26T10:26:29+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1162260993",
-      "name": "Vivobook Go 15 7.Nesil Ryzen 5 7520U-8Gb-512Gb Ssd-15.6inc-W11",
-      "brand": "ASUS",
-      "category": "Dizüstü Bilgisayar",
-      "url": "https://www.trendyol.com/asus/vivobook-go-15-7-nesil-ryzen-5-7520u-8gb-512gb-ssd-15-6inc-w11-p-1162260993?boutiqueId=61&merchantId=1133330",
-      "price": 26198.0,
-      "old_price": 30000.0,
-      "discount_pct": 12.7,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1931/prod/QC_PREP/20260629/11/49d89ec8-71c7-329c-ad8a-fe635ea47154/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1913/prod/QC_PREP/20260629/11/953a6f19-5098-330b-bff7-6e2cacf7cbd4/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1903/prod/QC_PREP/20260629/11/82ba2e3c-0b2e-3227-945c-167435542b38/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1940/prod/QC_PREP/20260629/11/031eea04-e284-3210-bc25-cd961e7f4c0b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1937/prod/QC_PREP/20260629/11/8c537403-849e-3451-a94d-a5a3e660a82b/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 4.166666666666667,
-      "rating_count": 18,
-      "merchant": "1133330",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı"
-      ],
-      "lowest_window": 14,
-      "sponsored": false,
-      "query": "laptop",
-      "verified": true,
-      "first_seen": "2026-12-25T13:07:53+00:00",
-      "lowest_price": 26198.0,
-      "highest_price": 26198.0,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-25T13:07:53+00:00",
-          "price": 26198.0,
-          "old_price": 30000.0,
-          "discount_pct": 12.7,
-          "verified": true,
-          "trust_signals": [
-            "Son 14 Günün En Düşük Fiyatı"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-25T13:07:53+00:00",
-          "ended_at": null,
-          "max_discount_pct": 12.7,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 26198.0,
-        "all_time_high": 26198.0,
-        "avg_price": 26198.0,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 12.7,
-        "max_discount_pct": 12.7,
-        "last_discount_at": "2026-12-25T13:07:53+00:00"
       }
     },
     {
@@ -4500,7 +3797,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 12.7,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -4513,6 +3810,80 @@
         "avg_discount_pct": 12.7,
         "max_discount_pct": 12.7,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "1165680407",
+      "name": "Galaxy A27 5G 8GB/256GB Siyah Cep Telefonu",
+      "brand": "Samsung",
+      "category": "Android Cep Telefonu",
+      "url": "https://www.trendyol.com/samsung/galaxy-a27-5g-8gb-256gb-siyah-cep-telefonu-p-1165680407?boutiqueId=689770&merchantId=968",
+      "price": 22899.0,
+      "old_price": 25971.39,
+      "discount_pct": 11.8,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000529/product/media/images/prod/PIM/20261214/08/8dcfbda6-dd7f-4956-b925-4ddf3cf0346d/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000529/product/media/images/prod/PIM/20261214/08/d9f18c1d-393d-46e8-901a-f20da9c2605c/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000529/product/media/images/prod/PIM/20261214/08/c539a6c2-6528-4535-852d-d27edf0dd113/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000529/product/media/images/prod/PIM/20261214/08/137118e7-5572-4e1f-a429-4713079c60ba/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000529/product/media/images/prod/PIM/20261214/08/3cf3019c-cba4-4a71-90df-2c31cba9c103/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000529/product/media/images/prod/PIM/20261214/08/8679e57c-d91e-4c4a-9c29-8de53f45b099/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000531/product/media/images/prod/PIM/20261214/08/93d8d6b8-d4b6-4c80-9252-90342cc2bc74/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000529/product/media/images/prod/PIM/20261214/08/fc49e78e-af5d-4dbd-a2f8-cc4cd65e4e55/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000530/product/media/images/prod/PIM/20261214/08/65109210-356f-445e-9c7b-cd05acd4e8bb/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000529/product/media/images/prod/PIM/20261214/08/a119780a-c88b-49f2-b82d-6fbce52ce6b6/1_org_zoom.jpg"
+      ],
+      "description": "Samsung Galaxy A27 5G 256 GB Black Galaxy A27 5G, ince ve şık tasarımını güçlü donanımla buluşturuyor. 6.7 inç Super AMOLED ekranı, üç arkalı kamera sistemi ve 5000 mAh bataryasıyla hem günlük kullanımda hem de fotoğraf/video çekiminde akıcı bir deneyim sunuyor. Black renk seçeneği ve 256 GB depolama kapasitesiyle geniş içerik alanı arayanlar için ideal bir tercih. Ekran 6.7\" FHD+ (1080 x 2340) Super AMOLED ekran 120 Hz yenileme hızı ile akıcı geçişler Vision Booster teknolojisi sayesinde güneş ışığında bile net görüş Kamera 50 MP OIS geniş açı ana kamera 5 MP ultra geniş açı kamera 2 MP makro kamera 12 MP ön kamera 4K UHD video kaydı (30 fps) ve Bellek Snapdragon 6 Gen 3 işlemci (Octa-Core) 8 GB RAM / 256 GB dahili depolama (233.3 GB kullanılabilir) microSD ile 2 TB'a kadar genişletilebilir hafıza Batarya ve Şarj 5000 mAh (tipik) batarya 23 saate kadar video oynatma süresi Super Fast Charging ile 30 dakikada %45 şarj Dayanıklılık ve Güvenlik IP64 su ve toz direnci Corning Gorilla Glass Victus+ ön ve arka koruma Samsung Knox Vault ile gelişmiş veri güvenliği Yazılım ve Bağlantı One UI 8.5 ile 6 nesil işletim sistemi güncellemesi, 6 yıl güvenlik güncellemesi desteği Çift SIM (Nano-SIM + Hybrid slot) 5G destekli, Wi-Fi 802.11a/b/g/n/ac, Bluetooth 5.1, NFC USB Type-C bağlantı",
+      "description_iframe": null,
+      "rating": 4.404255319148936,
+      "rating_count": 141,
+      "merchant": "968",
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ],
+      "lowest_window": 14,
+      "sponsored": false,
+      "query": "cep telefonu",
+      "verified": true,
+      "first_seen": "2026-12-25T08:43:34+00:00",
+      "lowest_price": 22899.0,
+      "highest_price": 22899.0,
+      "previous_price": 22899.0,
+      "history": [
+        {
+          "at": "2026-12-25T08:43:34+00:00",
+          "price": 22899.0
+        },
+        {
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 22899.0,
+          "old_price": 25971.39,
+          "discount_pct": 11.8,
+          "verified": true,
+          "trust_signals": [
+            "Son 14 Günün En Düşük Fiyatı"
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "started_at": "2026-12-27T13:46:48+00:00",
+          "ended_at": null,
+          "max_discount_pct": 11.8,
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
+        }
+      ],
+      "analysis": {
+        "all_time_low": 22899.0,
+        "all_time_high": 22899.0,
+        "avg_price": 22899.0,
+        "price_changes": 2,
+        "discount_count": 1,
+        "active_discount": true,
+        "avg_discount_pct": 11.8,
+        "max_discount_pct": 11.8,
+        "last_discount_at": "2026-12-27T13:46:48+00:00"
       }
     },
     {
@@ -4537,8 +3908,8 @@
       ],
       "description": "Materyal: Bondit kumaş Astarlı iç kısım Kapama Şekli: Fermuarlı Spor omuz çantası 6 bölmeli tasarım Ayakkabı saklama bölmesi Omuz ve çapraz kullanım Dayanıklı metal aksesuar Sabit ve ekstra uzatılabilir omuz askısı Günlük kullanım, spor aktiviteleri ve kısa süreli seyahatlerde eşyalarınızı düzenli şekilde taşımanıza yardımcı olacak şekilde tasarlanmıştır. 6 bölmeli yapısı sayesinde farklı eşyalar için ayrı kullanım alanları sunar. Çantada bulunan ayakkabı saklama bölmesi, ayakkabılarınızı diğer eşyalarınızdan ayrı şekilde taşımanıza yardımcı olur. Fermuarlı kapama sistemi ve astarlı iç kısmı sayesinde pratik ve düzenli bir kullanım sağlar. Bondit kumaştan üretilen çanta, hem omuzda hem de çapraz şekilde kullanıma uygundur. Sabit ve ekstra uzatılabilir askı yapısı sayesinde farklı taşıma seçenekleri sunar. Not: Aksesuar renkleri değişiklik gösterebilir Fermuarlı kapanış, içindekileri taşırken kapalı tutar; ihtiyacınız olduğunda fermuarı açmanız yeterli. Beyaz bir tişört ile eşleştirerek aksesuarı görünümünüzün odağına alın. Ürün Ölçüleri En: 45 cm Yükseklik: 30 cm Genişlik: 15 cm Uzun Askı: 55 cm Omuz Askısı: 30 cm",
       "description_iframe": null,
-      "rating": 4.657488986784141,
-      "rating_count": 1816,
+      "rating": 4.655134541460736,
+      "rating_count": 1821,
       "merchant": "114814",
       "trust_signals": [
         "Geçen Yıldan Düşük Fiyatlar"
@@ -4572,7 +3943,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 11.7,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -4659,7 +4030,7 @@
           "started_at": "2026-12-25T13:07:53+00:00",
           "ended_at": null,
           "max_discount_pct": 11.6,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -4691,12 +4062,12 @@
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 4.0,
-      "rating_count": 17,
+      "rating": 3.8333333333333335,
+      "rating_count": 18,
       "merchant": "810682",
       "trust_signals": [
-        "Büyük Fırsat Ürünü",
-        "Son 30 Günün En Düşük Fiyatı"
+        "Son 30 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü"
       ],
       "lowest_window": 30,
       "sponsored": false,
@@ -4728,7 +4099,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 11.1,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -4741,74 +4112,6 @@
         "avg_discount_pct": 11.1,
         "max_discount_pct": 11.1,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "385438745",
-      "name": "Afrodizyak Etkili - Love Story 100 ml Extrait De Parfum Kadın Parfüm",
-      "brand": "Le Cardes",
-      "category": "Parfüm",
-      "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-love-story-100-ml-extrait-de-parfum-kadin-parfum-p-385438745?boutiqueId=61&merchantId=1146336",
-      "price": 1414.54,
-      "old_price": 1592.0,
-      "discount_pct": 11.1,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1772/prod/QC_ENRICHMENT/20251011/02/a5624cf7-eab4-3d2c-8916-a1bc396967c3/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1618/prod/QC/20241225/23/e74b5f99-2c75-3490-a2da-5dde091082f3/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1618/prod/QC/20241225/23/2458be95-872f-3e85-8b2a-76b11ad7ecee/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1619/prod/QC/20241225/23/d181db04-abc4-35bf-8124-c85ba0b454b3/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 4.2556390977443606,
-      "rating_count": 133,
-      "merchant": "1146336",
-      "trust_signals": [
-        "Büyük Fırsat Ürünü",
-        "Geçen Yıldan Düşük Fiyatlar",
-        "Son 14 Günün En Düşük Fiyatı"
-      ],
-      "lowest_window": 14,
-      "sponsored": true,
-      "query": "parfüm",
-      "verified": true,
-      "first_seen": "2026-12-26T20:36:39+00:00",
-      "lowest_price": 1414.54,
-      "highest_price": 1414.54,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-26T20:36:39+00:00",
-          "price": 1414.54,
-          "old_price": 1592.0,
-          "discount_pct": 11.1,
-          "verified": true,
-          "trust_signals": [
-            "Büyük Fırsat Ürünü",
-            "Geçen Yıldan Düşük Fiyatlar",
-            "Son 14 Günün En Düşük Fiyatı"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-26T20:36:39+00:00",
-          "ended_at": null,
-          "max_discount_pct": 11.1,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 1414.54,
-        "all_time_high": 1414.54,
-        "avg_price": 1414.54,
-        "price_changes": 1,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 11.1,
-        "max_discount_pct": 11.1,
-        "last_discount_at": "2026-12-26T20:36:39+00:00"
       }
     },
     {
@@ -4865,7 +4168,7 @@
           "started_at": "2026-12-26T10:26:29+00:00",
           "ended_at": null,
           "max_discount_pct": 10.3,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -4882,38 +4185,66 @@
     },
     {
       "source": "trendyol",
-      "id": "986070595",
-      "name": "Siyah Oversize Panço / Tesettür Tunik Yeni Sezon Rahat Modern Şık Kombin",
-      "brand": "Giyim Gezegeni",
-      "category": "Tesettür Panço",
-      "url": "https://www.trendyol.com/giyim-gezegeni/siyah-oversize-panco-tesettur-tunik-yeni-sezon-rahat-modern-sik-kombin-p-986070595?boutiqueId=61&merchantId=569991",
-      "price": 629.91,
-      "old_price": 699.9,
+      "id": "1220142421",
+      "name": "Smart Band 11 Gümüş 21 güne varan uzun pil ömrü (Xiaomi Türkiye Garantili)",
+      "brand": "Xiaomi",
+      "category": "Akıllı Bileklik",
+      "url": "https://www.trendyol.com/xiaomi/smart-band-11-gumus-21-gune-varan-uzun-pil-omru-xiaomi-turkiye-garantili-p-1220142421?boutiqueId=61&merchantId=984136",
+      "price": 2699.0,
+      "old_price": 2999.0,
       "discount_pct": 10.0,
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1754/prod/QC_PREP/20250912/10/7ee1b106-19b7-3264-99d8-d23759e11893/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1984/prod/QC_PREP/20261021/14/6c34312e-bd09-30d0-a926-1bc0feff5286/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000498/product/media/images/prod/PIM/20261116/08/c75563aa-2450-4fe0-ade5-2d0d60c2a794/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000501/product/media/images/prod/PIM/20261118/07/973469f3-262d-4e5d-9d92-687e41f1c3c0/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000500/product/media/images/prod/PIM/20261118/10/2b8e3376-d650-41d6-9291-825199d58cc4/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000496/product/media/images/prod/PIM/20261116/08/338adce6-3592-4526-a371-67c732fea927/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000500/product/media/images/prod/PIM/20261118/10/0825ef2d-b610-4b8a-9354-0e6fdd3046ae/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000498/product/media/images/prod/PIM/20261116/08/b678181c-4e12-4374-941c-2ffe216e86cd/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000496/product/media/images/prod/PIM/20261116/08/0ad3a57b-a8e7-4552-a0be-a8c3d431f834/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000496/product/media/images/prod/PIM/20261116/08/955933ad-99f4-4b96-aef1-0e12f0d01e17/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000497/product/media/images/prod/PIM/20261116/08/08951279-4277-4f25-99f6-58ec10bcf368/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000498/product/media/images/prod/PIM/20261116/08/a98453a9-f2f0-4ea4-9a7e-a53e0794d4b6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000498/product/media/images/prod/PIM/20261116/08/d861c927-fd57-4d7d-9180-72760f27072e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000496/product/media/images/prod/PIM/20261116/08/e5f234b5-5f5d-43cb-8f8d-f3e30d74bfc7/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000497/product/media/images/prod/PIM/20261116/08/e8eb6978-35be-41df-a557-bc2b00403136/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000499/product/media/images/prod/PIM/20261118/10/60682f2d-bbc8-4b80-b0c6-1e67f8f3ce6a/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000498/product/media/images/prod/PIM/20261116/08/464e0137-fda8-45f4-9386-cf2a25b2443d/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000496/product/media/images/prod/PIM/20261116/08/ca6a4c69-d378-4198-b906-9cad042ee974/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000497/product/media/images/prod/PIM/20261116/08/60b34621-5a3f-446a-8987-086791fd88b6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000497/product/media/images/prod/PIM/20261116/08/30b66213-4cac-42c0-a549-119afed6131f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000498/product/media/images/prod/PIM/20261116/08/0c0a02bd-20ba-40db-833c-d6b7c5415aac/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000496/product/media/images/prod/PIM/20261116/08/19bd74a2-434a-4a64-a24c-928d573c5767/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000498/product/media/images/prod/PIM/20261116/08/9daa6a8c-c6eb-48ce-934a-c1b87426958e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000496/product/media/images/prod/PIM/20261116/08/72cc5bbf-e626-41f5-b841-3073ec2f2aed/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000498/product/media/images/prod/PIM/20261116/08/041a979e-cd62-47d7-9063-7ba2fcedbf2d/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1000497/product/media/images/prod/PIM/20261116/08/8436b9b6-0b3e-44f4-9025-2411466d3b68/1_org_zoom.jpg"
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 4.313844086021506,
-      "rating_count": 2976,
-      "merchant": "569991",
+      "rating": 4.625,
+      "rating_count": 16,
+      "merchant": "984136",
       "trust_signals": [
         "Son 14 Günün En Düşük Fiyatı"
       ],
       "lowest_window": 14,
       "sponsored": true,
-      "query": "mont",
+      "query": "akıllı saat",
       "verified": true,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 629.91,
-      "highest_price": 629.91,
-      "previous_price": null,
+      "first_seen": "2026-12-25T08:43:34+00:00",
+      "lowest_price": 2699.0,
+      "highest_price": 2699.0,
+      "previous_price": 2699.0,
       "history": [
         {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 629.91,
-          "old_price": 699.9,
+          "at": "2026-12-25T08:43:34+00:00",
+          "price": 2699.0
+        },
+        {
+          "at": "2026-12-25T19:08:54+00:00",
+          "price": 2699.0,
+          "old_price": 2999.0,
           "discount_pct": 10.0,
           "verified": true,
           "trust_signals": [
@@ -4923,22 +4254,87 @@
       ],
       "episodes": [
         {
-          "started_at": "2026-12-27T06:14:08+00:00",
+          "started_at": "2026-12-25T19:08:54+00:00",
           "ended_at": null,
           "max_discount_pct": 10.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
-        "all_time_low": 629.91,
-        "all_time_high": 629.91,
-        "avg_price": 629.91,
+        "all_time_low": 2699.0,
+        "all_time_high": 2699.0,
+        "avg_price": 2699.0,
+        "price_changes": 2,
+        "discount_count": 1,
+        "active_discount": true,
+        "avg_discount_pct": 10.0,
+        "max_discount_pct": 10.0,
+        "last_discount_at": "2026-12-25T19:08:54+00:00"
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "1188678708",
+      "name": "Kadın Siyah İçi Kürklü Su Ve Rüzgara Dayanıklı Kapüşonlu Kışlık Mont & Kaban",
+      "brand": "Gizrain",
+      "category": "Mont",
+      "url": "https://www.trendyol.com/gizrain/kadin-siyah-ici-kurklu-su-ve-ruzgara-dayanikli-kapusonlu-kislik-mont-kaban-p-1188678708?boutiqueId=61&merchantId=1217711",
+      "price": 1619.92,
+      "old_price": 1799.91,
+      "discount_pct": 10.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1946/prod/QC_PREP/20260820/15/6041f59e-4483-363b-b17e-8d6272a62959/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1945/prod/QC_PREP/20260820/15/00916f75-a79a-35fd-b4e3-9e2df6ac9e9f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1944/prod/QC_PREP/20260820/15/9885b2b4-efba-30bf-ac99-d82668dfd7c6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1946/prod/QC_PREP/20260820/15/0fcb3649-62ca-3547-b181-0628567ced86/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1946/prod/QC_PREP/20260820/15/26dc4a1e-3397-315e-ba5e-4fe746354a62/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": 3.3333333333333335,
+      "rating_count": 3,
+      "merchant": "1217711",
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ],
+      "lowest_window": 30,
+      "sponsored": true,
+      "query": "mont",
+      "verified": true,
+      "first_seen": "2026-12-25T19:08:54+00:00",
+      "lowest_price": 1619.92,
+      "highest_price": 1619.92,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-25T19:08:54+00:00",
+          "price": 1619.92,
+          "old_price": 1799.91,
+          "discount_pct": 10.0,
+          "verified": true,
+          "trust_signals": [
+            "Son 30 Günün En Düşük Fiyatı"
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "started_at": "2026-12-25T19:08:54+00:00",
+          "ended_at": null,
+          "max_discount_pct": 10.0,
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
+        }
+      ],
+      "analysis": {
+        "all_time_low": 1619.92,
+        "all_time_high": 1619.92,
+        "avg_price": 1619.92,
         "price_changes": 1,
         "discount_count": 1,
         "active_discount": true,
         "avg_discount_pct": 10.0,
         "max_discount_pct": 10.0,
-        "last_discount_at": "2026-12-27T06:14:08+00:00"
+        "last_discount_at": "2026-12-25T19:08:54+00:00"
       }
     },
     {
@@ -4970,7 +4366,7 @@
         "Son 10 Günün En Düşük Fiyatı"
       ],
       "lowest_window": 10,
-      "sponsored": false,
+      "sponsored": true,
       "query": "oyun konsolu",
       "verified": true,
       "first_seen": "2026-12-25T08:43:34+00:00",
@@ -5006,7 +4402,7 @@
           "started_at": "2026-12-26T10:26:29+00:00",
           "ended_at": null,
           "max_discount_pct": 10.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -5014,71 +4410,6 @@
         "all_time_high": 2869.0,
         "avg_price": 2869.0,
         "price_changes": 3,
-        "discount_count": 1,
-        "active_discount": true,
-        "avg_discount_pct": 10.0,
-        "max_discount_pct": 10.0,
-        "last_discount_at": "2026-12-26T10:26:29+00:00"
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1178510759",
-      "name": "Kırmızı çift kollu retro el atarisi 400 oyunlu 3.0 inç ekran bluetooth yok - Elektronik",
-      "brand": "Genel Markalar",
-      "category": "Diğer Oyun Konsolları",
-      "url": "https://www.trendyol.com/genel-markalar/kirmizi-cift-kollu-retro-el-atarisi-400-oyunlu-3-0-inc-ekran-bluetooth-yok-elektronik-p-1178510759?boutiqueId=61&merchantId=121458",
-      "price": 378.9,
-      "old_price": 421.0,
-      "discount_pct": 10.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1891/prod/QC_PREP/20260725/04/b06d3f29-e841-3714-b2e3-5065c36d171c/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1927/prod/QC_PREP/20260725/04/61fbeb68-8989-32ef-b1d1-be23169186e9/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1921/prod/QC_PREP/20260725/04/c7cdcb88-0d42-30e9-a2f9-52f6c2fadce5/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1943/prod/QC_PREP/20260725/04/bc449c7f-dcb0-35f9-a94c-0eea009b4639/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 3.797752808988764,
-      "rating_count": 89,
-      "merchant": "121458",
-      "trust_signals": [
-        "Son 14 Günün En Düşük Fiyatı"
-      ],
-      "lowest_window": 14,
-      "sponsored": false,
-      "query": "oyun konsolu",
-      "verified": true,
-      "first_seen": "2026-12-26T10:26:29+00:00",
-      "lowest_price": 378.9,
-      "highest_price": 378.9,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:26:29+00:00",
-          "price": 378.9,
-          "old_price": 421.0,
-          "discount_pct": 10.0,
-          "verified": true,
-          "trust_signals": [
-            "Bugün Fiyatı Düşenler",
-            "Son 14 Günün En Düşük Fiyatı"
-          ]
-        }
-      ],
-      "episodes": [
-        {
-          "started_at": "2026-12-26T10:26:29+00:00",
-          "ended_at": null,
-          "max_discount_pct": 10.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
-        }
-      ],
-      "analysis": {
-        "all_time_low": 378.9,
-        "all_time_high": 378.9,
-        "avg_price": 378.9,
-        "price_changes": 1,
         "discount_count": 1,
         "active_discount": true,
         "avg_discount_pct": 10.0,
@@ -5143,7 +4474,7 @@
           "started_at": "2026-12-25T09:47:40+00:00",
           "ended_at": null,
           "max_discount_pct": 10.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -5156,6 +4487,122 @@
         "avg_discount_pct": 10.0,
         "max_discount_pct": 10.0,
         "last_discount_at": "2026-12-25T09:47:40+00:00"
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "767574737",
+      "name": "Ipad 8. ve 9. Nesil 2020 /2021 10.2 Inç  Uyumlu Tablet Flip Smart Standlı Akıllı Kılıf Smart Cover",
+      "brand": "TEKNETSTORE",
+      "category": "Tablet Kılıfı",
+      "url": "https://www.trendyol.com/teknetstore/ipad-8-ve-9-nesil-2020-2021-10-2-inc-uyumlu-tablet-flip-smart-standli-akilli-kilif-smart-cover-p-767574737?boutiqueId=61&merchantId=208734",
+      "price": 431.91,
+      "old_price": 479.9,
+      "discount_pct": 10.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1009/product/media/images/prod/SPM/PIM/20231004/11/864bd30c-5b7d-3763-9096-bfc9b47397bb/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1008/product/media/images/prod/SPM/PIM/20231004/11/f66d7cd8-a76c-3df0-ad34-83c68327f614/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1008/product/media/images/prod/SPM/PIM/20231004/11/878ab546-dc3c-3865-be5d-b3347982aa38/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1009/product/media/images/prod/SPM/PIM/20231004/11/6e961af4-dba4-31e7-96b4-195522988281/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": 4.67948717948718,
+      "rating_count": 156,
+      "merchant": "208734",
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ],
+      "lowest_window": 30,
+      "sponsored": true,
+      "query": "tablet",
+      "verified": true,
+      "first_seen": "2026-12-27T13:46:48+00:00",
+      "lowest_price": 431.91,
+      "highest_price": 431.91,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 431.91,
+          "old_price": 479.9,
+          "discount_pct": 10.0,
+          "verified": true,
+          "trust_signals": [
+            "Son 30 Günün En Düşük Fiyatı"
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "started_at": "2026-12-27T13:46:48+00:00",
+          "ended_at": null,
+          "max_discount_pct": 10.0,
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
+        }
+      ],
+      "analysis": {
+        "all_time_low": 431.91,
+        "all_time_high": 431.91,
+        "avg_price": 431.91,
+        "price_changes": 1,
+        "discount_count": 1,
+        "active_discount": true,
+        "avg_discount_pct": 10.0,
+        "max_discount_pct": 10.0,
+        "last_discount_at": "2026-12-27T13:46:48+00:00"
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "374937294",
+      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
+      "brand": "GIZIA",
+      "category": "Mont",
+      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500",
+      "price": 19325.0,
+      "old_price": 38650.0,
+      "discount_pct": 50.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1900/prod/QC_ENRICHMENT/20260521/14/eabc941a-8d17-3cf3-9276-39a0eaad8df9/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1936/prod/QC_ENRICHMENT/20260521/14/47721563-895f-3ad3-be73-d34a2333d7e5/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1906/prod/QC_ENRICHMENT/20260521/14/ea5805dc-ff1f-3c62-9bbc-885b8cd33913/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": null,
+      "rating_count": 0,
+      "merchant": "1500",
+      "trust_signals": [],
+      "lowest_window": null,
+      "sponsored": true,
+      "query": "mont",
+      "verified": false,
+      "first_seen": "2026-12-27T00:16:56+00:00",
+      "lowest_price": 19325.0,
+      "highest_price": 19325.0,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-27T00:16:56+00:00",
+          "price": 19325.0,
+          "old_price": 38650.0,
+          "discount_pct": 50.0,
+          "verified": false,
+          "trust_signals": []
+        }
+      ],
+      "episodes": [],
+      "analysis": {
+        "all_time_low": 19325.0,
+        "all_time_high": 19325.0,
+        "avg_price": 19325.0,
+        "price_changes": 1,
+        "discount_count": 0,
+        "active_discount": false,
+        "avg_discount_pct": 0,
+        "max_discount_pct": 0,
+        "last_discount_at": null
       }
     },
     {
@@ -5179,8 +4626,8 @@
       ],
       "description": "Piranha 2210 Kablosuz Bluetooth Kulak Üstü Kulaklık | Mikrofonlu | Ayarlanabilir Kafa Bandı | AUX & SD Kart Destekli Günlük kullanım için konforlu ve pratik bir kulaklık arıyorsanız, Piranha 2210 Kablosuz Bluetooth Kulak Üstü Kulaklık güçlü bağlantı özellikleri ve çok yönlü kullanım seçenekleri ile ideal bir tercihtir. Bluetooth teknolojisi sayesinde kablo karmaşası olmadan telefon, tablet veya bilgisayarınıza kolayca bağlanabilirsiniz. Ayarlanabilir kafa bandı ve kulak üstü ergonomik tasarımı sayesinde uzun süreli kullanımlarda maksimum konfor sağlar. Dahili mikrofonu ile telefon görüşmelerinizi net ve rahat bir şekilde gerçekleştirebilirsiniz. Ayrıca AUX girişi sayesinde şarjınız bittiğinde kablolu olarak kullanmaya devam edebilir, SD kart (TF kart) desteği ile telefona ihtiyaç duymadan doğrudan müzik dinleyebilirsiniz. Müzik dinlemek, video izlemek, online dersler veya günlük telefon görüşmeleri için pratik bir çözüm sunan bu kulaklık, hem Android hem de iOS cihazlarla uyumludur. Öne Çıkan Özellikler • Bluetooth kablosuz bağlantı teknolojisi • Dahili mikrofon ile telefon görüşmesi yapabilme • AUX kablo girişi ile kablolu kullanım imkanı • SD kart (TF kart) desteği ile bağımsız müzik çalma • Ayarlanabilir kafa bandı ile ergonomik tasarım • Kulak üstü konforlu pedler • Android ve iOS cihazlarla uyumlu • Hafif ve taşınabilir tasarım • Günlük kullanım için ideal ses performansı Teknik Özellikler Model: Piranha 2210 Bağlantı: Bluetooth Kablosuz Mikrofon: Var AUX Girişi: Var SD Kart Desteği: Var (TF Kart) Kullanım Türü: Kulak Üstü Kulaklık Uyumluluk: Android / iOS / Tablet / Bilgisayar Kafa Bandı: Ayarlanabilir Sıkça Sorulan Sorular (SSS) 1. Piranha 2210 kulaklık kablosuz mu? Evet, Bluetooth teknolojisi sayesinde kablosuz olarak telefon, tablet ve bilgisayarlara kolayca bağlanabilirsiniz. 2. AUX ile kablolu kullanım var mı? Evet, kulaklıkta AUX girişi bulunmaktadır. Şarjınız bittiğinde kablolu olarak kullanmaya devam edebilirsiniz. 3. SD kart desteği var mı? Evet, kulaklık SD (TF) kart desteklidir. Kartınızı takarak telefona ihtiyaç duymadan direkt müzik dinleyebilirsiniz. 4. Mikrofon var mı, görüşme yapılabilir mi? Evet, dahili mikrofonu sayesinde telefon görüşmelerinizi rahatlıkla yapabilirsiniz. 5. Hangi cihazlarla uyumlu? Bluetooth özelliği olan tüm cihazlarla uyumludur. Android ve iOS telefonlar, tabletler ve bilgisayarlar ile sorunsuz çalışır. 6. Pil ömrü ne kadar? Ortalama kullanımda tek şarj ile yaklaşık 5-6 saat kullanım süresi sunar. 7. Uzun süre kullanımda rahat mı? Evet, ayarlanabilir kafa bandı ve kulak üstü yumuşak pedleri sayesinde uzun süreli kullanımlarda konfor sağlar. 8. Spor yaparken kullanılabilir mi? Evet, hafif yapısı sayesinde günlük kullanım ve hafif spor aktiviteleri için uygundur. 9. Ses kalitesi nasıl? Stereo ses çıkışı ve ekstra bass desteği ile günlük kullanım için yeterli ve dengeli bir ses performansı sunar. 10. Şarj süresi ne kadar? Yaklaşık 2 saat içinde tamamen şarj olabilir ve gün boyu kullanım için yeterli sunar. bluetooth kulaklık, kablosuz kulaklık, kulak üstü bluetooth kulaklık, mikrofonlu kulaklık, telefon kulaklığı, aux girişli kulaklık, sd kartlı kulaklık, tf kart destekli kulaklık, bluetooth kulaklık, android ios uyumlu kulaklık, piranha bluetooth kulaklık, kablosuz müzik kulaklığı, kulaklık, kulak üstü kulaklık, kablosuz headset",
       "description_iframe": null,
-      "rating": 3.9809104258443466,
-      "rating_count": 4086,
+      "rating": 3.979960899315738,
+      "rating_count": 4092,
       "merchant": "4354",
       "trust_signals": [],
       "lowest_window": null,
@@ -5301,7 +4748,7 @@
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 4.345882352941176,
+      "rating": 4.345882352941177,
       "rating_count": 850,
       "merchant": "654815",
       "trust_signals": [],
@@ -5422,117 +4869,6 @@
     },
     {
       "source": "trendyol",
-      "id": "1180931785",
-      "name": "Siyah Kuşaklı Yeni Sezon Astarlı Premium Kalite Rahat Kalıp Kadın Kaşe Kaban Mont",
-      "brand": "my bella",
-      "category": "Kaban",
-      "url": "https://www.trendyol.com/my-bella/siyah-kusakli-yeni-sezon-astarli-premium-kalite-rahat-kalip-kadin-kase-kaban-mont-p-1180931785?boutiqueId=61&merchantId=651407",
-      "price": 1999.2,
-      "old_price": 2499.0,
-      "discount_pct": 20.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1775/prod/QC_PREP/20251015/21/75d85215-4051-32c3-818a-f6ce648ae3c6/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1773/prod/QC_PREP/20251015/21/9be0ed62-8c40-3963-80e8-52f7f8ea30da/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1775/prod/QC_PREP/20251015/21/1ae6d1a4-f3b9-3f27-a0c5-d2e799a9c0e0/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251015/21/9a1d89bb-834a-3a69-b80c-f562a20e2673/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251015/21/447ba9a2-4655-34ef-ba6e-4dbc39e65649/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1775/prod/QC_PREP/20251015/21/c3d63b5d-d2ae-3936-a2d7-2545a834ed45/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251015/21/09decb68-49cd-3b47-b473-be32f6141283/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1773/prod/QC_PREP/20251015/21/a6a00fc6-5a4c-3fcb-a27b-374458f5f531/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 3.8025751072961373,
-      "rating_count": 466,
-      "merchant": "651407",
-      "trust_signals": [],
-      "lowest_window": null,
-      "sponsored": true,
-      "query": "mont",
-      "verified": false,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 1999.2,
-      "highest_price": 1999.2,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 1999.2,
-          "old_price": 2499.0,
-          "discount_pct": 20.0,
-          "verified": false,
-          "trust_signals": []
-        }
-      ],
-      "episodes": [],
-      "analysis": {
-        "all_time_low": 1999.2,
-        "all_time_high": 1999.2,
-        "avg_price": 1999.2,
-        "price_changes": 1,
-        "discount_count": 0,
-        "active_discount": false,
-        "avg_discount_pct": 0,
-        "max_discount_pct": 0,
-        "last_discount_at": null
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "1180930164",
-      "name": "Kadın Dik Yaka Kuşaklı Kısa Astarlı Kaşe Kaban",
-      "brand": "my bella",
-      "category": "Kaban",
-      "url": "https://www.trendyol.com/my-bella/kadin-dik-yaka-kusakli-kisa-astarli-kase-kaban-p-1180930164?boutiqueId=61&merchantId=651407",
-      "price": 1500.0,
-      "old_price": 1875.0,
-      "discount_pct": 20.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1902/prod/QC_PREP/20260804/21/becec6df-46b1-3962-9072-fd3b0e8cde60/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1920/prod/QC_PREP/20260804/21/f6b934d0-2ece-3899-a4b7-4a7e99a0e89a/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1931/prod/QC_PREP/20260804/21/ca8da92f-c2e5-3ae3-9efb-f2a787988bd0/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1919/prod/QC_PREP/20260804/21/90e63cad-7a6f-3f16-9025-b4e760fb5252/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1913/prod/QC_PREP/20260804/21/a47accac-d312-3ae6-8686-801b812fe5ae/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 3.9437340153452687,
-      "rating_count": 391,
-      "merchant": "651407",
-      "trust_signals": [],
-      "lowest_window": null,
-      "sponsored": true,
-      "query": "mont",
-      "verified": false,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 1500.0,
-      "highest_price": 1500.0,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 1500.0,
-          "old_price": 1875.0,
-          "discount_pct": 20.0,
-          "verified": false,
-          "trust_signals": []
-        }
-      ],
-      "episodes": [],
-      "analysis": {
-        "all_time_low": 1500.0,
-        "all_time_high": 1500.0,
-        "avg_price": 1500.0,
-        "price_changes": 1,
-        "discount_count": 0,
-        "active_discount": false,
-        "avg_discount_pct": 0,
-        "max_discount_pct": 0,
-        "last_discount_at": null
-      }
-    },
-    {
-      "source": "trendyol",
       "id": "1088505206",
       "name": "Kadın Süet Kahve Halka Charm Detaylı Fermuarlı Omuz Çantası En42 Boy27 Sofia",
       "brand": "NOTHING",
@@ -5583,67 +4919,6 @@
         "all_time_low": 479.2,
         "all_time_high": 479.2,
         "avg_price": 479.2,
-        "price_changes": 2,
-        "discount_count": 0,
-        "active_discount": false,
-        "avg_discount_pct": 0,
-        "max_discount_pct": 0,
-        "last_discount_at": null
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "937242419",
-      "name": "Tulpar T6 V3.3.1 Intel Core i7 13700HX 16GB RAM 1TB SSD 8GB RTX 5060 Windows 11 Home 16\" FHD+ 165Hz",
-      "brand": "MONSTER",
-      "category": "Oyuncu Dizüstü Bilgisayarı",
-      "url": "https://www.trendyol.com/monster/tulpar-t6-v3-3-1-intel-core-i7-13700hx-16gb-ram-1tb-ssd-8gb-rtx-5060-windows-11-home-16-fhd-165hz-p-937242419?boutiqueId=61&merchantId=105286",
-      "price": 84999.0,
-      "old_price": 104999.0,
-      "discount_pct": 19.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1832/prod/QC_ENRICHMENT/20260226/11/5253ca8f-4f5a-3c53-aac8-e450e1770931/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2036/prod/QC_ENRICHMENT/20261127/10/d945f6e8-e49a-31b9-9482-9a5e660091a1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2036/prod/QC_ENRICHMENT/20261127/10/6f4821b6-e6a3-3d15-a89d-55951c73c2c6/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2035/prod/QC_ENRICHMENT/20261127/10/fbb587b4-0f12-3eed-9e07-a708999a0310/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2036/prod/QC_ENRICHMENT/20261127/10/984f540e-3548-3fe2-9a57-eb74c73510f1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2036/prod/QC_ENRICHMENT/20261127/10/5708cfb7-0360-37cf-acac-2285dc62d384/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2035/prod/QC_ENRICHMENT/20261127/10/4441650f-f4bc-30e3-b5cf-7d0727da3ca2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2037/prod/QC_ENRICHMENT/20261127/10/ab492b00-3b56-3e2a-ac75-608da88cde4d/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": "https://media.flixcar.com/delivery/webcall/content/15397/tr/ean/8684308105005",
-      "rating": 4.3076923076923075,
-      "rating_count": 26,
-      "merchant": "105286",
-      "trust_signals": [],
-      "lowest_window": null,
-      "sponsored": false,
-      "query": "laptop",
-      "verified": false,
-      "first_seen": "2026-12-25T08:43:34+00:00",
-      "lowest_price": 84999.0,
-      "highest_price": 84999.0,
-      "previous_price": 84999.0,
-      "history": [
-        {
-          "at": "2026-12-25T08:43:34+00:00",
-          "price": 84999.0
-        },
-        {
-          "at": "2026-12-25T09:47:40+00:00",
-          "price": 84999.0,
-          "old_price": 104999.0,
-          "discount_pct": 19.0,
-          "verified": false,
-          "trust_signals": []
-        }
-      ],
-      "episodes": [],
-      "analysis": {
-        "all_time_low": 84999.0,
-        "all_time_high": 84999.0,
-        "avg_price": 84999.0,
         "price_changes": 2,
         "discount_count": 0,
         "active_discount": false,
@@ -5714,62 +4989,6 @@
     },
     {
       "source": "trendyol",
-      "id": "1188586378",
-      "name": "soundcore Liberty 5 Pro Max, Adaptif ANC, Not Alma Özelliği, Yapay Zeka Desteği, Siyah - D1204",
-      "brand": "Anker",
-      "category": "Kulak içi TWS Bluetooth Kulaklık",
-      "url": "https://www.trendyol.com/anker/soundcore-liberty-5-pro-max-adaptif-anc-not-alma-ozelligi-yapay-zeka-destegi-siyah-d1204-p-1188586378?boutiqueId=61&merchantId=1211321",
-      "price": 14449.15,
-      "old_price": 16999.0,
-      "discount_pct": 15.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261214/16/85c79644-b059-3853-beae-15dac8bf0f4a/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2063/prod/QC_ENRICHMENT/20261214/16/d88aff43-f774-347e-ae50-56fd9e34163a/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261214/16/94819f51-3568-315f-b936-8259d2a4596d/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2063/prod/QC_ENRICHMENT/20261214/16/95662634-39f6-31e6-93ea-35ad3ca14539/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261214/16/aadb648b-6c78-33e4-8216-32b36430a9b8/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2062/prod/QC_ENRICHMENT/20261214/16/802d5f12-ed6a-3eb6-8b2c-4fd9195890c0/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2064/prod/QC_ENRICHMENT/20261214/16/b210f18b-45af-3369-a7a7-1403f1dbcc23/1_org_zoom.jpg"
-      ],
-      "description": "",
-      "description_iframe": null,
-      "rating": 4.866666666666666,
-      "rating_count": 15,
-      "merchant": "1211321",
-      "trust_signals": [],
-      "lowest_window": null,
-      "sponsored": true,
-      "query": "kulaklık",
-      "verified": false,
-      "first_seen": "2026-12-27T06:14:08+00:00",
-      "lowest_price": 14449.15,
-      "highest_price": 14449.15,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-27T06:14:08+00:00",
-          "price": 14449.15,
-          "old_price": 16999.0,
-          "discount_pct": 15.0,
-          "verified": false,
-          "trust_signals": []
-        }
-      ],
-      "episodes": [],
-      "analysis": {
-        "all_time_low": 14449.15,
-        "all_time_high": 14449.15,
-        "avg_price": 14449.15,
-        "price_changes": 1,
-        "discount_count": 0,
-        "active_discount": false,
-        "avg_discount_pct": 0,
-        "max_discount_pct": 0,
-        "last_discount_at": null
-      }
-    },
-    {
-      "source": "trendyol",
       "id": "885695663",
       "name": "Cam Silme Robotu ve 6 Adet Mop | Elo Serisi, Kumandalı, 3 Modlu, Mobil Kontrollü Set (B02878600003)",
       "brand": "Xenon Smart",
@@ -5826,114 +5045,50 @@
     },
     {
       "source": "trendyol",
-      "id": "1145898667",
-      "name": "Abra A5 V22.3.1 Intel Core Ultra 9 185H 16 GB RAM 1 TB SSD 8 GB RTX 5050 Windows 11 15,6\" FHD 144 Hz",
-      "brand": "MONSTER",
-      "category": "Oyuncu Dizüstü Bilgisayarı",
-      "url": "https://www.trendyol.com/monster/abra-a5-v22-3-1-intel-core-ultra-9-185h-16-gb-ram-1-tb-ssd-8-gb-rtx-5050-windows-11-15-6-fhd-144-hz-p-1145898667?boutiqueId=61&merchantId=105286",
-      "price": 84999.0,
-      "old_price": 94999.0,
-      "discount_pct": 10.5,
+      "id": "641307555",
+      "name": "Joure J105 - Afrodizyak Etkili Tatlı Baharatlar Vanilya Pudralı Kokulu 50ml Kalıcı Edp Kadın Parfüm",
+      "brand": "JOURE PERFUME",
+      "category": "Parfüm",
+      "url": "https://www.trendyol.com/joure-perfume/joure-j105-afrodizyak-etkili-tatli-baharatlar-vanilya-pudrali-kokulu-50ml-kalici-edp-kadin-parfum-p-641307555?boutiqueId=61&merchantId=1384020",
+      "price": 400.0,
+      "old_price": 445.0,
+      "discount_pct": 10.1,
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_PREP/20260515/12/0fb0c8cd-4b3e-3929-9e5a-6b8cc7260b4b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2033/prod/QC_ENRICHMENT/20261126/13/041da002-f7af-3fca-8926-6e95999ad47b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2032/prod/QC_ENRICHMENT/20261126/13/0632cf11-d2fb-39d7-ac77-2ec9114a1fd5/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2032/prod/QC_ENRICHMENT/20261126/13/3ee13490-a579-3e70-85c7-c759ba03fbc4/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2034/prod/QC_ENRICHMENT/20261126/13/76888d58-bfd2-370a-8423-ac5a9cabd774/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2034/prod/QC_ENRICHMENT/20261126/13/b3f75e10-53a8-30b0-a4f7-54b0f2532e54/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2033/prod/QC_ENRICHMENT/20261126/13/07cac2d2-7c0e-38f9-b327-0a4b7fdc1e41/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty2034/prod/QC_ENRICHMENT/20261126/13/54f8cc48-ab64-3d10-af24-5866546146ea/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1987/prod/QC_ENRICHMENT/20261023/21/102ed51c-7ee2-37dc-8441-17a4c9e02fb0/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1988/prod/QC_ENRICHMENT/20261023/21/b997e12d-5e39-3b12-83f0-6a6d0551b2e2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1986/prod/QC_ENRICHMENT/20261023/21/d6c542d0-46e4-33ef-a2be-f228fd576e05/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1987/prod/QC_ENRICHMENT/20261023/21/33944fce-6256-310c-8770-a3b1c4b2e181/1_org_zoom.jpg"
       ],
       "description": "",
       "description_iframe": null,
-      "rating": null,
-      "rating_count": 0,
-      "merchant": "105286",
+      "rating": 4.167808219178082,
+      "rating_count": 292,
+      "merchant": "1384020",
       "trust_signals": [],
       "lowest_window": null,
       "sponsored": true,
-      "query": "laptop",
+      "query": "parfüm",
       "verified": false,
-      "first_seen": "2026-12-26T03:16:50+00:00",
-      "lowest_price": 84999.0,
-      "highest_price": 84999.0,
+      "first_seen": "2026-12-27T13:46:48+00:00",
+      "lowest_price": 400.0,
+      "highest_price": 400.0,
       "previous_price": null,
       "history": [
         {
-          "at": "2026-12-26T03:16:50+00:00",
-          "price": 84999.0,
-          "old_price": 94999.0,
-          "discount_pct": 10.5,
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 400.0,
+          "old_price": 445.0,
+          "discount_pct": 10.1,
           "verified": false,
           "trust_signals": []
         }
       ],
       "episodes": [],
       "analysis": {
-        "all_time_low": 84999.0,
-        "all_time_high": 84999.0,
-        "avg_price": 84999.0,
+        "all_time_low": 400.0,
+        "all_time_high": 400.0,
+        "avg_price": 400.0,
         "price_changes": 1,
-        "discount_count": 0,
-        "active_discount": false,
-        "avg_discount_pct": 0,
-        "max_discount_pct": 0,
-        "last_discount_at": null
-      }
-    },
-    {
-      "source": "trendyol",
-      "id": "685744930",
-      "name": "Beyaz 1. Nesil Pro A Kalite Uyumlu Tüm Telefonlar Ile Uyumlu Bluetooth 5.0 Kulaklık",
-      "brand": "Ocado",
-      "category": "Kulak içi TWS Bluetooth Kulaklık",
-      "url": "https://www.trendyol.com/ocado/beyaz-1-nesil-pro-a-kalite-uyumlu-tum-telefonlar-ile-uyumlu-bluetooth-5-0-kulaklik-p-685744930?boutiqueId=61&merchantId=535008",
-      "price": 503.86,
-      "old_price": 559.85,
-      "discount_pct": 10.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1974/prod/QC_ENRICHMENT/20261010/20/462c1141-3647-3ac0-83b5-9d9c0f5c6474/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1673/prod/QC/20250502/17/58110c17-7d0c-3e66-84bd-4a855f69e9ce/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260911/15/61c9ddef-5716-31cc-b9f8-c85a89428fcd/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1956/prod/QC_ENRICHMENT/20260911/15/714c6fbb-cb84-3164-a24f-ff5211532551/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260911/15/0a150af9-1c14-371c-8f68-5e1298fdaf73/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1957/prod/QC_ENRICHMENT/20260911/15/cbd5193c-2d0f-3f0b-80c8-1ce7e775a931/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260911/15/9c4f5323-63f6-32e0-8cdf-20a251d97b1a/1_org_zoom.jpg"
-      ],
-      "description": "İlan açıklaması: Ocado Bluetooth kulaklık ile yüksek kaliteli müzik dinleme deneyimi yaşayabilirsiniz. Sahip olduğu 5.0 Bluetooth bağlantısı size kullanım kolaylığı sunar. Suya ve tere karşı dayanıklıdır. Yürüyüşlerinizde veya spor yaparken ürünü problem yaşamadan rahatlıkla kullanabilirsiniz. Küçük boyutu ve hafifliği sayesinde çantanızda veya cebinizde kolayca taşıyabilirsiniz. Kesintisiz müzik deneyimi yaşamanıza yardımcı olur. Dokunmatik olarak kontrol sağlayabilirsiniz. Ürünün mikrofonu mevcuttur. Şık ve ergonomik tasarıma sahiptir. Kulak içi modeli ile düşme riski olmadan kullanabilirsiniz. Ürün, beyaz renkte olup materyaller ve menteşe kalitesi yüksek malzemelerle tasarlanır. Siz de ürüne sahip olarak ürünü deneyimleyebilirsiniz. Yüksek bas performansı Dokunmatik kontrol Suya ve tere dayanıklı Şık Ocado Pro Bluetooth Kulaklık Tasarımı Ürünün mikrofonu bulunur ve dokunmatik kontrole sahiptir. Kulağınızda iken rahatlıkla işlerinizi halledebilirsiniz. Ürünün ses kalitesi yüksektir. %80 oranında ses seviyesine sahiptir. Üst düzey bas performansı bulunur. Şarkıları yüksek bas kalitesi ile konser deneyimde dinleyebilmenizi sağlar. Ürünü ilk açtığınızda telefona eşleştirmeniz gerekir. Daha sonra ürün kendisi otomatik olarak bağlanır. Bağlandığı zaman karşınıza pop-up ekranı gelir. Bu ekrandan kulaklığın özellikleri görebilirsiniz. İstediğiniz şekilde veya kullanım durumunuza göre kendinize uygun bir şekilde özelleştirebilirsiniz. Beyaz 2. Nesil Airpods Pro Tws Iphone/ Android Uyumlu Bluetooth 5.0 Kulaklık Wireless Şarj Kulaklıkürünün yüksek kaliteye sahip tasarımını, kullanım kolaylığını ve pratikliğini dile getirir. Ocado Pro Bluetooth Kulaklık Kullanımı Bluetooth kulaklıkta özelleştirilebilir ayarlar mevcuttur. Ayarlar ile sağ ve sol dokunmatiğe ayrı tuş atama yapılabilir. Kendi kullanım şeklinize göre değiştirebilirsiniz. Ürün, mikrofonun yönünü değiştirmenize olanak sağlar. Ayrıca kulaklıkların yerini bulma özelliği de mevcuttur. Bu özelliklerin dışında canlı dinleme özelliği vardır. Telefonunuza eşleştirdikten sonra bağlandığınızda karşınıza çıkan pop-up ekrandan şarj bilgilerini görmeniz mümkündür. Tek şarj ile 4,5 saate kadar dinleme ve 3,5 saate kadar da konuşmaya imkan tanır. 5 dakikalık şarj ile yaklaşık 1 saat dinleme süresi vardır. Kablosuz şarj kutusu ile 24 saat den fazla dinleme ve 18 saatten fazla konuşma süresi elde edebilirsiniz. Beyaz 2. Nesil Airpods Pro Tws Iphone/ Android Uyumlu Bluetooth 5.0 Kulaklık Wireless Şarj Kulaklık fiyatları ürünün özelliklerine uygun olarak belirlenir. Memnuniyet Toplayan Ocado Pro Bluetooth Kulaklık Yüksek kaliteye sahip olan bu ürün, müşteriler tarafından beğeni toplar. Ürün, A++ kaliteye sahiptir. Özellikleri ve tasarımı orijinali ile yüksek benzerlik gösterir. Üründe kullanılan malzemeler yüksek kaliteye sahiptir. Her yerde güvenle ve kolayca yanınızda taşıyabilir ve kaliteli müzik deneyimi yaşayabilirsiniz. Uzun süreli şarj ile gün boyu kullanım sağlarsınız. 5 dakikalık şarj ile 1 saat dinleme veya 1 saat konuşma gerçekleştirebilirsiniz. Ürün, orijinal logolu kutusunda gelir. Üründe seri numaraları ve diğer yazılar mevcuttur. Beyaz 2. Nesil Airpods Pro Tws Iphone/ Android Uyumlu Bluetooth 5.0 Kulaklık Wireless Şarj Kulaklık yorumları nı inceleyerek ürün hakkında diğer müşterilerin deneyimlerinden yararlanabilirsiniz. Siz de Beyaz 2. Nesil Airpods Pro Tws Iphone/ Android Uyumlu Bluetooth 5.0 Kulaklık Wireless Şarj Kulaklığı Trendyol’dan kolaylıkla ve güvenle sipariş verebilir, yüksek kaliteli ve şık tasarımlı bu ürüne sahip olabilirsiniz. Ortalama Pil Ömrü : 4 Saat Kutunun Ortalama Şarj Süresi : 1 Saat Kablosuz Şarj Desteği : Var",
-      "description_iframe": null,
-      "rating": 3.9422568093385215,
-      "rating_count": 6425,
-      "merchant": "535008",
-      "trust_signals": [],
-      "lowest_window": null,
-      "sponsored": true,
-      "query": "kulaklık",
-      "verified": false,
-      "first_seen": "2026-12-25T08:43:34+00:00",
-      "lowest_price": 503.86,
-      "highest_price": 503.86,
-      "previous_price": 503.86,
-      "history": [
-        {
-          "at": "2026-12-25T08:43:34+00:00",
-          "price": 503.86
-        },
-        {
-          "at": "2026-12-25T09:47:40+00:00",
-          "price": 503.86,
-          "old_price": 559.85,
-          "discount_pct": 10.0,
-          "verified": false,
-          "trust_signals": []
-        }
-      ],
-      "episodes": [],
-      "analysis": {
-        "all_time_low": 503.86,
-        "all_time_high": 503.86,
-        "avg_price": 503.86,
-        "price_changes": 2,
         "discount_count": 0,
         "active_discount": false,
         "avg_discount_pct": 0,
@@ -6091,6 +5246,66 @@
     },
     {
       "source": "trendyol",
+      "id": "685744930",
+      "name": "Beyaz 1. Nesil Pro A Kalite Uyumlu Tüm Telefonlar Ile Uyumlu Bluetooth 5.0 Kulaklık",
+      "brand": "Ocado",
+      "category": "Kulak içi TWS Bluetooth Kulaklık",
+      "url": "https://www.trendyol.com/ocado/beyaz-1-nesil-pro-a-kalite-uyumlu-tum-telefonlar-ile-uyumlu-bluetooth-5-0-kulaklik-p-685744930?boutiqueId=61&merchantId=535008",
+      "price": 503.86,
+      "old_price": 559.85,
+      "discount_pct": 10.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1974/prod/QC_ENRICHMENT/20261010/20/462c1141-3647-3ac0-83b5-9d9c0f5c6474/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1673/prod/QC/20250502/17/58110c17-7d0c-3e66-84bd-4a855f69e9ce/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260911/15/61c9ddef-5716-31cc-b9f8-c85a89428fcd/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1956/prod/QC_ENRICHMENT/20260911/15/714c6fbb-cb84-3164-a24f-ff5211532551/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260911/15/0a150af9-1c14-371c-8f68-5e1298fdaf73/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1957/prod/QC_ENRICHMENT/20260911/15/cbd5193c-2d0f-3f0b-80c8-1ce7e775a931/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260911/15/9c4f5323-63f6-32e0-8cdf-20a251d97b1a/1_org_zoom.jpg"
+      ],
+      "description": "İlan açıklaması: Ocado Bluetooth kulaklık ile yüksek kaliteli müzik dinleme deneyimi yaşayabilirsiniz. Sahip olduğu 5.0 Bluetooth bağlantısı size kullanım kolaylığı sunar. Suya ve tere karşı dayanıklıdır. Yürüyüşlerinizde veya spor yaparken ürünü problem yaşamadan rahatlıkla kullanabilirsiniz. Küçük boyutu ve hafifliği sayesinde çantanızda veya cebinizde kolayca taşıyabilirsiniz. Kesintisiz müzik deneyimi yaşamanıza yardımcı olur. Dokunmatik olarak kontrol sağlayabilirsiniz. Ürünün mikrofonu mevcuttur. Şık ve ergonomik tasarıma sahiptir. Kulak içi modeli ile düşme riski olmadan kullanabilirsiniz. Ürün, beyaz renkte olup materyaller ve menteşe kalitesi yüksek malzemelerle tasarlanır. Siz de ürüne sahip olarak ürünü deneyimleyebilirsiniz. Yüksek bas performansı Dokunmatik kontrol Suya ve tere dayanıklı Şık Ocado Pro Bluetooth Kulaklık Tasarımı Ürünün mikrofonu bulunur ve dokunmatik kontrole sahiptir. Kulağınızda iken rahatlıkla işlerinizi halledebilirsiniz. Ürünün ses kalitesi yüksektir. %80 oranında ses seviyesine sahiptir. Üst düzey bas performansı bulunur. Şarkıları yüksek bas kalitesi ile konser deneyimde dinleyebilmenizi sağlar. Ürünü ilk açtığınızda telefona eşleştirmeniz gerekir. Daha sonra ürün kendisi otomatik olarak bağlanır. Bağlandığı zaman karşınıza pop-up ekranı gelir. Bu ekrandan kulaklığın özellikleri görebilirsiniz. İstediğiniz şekilde veya kullanım durumunuza göre kendinize uygun bir şekilde özelleştirebilirsiniz. Beyaz 2. Nesil Airpods Pro Tws Iphone/ Android Uyumlu Bluetooth 5.0 Kulaklık Wireless Şarj Kulaklıkürünün yüksek kaliteye sahip tasarımını, kullanım kolaylığını ve pratikliğini dile getirir. Ocado Pro Bluetooth Kulaklık Kullanımı Bluetooth kulaklıkta özelleştirilebilir ayarlar mevcuttur. Ayarlar ile sağ ve sol dokunmatiğe ayrı tuş atama yapılabilir. Kendi kullanım şeklinize göre değiştirebilirsiniz. Ürün, mikrofonun yönünü değiştirmenize olanak sağlar. Ayrıca kulaklıkların yerini bulma özelliği de mevcuttur. Bu özelliklerin dışında canlı dinleme özelliği vardır. Telefonunuza eşleştirdikten sonra bağlandığınızda karşınıza çıkan pop-up ekrandan şarj bilgilerini görmeniz mümkündür. Tek şarj ile 4,5 saate kadar dinleme ve 3,5 saate kadar da konuşmaya imkan tanır. 5 dakikalık şarj ile yaklaşık 1 saat dinleme süresi vardır. Kablosuz şarj kutusu ile 24 saat den fazla dinleme ve 18 saatten fazla konuşma süresi elde edebilirsiniz. Beyaz 2. Nesil Airpods Pro Tws Iphone/ Android Uyumlu Bluetooth 5.0 Kulaklık Wireless Şarj Kulaklık fiyatları ürünün özelliklerine uygun olarak belirlenir. Memnuniyet Toplayan Ocado Pro Bluetooth Kulaklık Yüksek kaliteye sahip olan bu ürün, müşteriler tarafından beğeni toplar. Ürün, A++ kaliteye sahiptir. Özellikleri ve tasarımı orijinali ile yüksek benzerlik gösterir. Üründe kullanılan malzemeler yüksek kaliteye sahiptir. Her yerde güvenle ve kolayca yanınızda taşıyabilir ve kaliteli müzik deneyimi yaşayabilirsiniz. Uzun süreli şarj ile gün boyu kullanım sağlarsınız. 5 dakikalık şarj ile 1 saat dinleme veya 1 saat konuşma gerçekleştirebilirsiniz. Ürün, orijinal logolu kutusunda gelir. Üründe seri numaraları ve diğer yazılar mevcuttur. Beyaz 2. Nesil Airpods Pro Tws Iphone/ Android Uyumlu Bluetooth 5.0 Kulaklık Wireless Şarj Kulaklık yorumları nı inceleyerek ürün hakkında diğer müşterilerin deneyimlerinden yararlanabilirsiniz. Siz de Beyaz 2. Nesil Airpods Pro Tws Iphone/ Android Uyumlu Bluetooth 5.0 Kulaklık Wireless Şarj Kulaklığı Trendyol’dan kolaylıkla ve güvenle sipariş verebilir, yüksek kaliteli ve şık tasarımlı bu ürüne sahip olabilirsiniz. Ortalama Pil Ömrü : 4 Saat Kutunun Ortalama Şarj Süresi : 1 Saat Kablosuz Şarj Desteği : Var",
+      "description_iframe": null,
+      "rating": 3.942457231726283,
+      "rating_count": 6430,
+      "merchant": "535008",
+      "trust_signals": [],
+      "lowest_window": null,
+      "sponsored": true,
+      "query": "kulaklık",
+      "verified": false,
+      "first_seen": "2026-12-25T08:43:34+00:00",
+      "lowest_price": 503.86,
+      "highest_price": 503.86,
+      "previous_price": 503.86,
+      "history": [
+        {
+          "at": "2026-12-25T08:43:34+00:00",
+          "price": 503.86
+        },
+        {
+          "at": "2026-12-25T09:47:40+00:00",
+          "price": 503.86,
+          "old_price": 559.85,
+          "discount_pct": 10.0,
+          "verified": false,
+          "trust_signals": []
+        }
+      ],
+      "episodes": [],
+      "analysis": {
+        "all_time_low": 503.86,
+        "all_time_high": 503.86,
+        "avg_price": 503.86,
+        "price_changes": 2,
+        "discount_count": 0,
+        "active_discount": false,
+        "avg_discount_pct": 0,
+        "max_discount_pct": 0,
+        "last_discount_at": null
+      }
+    },
+    {
+      "source": "trendyol",
       "id": "893370327",
       "name": "Air 4 Pro ANC Bluetooth Kulaklık Gürültü Engelleyici 4.Nesil K2 Çipli %40 Güçlendirilmiş Batarya",
       "brand": "TARÇIN",
@@ -6108,8 +5323,8 @@
       ],
       "description": "Air 4 Pro ANC Bluetooth Kulaklık – 4. Nesil K2 Çipli, GelişmişGürültü Engelleme ve Uzun Batarya Ömrü Yeni nesil Air 4 Pro ANC Bluetooth kulaklık, mükemmel ses deneyimi ve üstünkonforu bir araya getiriyor. 4. Nesil K2 Çipseti ile donatılan bu kulaklık,kesintisiz bağlantı, düşük enerji tüketimi ve yüksek ses kalitesi sunar. AktifGürültü Engelleme (ANC) teknolojisi sayesinde dış etkenlerden tamamen izoleolabilirsiniz, böylece her anı daha net ve kaliteli bir şekilde dinlersiniz. Öne Çıkan Özellikler: Aktif Gürültü Engelleme (ANC) : Dışarıdaki gürültüyü en aza indirerek kesintisiz müzik dinleme ve telefon görüşmeleri için ideal. 4. Nesil K2 Çip : Daha hızlı bağlantı, düşük enerji tüketimi ve yüksek ile mükemmel ses kalitesi. Uzun Pil Ömrü : %40 daha güçlendirilmiş batarya sayesinde uzun süreli kullanım keyfi. IOS ve Android Uyumlu : Hem IOS hem de Android cihazlarla uyumlu, her ortamda kolayca bağlanabilirsiniz. Ergonomik Tasarım : Yumuşak kulak yastıkları ve hafif yapısı ile uzun süreli kullanımlarda dahi maksimum konfor. İster spor yaparken, ister seyahat ederken veya iş yerinde çalışırken, Air 4Pro ANC kulaklıklar her koşulda üstün ve ses kalitesi sunar. Şimdikeşfedin ve müzik, film ve telefon görüşmelerinizi bir üst seviyeye taşıyın.",
       "description_iframe": null,
-      "rating": 4.147519294377068,
-      "rating_count": 4535,
+      "rating": 4.146094609460946,
+      "rating_count": 4545,
       "merchant": "953397",
       "trust_signals": [],
       "lowest_window": null,
@@ -6140,6 +5355,60 @@
         "all_time_high": 969.3,
         "avg_price": 969.3,
         "price_changes": 2,
+        "discount_count": 0,
+        "active_discount": false,
+        "avg_discount_pct": 0,
+        "max_discount_pct": 0,
+        "last_discount_at": null
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "1028621962",
+      "name": "Pro3 ANC 2026 Yeni Nesil Kablosuz Bluetooth Kulaklık – Gürültü Engelleme, HD Ses, Dokunmatik Kontrol",
+      "brand": "TARÇIN",
+      "category": "Kulak içi TWS Bluetooth Kulaklık",
+      "url": "https://www.trendyol.com/tarcin/pro3-anc-2026-yeni-nesil-kablosuz-bluetooth-kulaklik-gurultu-engelleme-hd-ses-dokunmatik-kontrol-p-1028621962?boutiqueId=61&merchantId=953397",
+      "price": 977.4,
+      "old_price": 1086.0,
+      "discount_pct": 10.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1775/prod/QC_PREP/20251018/13/d0599bc8-6e02-3e02-bde1-a0775c4e3567/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1775/prod/QC_PREP/20251018/13/5bf67df6-33ef-31f0-8a16-692a62f21732/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251018/13/0865bcd9-0748-3433-a4a4-6a07b05c38ed/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251018/13/319c996f-7e76-30a8-9e77-ecf29c609f99/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251018/13/9c37159c-0c2d-32d0-a1b3-2ca9c2fb9ddf/1_org_zoom.jpg"
+      ],
+      "description": "PRO2 ANC Kablosuz Bluetooth Kulaklık | Aktif Gürültü Engelleme | Hi-Fi Ses | Bluetooth 5.4 | Dokunmatik Kontrol Müziği Gerçek Kalitesiyle Dinleyin! PRO2 ANC Kablosuz Bluetooth Kulaklık, gelişmiş Aktif Gürültü Engelleme (ANC), yüksek çözünürlüklü ses kalitesi ve uzun pil ömrüyle müzik, oyun ve telefon görüşmelerinde üstün sunar. Ergonomik tasarımı sayesinde gün boyu konforlu kullanım sağlar. 🎧 Aktif Gürültü Engelleme (ANC) Gelişmiş ANC teknolojisi sayesinde dış ortam gürültüsünü azaltarak yalnızca müziğinize odaklanmanızı sağlar. ✔ Aktif Gürültü Engelleme ✔ Daha net müzik deneyimi ✔ Daha kaliteli görüşmeler ✔ Sessiz ve konforlu kullanım 🔊 Hi-Fi Stereo Ses Gelişmiş ses sürücüleri sayesinde güçlü baslar, dengeli orta frekanslar ve net tizler sunar. ✔ Güçlü Bas ✔ Kristal Netliğinde Ses ✔ Dengeli Akustik ✔ Sinematik Ses Deneyimi 📡 Bluetooth 5.4 Teknolojisi Yeni nesil Bluetooth 5.4 bağlantısı sayesinde daha hızlı eşleşme ve daha stabil bağlantı sunar. Avantajları: • Düşük gecikme • Daha az enerji tüketimi • Güçlü sinyal • Kesintisiz bağlantı 📞 HD Mikrofon ile Net Görüşmeler Gelişmiş mikrofon teknolojisi sayesinde telefon görüşmeleriniz daha net ve anlaşılır olur. İş toplantıları, görüntülü görüşmeler ve günlük aramalar için idealdir. 🔋 Uzun Pil Ömrü Yüksek kapasiteli bataryası sayesinde gün boyu kesintisiz kullanım sunar. ✔ Uzun müzik dinleme süresi ✔ Uzun konuşma süresi ✔ Hızlı şarj desteği ✔ Taşıma kutusuyla ekstra kullanım süresi ⚡ USB Type-C Hızlı Şarj Modern Type-C bağlantısı sayesinde kısa sürede şarj olur ve daha uzun süre kullanım sunar. 👆 Akıllı Dokunmatik Kontrol Kulaklığa dokunarak birçok işlemi kolayca gerçekleştirebilirsiniz. ✔ Müzik Duraklat / Oynat ✔ Şarkı Değiştir ✔ Sesli Asistan ✔ Çağrı Cevapla / Sonlandır ✔ ANC Modunu Değiştir 🎮 Düşük Gecikmeli Oyun Modu Video izlerken ve oyun oynarken ses ile görüntü arasında minimum gecikme sağlar. 💦 Günlük Kullanıma Uygun Ter ve günlük kullanıma karşı dayanıklı yapısıyla spor yaparken, yürüyüşte veya seyahatlerde güvenle kullanılabilir. 📱 Geniş Cihaz Uyumluluğu Bluetooth destekleyen tüm cihazlarla uyumludur. ✔ iPhone ✔ Android Telefonlar ✔ Tablet ✔ Bilgisayar ✔ Dizüstü Bilgisayar ✔ Akıllı TV 🎯 Ergonomik ve Hafif Tasarım Kulak yapısına uyum sağlayan hafif tasarımı sayesinde uzun süreli kullanımlarda rahatsızlık hissi oluşturmaz. ⭐ Öne Çıkan Özellikler ✅ Aktif Gürültü Engelleme (ANC) ✅ Hi-Fi Stereo Ses ✅ Bluetooth 5.4 ✅ HD Mikrofon ✅ Düşük Gecikme Modu ✅ Dokunmatik Kontrol ✅ USB Type-C Hızlı Şarj ✅ Uzun Pil Ömrü ✅ Otomatik Eşleşme ✅ iOS & Android Uyumlu 📦 Kutu İçeriği 📦 PRO2 ANC Kablosuz Bluetooth Kulaklık 📦 Şarj Kutusu 📦 USB Type-C Şarj Kablosu 📦 Kullanım Kılavuzu 🎯 Neden PRO2 ANC? ✔ Aktif Gürültü Engelleme ile dış sesleri azaltır. ✔ Güçlü bas ve net tizlerle etkileyici ses sunar. ✔ Bluetooth 5.4 ile hızlı ve stabil bağlantı sağlar. ✔ Uzun pil ömrü sayesinde gün boyu kullanım sunar. ✔ HD mikrofon ile kaliteli telefon görüşmeleri yapabilirsiniz. ✔ Dokunmatik kontrol ile kolay kullanım sağlar. ✔ Hafif ve ergonomik tasarımıyla uzun süre konfor sunar. ✔ iPhone, Android ve tüm Bluetooth cihazlarla uyumludur. 🎵 Müziğin Keyfini Kesintisiz Yaşayın! PRO2 ANC Kablosuz Bluetooth Kulaklık; gelişmiş Aktif Gürültü Engelleme, Hi-Fi stereo ses, Bluetooth 5.4 bağlantısı, uzun pil ömrü ve ergonomik tasarımıyla günlük kullanım, spor, iş ve seyahatlerde üstün bir dinleme deneyimi sunar. Güçlü performansı ve modern tasarımıyla müziği her an yanınızda taşıyın.",
+      "description_iframe": null,
+      "rating": 4.032473309608541,
+      "rating_count": 2248,
+      "merchant": "953397",
+      "trust_signals": [],
+      "lowest_window": null,
+      "sponsored": true,
+      "query": "kulaklık",
+      "verified": false,
+      "first_seen": "2026-12-25T09:47:40+00:00",
+      "lowest_price": 977.4,
+      "highest_price": 977.4,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-25T09:47:40+00:00",
+          "price": 977.4,
+          "old_price": 1086.0,
+          "discount_pct": 10.0,
+          "verified": false,
+          "trust_signals": []
+        }
+      ],
+      "episodes": [],
+      "analysis": {
+        "all_time_low": 977.4,
+        "all_time_high": 977.4,
+        "avg_price": 977.4,
+        "price_changes": 1,
         "discount_count": 0,
         "active_discount": false,
         "avg_discount_pct": 0,
@@ -6204,60 +5473,6 @@
     },
     {
       "source": "trendyol",
-      "id": "1028621962",
-      "name": "Pro3 ANC 2026 Yeni Nesil Kablosuz Bluetooth Kulaklık – Gürültü Engelleme, HD Ses, Dokunmatik Kontrol",
-      "brand": "TARÇIN",
-      "category": "Kulak içi TWS Bluetooth Kulaklık",
-      "url": "https://www.trendyol.com/tarcin/pro3-anc-2026-yeni-nesil-kablosuz-bluetooth-kulaklik-gurultu-engelleme-hd-ses-dokunmatik-kontrol-p-1028621962?boutiqueId=61&merchantId=953397",
-      "price": 977.4,
-      "old_price": 1086.0,
-      "discount_pct": 10.0,
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1775/prod/QC_PREP/20251018/13/d0599bc8-6e02-3e02-bde1-a0775c4e3567/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1775/prod/QC_PREP/20251018/13/5bf67df6-33ef-31f0-8a16-692a62f21732/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251018/13/0865bcd9-0748-3433-a4a4-6a07b05c38ed/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251018/13/319c996f-7e76-30a8-9e77-ecf29c609f99/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1774/prod/QC_PREP/20251018/13/9c37159c-0c2d-32d0-a1b3-2ca9c2fb9ddf/1_org_zoom.jpg"
-      ],
-      "description": "PRO2 ANC Kablosuz Bluetooth Kulaklık | Aktif Gürültü Engelleme | Hi-Fi Ses | Bluetooth 5.4 | Dokunmatik Kontrol Müziği Gerçek Kalitesiyle Dinleyin! PRO2 ANC Kablosuz Bluetooth Kulaklık, gelişmiş Aktif Gürültü Engelleme (ANC), yüksek çözünürlüklü ses kalitesi ve uzun pil ömrüyle müzik, oyun ve telefon görüşmelerinde üstün sunar. Ergonomik tasarımı sayesinde gün boyu konforlu kullanım sağlar. 🎧 Aktif Gürültü Engelleme (ANC) Gelişmiş ANC teknolojisi sayesinde dış ortam gürültüsünü azaltarak yalnızca müziğinize odaklanmanızı sağlar. ✔ Aktif Gürültü Engelleme ✔ Daha net müzik deneyimi ✔ Daha kaliteli görüşmeler ✔ Sessiz ve konforlu kullanım 🔊 Hi-Fi Stereo Ses Gelişmiş ses sürücüleri sayesinde güçlü baslar, dengeli orta frekanslar ve net tizler sunar. ✔ Güçlü Bas ✔ Kristal Netliğinde Ses ✔ Dengeli Akustik ✔ Sinematik Ses Deneyimi 📡 Bluetooth 5.4 Teknolojisi Yeni nesil Bluetooth 5.4 bağlantısı sayesinde daha hızlı eşleşme ve daha stabil bağlantı sunar. Avantajları: • Düşük gecikme • Daha az enerji tüketimi • Güçlü sinyal • Kesintisiz bağlantı 📞 HD Mikrofon ile Net Görüşmeler Gelişmiş mikrofon teknolojisi sayesinde telefon görüşmeleriniz daha net ve anlaşılır olur. İş toplantıları, görüntülü görüşmeler ve günlük aramalar için idealdir. 🔋 Uzun Pil Ömrü Yüksek kapasiteli bataryası sayesinde gün boyu kesintisiz kullanım sunar. ✔ Uzun müzik dinleme süresi ✔ Uzun konuşma süresi ✔ Hızlı şarj desteği ✔ Taşıma kutusuyla ekstra kullanım süresi ⚡ USB Type-C Hızlı Şarj Modern Type-C bağlantısı sayesinde kısa sürede şarj olur ve daha uzun süre kullanım sunar. 👆 Akıllı Dokunmatik Kontrol Kulaklığa dokunarak birçok işlemi kolayca gerçekleştirebilirsiniz. ✔ Müzik Duraklat / Oynat ✔ Şarkı Değiştir ✔ Sesli Asistan ✔ Çağrı Cevapla / Sonlandır ✔ ANC Modunu Değiştir 🎮 Düşük Gecikmeli Oyun Modu Video izlerken ve oyun oynarken ses ile görüntü arasında minimum gecikme sağlar. 💦 Günlük Kullanıma Uygun Ter ve günlük kullanıma karşı dayanıklı yapısıyla spor yaparken, yürüyüşte veya seyahatlerde güvenle kullanılabilir. 📱 Geniş Cihaz Uyumluluğu Bluetooth destekleyen tüm cihazlarla uyumludur. ✔ iPhone ✔ Android Telefonlar ✔ Tablet ✔ Bilgisayar ✔ Dizüstü Bilgisayar ✔ Akıllı TV 🎯 Ergonomik ve Hafif Tasarım Kulak yapısına uyum sağlayan hafif tasarımı sayesinde uzun süreli kullanımlarda rahatsızlık hissi oluşturmaz. ⭐ Öne Çıkan Özellikler ✅ Aktif Gürültü Engelleme (ANC) ✅ Hi-Fi Stereo Ses ✅ Bluetooth 5.4 ✅ HD Mikrofon ✅ Düşük Gecikme Modu ✅ Dokunmatik Kontrol ✅ USB Type-C Hızlı Şarj ✅ Uzun Pil Ömrü ✅ Otomatik Eşleşme ✅ iOS & Android Uyumlu 📦 Kutu İçeriği 📦 PRO2 ANC Kablosuz Bluetooth Kulaklık 📦 Şarj Kutusu 📦 USB Type-C Şarj Kablosu 📦 Kullanım Kılavuzu 🎯 Neden PRO2 ANC? ✔ Aktif Gürültü Engelleme ile dış sesleri azaltır. ✔ Güçlü bas ve net tizlerle etkileyici ses sunar. ✔ Bluetooth 5.4 ile hızlı ve stabil bağlantı sağlar. ✔ Uzun pil ömrü sayesinde gün boyu kullanım sunar. ✔ HD mikrofon ile kaliteli telefon görüşmeleri yapabilirsiniz. ✔ Dokunmatik kontrol ile kolay kullanım sağlar. ✔ Hafif ve ergonomik tasarımıyla uzun süre konfor sunar. ✔ iPhone, Android ve tüm Bluetooth cihazlarla uyumludur. 🎵 Müziğin Keyfini Kesintisiz Yaşayın! PRO2 ANC Kablosuz Bluetooth Kulaklık; gelişmiş Aktif Gürültü Engelleme, Hi-Fi stereo ses, Bluetooth 5.4 bağlantısı, uzun pil ömrü ve ergonomik tasarımıyla günlük kullanım, spor, iş ve seyahatlerde üstün bir dinleme deneyimi sunar. Güçlü performansı ve modern tasarımıyla müziği her an yanınızda taşıyın.",
-      "description_iframe": null,
-      "rating": 4.03382287494437,
-      "rating_count": 2247,
-      "merchant": "953397",
-      "trust_signals": [],
-      "lowest_window": null,
-      "sponsored": true,
-      "query": "kulaklık",
-      "verified": false,
-      "first_seen": "2026-12-25T09:47:40+00:00",
-      "lowest_price": 977.4,
-      "highest_price": 977.4,
-      "previous_price": null,
-      "history": [
-        {
-          "at": "2026-12-25T09:47:40+00:00",
-          "price": 977.4,
-          "old_price": 1086.0,
-          "discount_pct": 10.0,
-          "verified": false,
-          "trust_signals": []
-        }
-      ],
-      "episodes": [],
-      "analysis": {
-        "all_time_low": 977.4,
-        "all_time_high": 977.4,
-        "avg_price": 977.4,
-        "price_changes": 1,
-        "discount_count": 0,
-        "active_discount": false,
-        "avg_discount_pct": 0,
-        "max_discount_pct": 0,
-        "last_discount_at": null
-      }
-    },
-    {
-      "source": "trendyol",
       "id": "1261424418",
       "name": "Kalın Bağcıklı Krep Tabanlı Günlük Spor Ayakkabı Çorap ve ip hediyeli",
       "brand": "PARATELLİ",
@@ -6276,7 +5491,7 @@
       "merchant": "1373981",
       "trust_signals": [],
       "lowest_window": null,
-      "sponsored": true,
+      "sponsored": false,
       "query": "spor ayakkabı",
       "verified": false,
       "first_seen": "2026-12-26T16:33:54+00:00",
@@ -6308,41 +5523,38 @@
     },
     {
       "source": "trendyol",
-      "id": "1143104535",
-      "name": "ADDITION I Kadın Kahve / Bej Günlük Spor Ayakkabısı",
-      "brand": "Slazenger",
-      "category": "Sneaker",
-      "url": "https://www.trendyol.com/slazenger/addition-i-kadin-kahve-bej-gunluk-spor-ayakkabisi-p-1143104535?boutiqueId=61&merchantId=4662",
-      "price": 1214.91,
-      "old_price": 1349.9,
+      "id": "1070872947",
+      "name": "Premium 3 Gözlü Şal Aksesuarlı Kadın El, Omuz Çantası – Bej & Siyah",
+      "brand": "FLOMNIA",
+      "category": "Omuz Çantası",
+      "url": "https://www.trendyol.com/flomnia/premium-3-gozlu-sal-aksesuarli-kadin-el-omuz-cantasi-bej-siyah-p-1070872947?boutiqueId=61&merchantId=1197665",
+      "price": 1431.81,
+      "old_price": 1590.9,
       "discount_pct": 10.0,
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1935/prod/QC_PREP/20260507/02/dc2fb811-8ec0-347a-a348-af0860a69551/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1898/prod/QC_PREP/20260507/02/ffd705b7-17dc-3488-a977-9bfcb3ff51d2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1896/prod/QC_PREP/20260507/02/992d1a99-5339-3cc1-8e4f-bce67fed7bc2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1920/prod/QC_PREP/20260507/02/93dcb6e4-985a-369c-9901-37e0cff849bf/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1927/prod/QC_PREP/20260507/02/a53aa3da-a209-3ffd-945c-6f33ce71f43c/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_PREP/20260507/02/a909f01c-8498-3331-bd6a-be7fcb2c2727/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1801/prod/QC_PREP/20251216/13/26aa178b-9a92-3ca1-89bc-1d4da5cd71f3/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1802/prod/QC_PREP/20251216/13/9ccb525e-6bd3-3e88-a1ee-143f2c483ef6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1800/prod/QC_PREP/20251216/13/b33fefb2-cb44-3b75-a9b2-b5caf6ec4390/1_org_zoom.jpg"
       ],
       "description": "",
       "description_iframe": null,
-      "rating": 4.18,
-      "rating_count": 50,
-      "merchant": "4662",
+      "rating": null,
+      "rating_count": 0,
+      "merchant": "1197665",
       "trust_signals": [],
       "lowest_window": null,
       "sponsored": true,
-      "query": "spor ayakkabı",
+      "query": "çanta",
       "verified": false,
-      "first_seen": "2026-12-26T03:16:50+00:00",
-      "lowest_price": 1214.91,
-      "highest_price": 1214.91,
+      "first_seen": "2026-12-27T13:46:48+00:00",
+      "lowest_price": 1431.81,
+      "highest_price": 1431.81,
       "previous_price": null,
       "history": [
         {
-          "at": "2026-12-26T03:16:50+00:00",
-          "price": 1214.91,
-          "old_price": 1349.9,
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 1431.81,
+          "old_price": 1590.9,
           "discount_pct": 10.0,
           "verified": false,
           "trust_signals": []
@@ -6350,9 +5562,9 @@
       ],
       "episodes": [],
       "analysis": {
-        "all_time_low": 1214.91,
-        "all_time_high": 1214.91,
-        "avg_price": 1214.91,
+        "all_time_low": 1431.81,
+        "all_time_high": 1431.81,
+        "avg_price": 1431.81,
         "price_changes": 1,
         "discount_count": 0,
         "active_discount": false,
@@ -6363,44 +5575,38 @@
     },
     {
       "source": "trendyol",
-      "id": "1019671078",
-      "name": "Kahve Düğmeli Süet Ceket",
-      "brand": "ESRAHELVACI",
-      "category": "Ceket",
-      "url": "https://www.trendyol.com/esrahelvaci/kahve-dugmeli-suet-ceket-p-1019671078?boutiqueId=61&merchantId=267844",
-      "price": 1854.0,
-      "old_price": 2060.0,
+      "id": "1063267923",
+      "name": "Kadın Günlük Omuz Çantası | Modern Şık Model | Çok Bölmeli - Bej",
+      "brand": "FLOMNIA",
+      "category": "Omuz Çantası",
+      "url": "https://www.trendyol.com/flomnia/kadin-gunluk-omuz-cantasi-modern-sik-model-cok-bolmeli-bej-p-1063267923?boutiqueId=61&merchantId=1197665",
+      "price": 1486.99,
+      "old_price": 1652.21,
       "discount_pct": 10.0,
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1984/prod/QC_ENRICHMENT/20261019/21/e5ab39ae-0eac-333a-af90-f1253ceb8bf1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1984/prod/QC_ENRICHMENT/20261019/21/d941a529-7820-3dbf-a441-455a67c079db/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1984/prod/QC_ENRICHMENT/20261019/21/e38d3d08-4cf4-3be9-86d3-add1c7d460f3/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1985/prod/QC_ENRICHMENT/20261019/21/21bf18a5-4951-3102-9526-1f31a5b50283/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/400/-/ty1983/prod/QC_ENRICHMENT/20261019/21/d2875acc-09af-3325-9e2f-64e736e3d048/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1797/prod/QC_PREP/20251208/23/560790cd-ef13-3c59-a845-1fe78475c8f8/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1798/prod/QC_PREP/20251208/23/c96bc254-d83f-356b-833a-2dad77f9e550/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1797/prod/QC_PREP/20251208/23/6c90fdf0-1512-3ecf-9144-810093a40baf/1_org_zoom.jpg"
       ],
-      "description": "Boy: 64 cm Göğüs Çevresi: 114 cm Kol boyu: 49 cm Kumaş bilgisi: %70 Cotton/Pamuk %30 Polyester Astarsızdır Esnek değildir. Model Bilgileri: 1.70 cm 55 kg Göğüs: 80 cm Bel: 67 cm Basen: 95 cm Çekimde S beden kullanılmıştır. Ölçümler S bedene göre yapılmıştır. Sezonun en trend modelleri ve sürekli yenilenen ürün çeşitliliğiyle E.H. markasında seni de görmekten büyük mutluluk duyacağız.",
+      "description": "",
       "description_iframe": null,
-      "rating": 3.747797356828194,
-      "rating_count": 908,
-      "merchant": "267844",
+      "rating": null,
+      "rating_count": 0,
+      "merchant": "1197665",
       "trust_signals": [],
       "lowest_window": null,
       "sponsored": true,
-      "query": "mont",
+      "query": "çanta",
       "verified": false,
-      "first_seen": "2026-12-25T08:43:34+00:00",
-      "lowest_price": 1854.0,
-      "highest_price": 1854.0,
-      "previous_price": 1854.0,
+      "first_seen": "2026-12-27T13:46:48+00:00",
+      "lowest_price": 1486.99,
+      "highest_price": 1486.99,
+      "previous_price": null,
       "history": [
         {
-          "at": "2026-12-25T08:43:34+00:00",
-          "price": 1854.0
-        },
-        {
-          "at": "2026-12-25T09:47:40+00:00",
-          "price": 1854.0,
-          "old_price": 2060.0,
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 1486.99,
+          "old_price": 1652.21,
           "discount_pct": 10.0,
           "verified": false,
           "trust_signals": []
@@ -6408,10 +5614,62 @@
       ],
       "episodes": [],
       "analysis": {
-        "all_time_low": 1854.0,
-        "all_time_high": 1854.0,
-        "avg_price": 1854.0,
-        "price_changes": 2,
+        "all_time_low": 1486.99,
+        "all_time_high": 1486.99,
+        "avg_price": 1486.99,
+        "price_changes": 1,
+        "discount_count": 0,
+        "active_discount": false,
+        "avg_discount_pct": 0,
+        "max_discount_pct": 0,
+        "last_discount_at": null
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "1063267990",
+      "name": "Kadın Günlük Omuz Çantası | Modern Şık Model | Çok Bölmeli - Bej",
+      "brand": "FLOMNIA",
+      "category": "Omuz Çantası",
+      "url": "https://www.trendyol.com/flomnia/kadin-gunluk-omuz-cantasi-modern-sik-model-cok-bolmeli-bej-p-1063267990?boutiqueId=61&merchantId=1197665",
+      "price": 1604.12,
+      "old_price": 1782.36,
+      "discount_pct": 10.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1799/prod/QC_PREP/20251208/23/82ccbe51-6f39-3c65-a781-bd470ae66d56/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1798/prod/QC_PREP/20251208/23/81f6f9c9-09ca-3aab-b06f-ab65b3eda242/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1798/prod/QC_PREP/20251208/23/79bdaa94-1c21-3359-bfee-ca3bdff23a49/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": null,
+      "rating_count": 0,
+      "merchant": "1197665",
+      "trust_signals": [],
+      "lowest_window": null,
+      "sponsored": true,
+      "query": "çanta",
+      "verified": false,
+      "first_seen": "2026-12-27T13:46:48+00:00",
+      "lowest_price": 1604.12,
+      "highest_price": 1604.12,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 1604.12,
+          "old_price": 1782.36,
+          "discount_pct": 10.0,
+          "verified": false,
+          "trust_signals": []
+        }
+      ],
+      "episodes": [],
+      "analysis": {
+        "all_time_low": 1604.12,
+        "all_time_high": 1604.12,
+        "avg_price": 1604.12,
+        "price_changes": 1,
         "discount_count": 0,
         "active_discount": false,
         "avg_discount_pct": 0,
@@ -6507,7 +5765,7 @@
       "merchant": "121458",
       "trust_signals": [],
       "lowest_window": null,
-      "sponsored": true,
+      "sponsored": false,
       "query": "oyun konsolu",
       "verified": false,
       "first_seen": "2026-12-26T10:26:29+00:00",
@@ -6553,6 +5811,117 @@
         "avg_discount_pct": 10.0,
         "max_discount_pct": 10.0,
         "last_discount_at": "2026-12-26T10:26:29+00:00"
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "1214673941",
+      "name": "iPad A16 11. / 10. Nesil Kılıf Bluetooth Klavyeli, Kalem Bölmeli Standlı Pu Deri Kapak Yumuşak Silikon Tablet Kılıfı Rose",
+      "brand": "Fibaks",
+      "category": "Tablet Kılıfı",
+      "url": "https://www.trendyol.com/fibaks/ipad-a16-11-10-nesil-kilif-bluetooth-klavyeli-kalem-bolmeli-standli-pu-deri-kapak-yumusak-silikon-tablet-kilifi-rose-p-1214673941?boutiqueId=61&merchantId=110546",
+      "price": 1439.99,
+      "old_price": 1599.99,
+      "discount_pct": 10.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2012/prod/QC_ENRICHMENT/20261107/10/9734b690-f5c7-338e-bbee-0f4a6127a2f7/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2012/prod/QC_ENRICHMENT/20261107/10/34200d2f-c3e7-39c0-96d4-5323d538336e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2013/prod/QC_ENRICHMENT/20261107/10/54b3c41c-9b56-3930-882b-ac1847de9312/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2012/prod/QC_ENRICHMENT/20261107/10/b1e21ed7-1c6f-3f35-9eb9-810ca870857e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2012/prod/QC_ENRICHMENT/20261107/10/43517ace-38e7-33db-a241-6b2af157016e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2013/prod/QC_ENRICHMENT/20261107/10/5f79c3f1-67aa-350b-84b7-e5c021ed3824/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty2012/prod/QC_ENRICHMENT/20261107/10/171f5fef-1112-3944-9623-57c6ddc75cab/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": 4.411764705882353,
+      "rating_count": 17,
+      "merchant": "110546",
+      "trust_signals": [],
+      "lowest_window": null,
+      "sponsored": true,
+      "query": "tablet",
+      "verified": false,
+      "first_seen": "2026-12-26T20:36:39+00:00",
+      "lowest_price": 1439.99,
+      "highest_price": 1439.99,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-26T20:36:39+00:00",
+          "price": 1439.99,
+          "old_price": 1599.99,
+          "discount_pct": 10.0,
+          "verified": false,
+          "trust_signals": []
+        }
+      ],
+      "episodes": [],
+      "analysis": {
+        "all_time_low": 1439.99,
+        "all_time_high": 1439.99,
+        "avg_price": 1439.99,
+        "price_changes": 1,
+        "discount_count": 0,
+        "active_discount": false,
+        "avg_discount_pct": 0,
+        "max_discount_pct": 0,
+        "last_discount_at": null
+      }
+    },
+    {
+      "source": "trendyol",
+      "id": "859331649",
+      "name": "Ipad Pro 13 Inç M4 / M5 2024 /2025 Kılıf Kalem Bölmeli Stadlı Uyku Modlu Arkası Silikon Akıllı Case",
+      "brand": "TEKNETSTORE",
+      "category": "Tablet Kılıfı",
+      "url": "https://www.trendyol.com/teknetstore/ipad-pro-13-inc-m4-m5-2024-2025-kilif-kalem-bolmeli-stadli-uyku-modlu-arkasi-silikon-akilli-case-p-859331649?boutiqueId=61&merchantId=208734",
+      "price": 629.91,
+      "old_price": 699.9,
+      "discount_pct": 10.0,
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1582/prod/QC/20241011/13/7ce2eaa2-d345-3099-b556-21e097f556b9/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1581/prod/QC/20241011/13/31febd64-658b-3148-bdec-f068fe1249dc/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1583/prod/QC/20241011/13/54370790-93eb-3207-bfa9-3cc7a0f7d041/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1581/prod/QC/20241011/13/ca55f9a7-dbaa-34b0-ba1d-86e9e16ac61e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1583/prod/QC/20241011/13/6fa23cac-1ff1-38c9-ac01-5d693a76889e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/400/-/ty1581/prod/QC/20241011/13/b28c2902-6d8d-3c46-b94a-288277dde3e6/1_org_zoom.jpg"
+      ],
+      "description": "",
+      "description_iframe": null,
+      "rating": 3.782178217821782,
+      "rating_count": 101,
+      "merchant": "208734",
+      "trust_signals": [],
+      "lowest_window": null,
+      "sponsored": true,
+      "query": "tablet",
+      "verified": false,
+      "first_seen": "2026-12-27T13:46:48+00:00",
+      "lowest_price": 629.91,
+      "highest_price": 629.91,
+      "previous_price": null,
+      "history": [
+        {
+          "at": "2026-12-27T13:46:48+00:00",
+          "price": 629.91,
+          "old_price": 699.9,
+          "discount_pct": 10.0,
+          "verified": false,
+          "trust_signals": []
+        }
+      ],
+      "episodes": [],
+      "analysis": {
+        "all_time_low": 629.91,
+        "all_time_high": 629.91,
+        "avg_price": 629.91,
+        "price_changes": 1,
+        "discount_count": 0,
+        "active_discount": false,
+        "avg_discount_pct": 0,
+        "max_discount_pct": 0,
+        "last_discount_at": null
       }
     },
     {
@@ -6609,7 +5978,7 @@
           "started_at": "2026-12-26T10:26:29+00:00",
           "ended_at": null,
           "max_discount_pct": 21.3,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -6677,7 +6046,7 @@
           "started_at": "2026-12-27T00:16:56+00:00",
           "ended_at": null,
           "max_discount_pct": 14.4,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {
@@ -6746,7 +6115,7 @@
           "started_at": "2026-12-26T03:16:50+00:00",
           "ended_at": null,
           "max_discount_pct": 10.0,
-          "last_seen_at": "2026-12-27T06:14:08+00:00"
+          "last_seen_at": "2026-12-27T13:46:48+00:00"
         }
       ],
       "analysis": {

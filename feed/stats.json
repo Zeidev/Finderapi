@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T06:14:08+00:00",
+  "generated_at": "2026-12-27T13:46:48+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 102,
-    "verified_count": 52,
-    "products_tracked": 284,
-    "avg_discount_pct": 20.9,
-    "price_drop_count": 3
+    "deal_count": 93,
+    "verified_count": 43,
+    "products_tracked": 292,
+    "avg_discount_pct": 20.4,
+    "price_drop_count": 1
   },
   "by_source": {
     "trendyol": {
-      "deals": 72,
-      "verified": 49,
-      "avg_discount_pct": 21.9,
-      "max_discount_pct": 85.0,
-      "average_rating": 4.2
+      "deals": 63,
+      "verified": 40,
+      "avg_discount_pct": 21.4,
+      "max_discount_pct": 66.7,
+      "average_rating": 4.1
     },
     "hepsiburada": {
       "deals": 27,
@@ -39,30 +39,12 @@
   "top_discounts": [
     {
       "source": "trendyol",
-      "id": "1274421605",
-      "name": "Gold Aura Parfüm EDP 50 ml",
-      "price": 1499.0,
-      "old_price": 10000.0,
-      "discount_pct": 85.0,
-      "url": "https://www.trendyol.com/the-touch-by-seda-altin/gold-aura-parfum-edp-50-ml-p-1274421605?boutiqueId=61&merchantId=285256"
-    },
-    {
-      "source": "trendyol",
       "id": "1180513610",
       "name": "Kadın Haki Düğüm Detaylı Kapaklı Çapraz Çanta Günlük Omuz Çantası",
       "price": 199.9,
       "old_price": 599.9,
       "discount_pct": 66.7,
       "url": "https://www.trendyol.com/purpleart/kadin-haki-dugum-detayli-kapakli-capraz-canta-gunluk-omuz-cantasi-p-1180513610?boutiqueId=61&merchantId=512256"
-    },
-    {
-      "source": "trendyol",
-      "id": "982791513",
-      "name": "EVENA - Kadın Küçük Boy Kahverengi Tek Bölmeli Çıkarılabilir Ayarlı Çapraz Askılı Omuz Çantası",
-      "price": 3662.59,
-      "old_price": 9898.9,
-      "discount_pct": 63.0,
-      "url": "https://www.trendyol.com/aldo/evena-kadin-kucuk-boy-kahverengi-tek-bolmeli-cikarilabilir-ayarli-capraz-askili-omuz-cantasi-p-982791513?boutiqueId=61&merchantId=430075"
     },
     {
       "source": "trendyol",
@@ -84,12 +66,21 @@
     },
     {
       "source": "trendyol",
-      "id": "1083994298",
-      "name": "Doré EDP Kadın Parfüm 50ml | Tatlı-Gurme-Çiçeksi | Karamel, Yasemin, Vanilya",
+      "id": "1276159224",
+      "name": "Lumiére Edp Kadın Parfüm 50ml | Tatlı - Vanilya - Gurme | Narenciye, Müge, Orkide, Misk",
       "price": 549.0,
       "old_price": 1199.0,
       "discount_pct": 54.2,
-      "url": "https://www.trendyol.com/illusione/dore-edp-kadin-parfum-50ml-tatli-gurme-ciceksi-karamel-yasemin-vanilya-p-1083994298?boutiqueId=61&merchantId=1194094"
+      "url": "https://www.trendyol.com/illusione/lumiere-edp-kadin-parfum-50ml-tatli-vanilya-gurme-narenciye-muge-orkide-misk-p-1276159224?boutiqueId=61&merchantId=1194094"
+    },
+    {
+      "source": "trendyol",
+      "id": "374937294",
+      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
+      "price": 19325.0,
+      "old_price": 38650.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500"
     },
     {
       "source": "trendyol",
@@ -111,42 +102,33 @@
     },
     {
       "source": "trendyol",
-      "id": "1270727339",
-      "name": "Siyah Kapüşonlu Peluş Şişme Mont, Hafif Sürgülü Yaka, Günlük Kullanım",
-      "price": 899.0,
-      "old_price": 1500.0,
-      "discount_pct": 40.1,
-      "url": "https://www.trendyol.com/colivra/siyah-kapusonlu-pelus-sisme-mont-hafif-surgulu-yaka-gunluk-kullanim-p-1270727339?boutiqueId=61&merchantId=1307358"
-    },
-    {
-      "source": "trendyol",
       "id": "1244533276",
       "name": "Kahverengi Omuz Çantası 1913976-70230",
       "price": 959.99,
       "old_price": 1599.99,
       "discount_pct": 40.0,
       "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
+    },
+    {
+      "source": "trendyol",
+      "id": "2851636",
+      "name": "Si Eau de Parfüm Çiçeksi Şipre 30 ml Kadın Parfüm 3605521816511",
+      "price": 3030.0,
+      "old_price": 5050.0,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/giorgio-armani/si-eau-de-parfum-ciceksi-sipre-30-ml-kadin-parfum-3605521816511-p-2851636?boutiqueId=61&merchantId=236420"
+    },
+    {
+      "source": "trendyol",
+      "id": "920751219",
+      "name": "Kadın Beyaz Siyah Sneaker Günlük Spor Ayakkabı 044",
+      "price": 549.9,
+      "old_price": 907.51,
+      "discount_pct": 39.4,
+      "url": "https://www.trendyol.com/solazer/kadin-beyaz-siyah-sneaker-gunluk-spor-ayakkabi-044-p-920751219?boutiqueId=61&merchantId=256998"
     }
   ],
   "price_drops": [
-    {
-      "source": "trendyol",
-      "id": "988636730",
-      "name": "5000 Serisi Islak Kuru Robot Süpürge, Yüksek Emiş Gücü, Otomatik Boşaltma, HomeRun, Gri, XU5100/10",
-      "price": 20683.0,
-      "previous_price": 20683.02,
-      "discount_pct": 17.3,
-      "url": "https://www.trendyol.com/philips/5000-serisi-islak-kuru-robot-supurge-yuksek-emis-gucu-otomatik-bosaltma-homerun-gri-xu5100-10-p-988636730?boutiqueId=61&merchantId=293147"
-    },
-    {
-      "source": "trendyol",
-      "id": "886436355",
-      "name": "Aphrodisiac Etkili - Red 50 ml Edp Kadın Parfüm - Tutkulu Ve Çekici Bir Koku",
-      "price": 592.69,
-      "previous_price": 604.79,
-      "discount_pct": 13.5,
-      "url": "https://www.trendyol.com/lost-scent/aphrodisiac-etkili-red-50-ml-edp-kadin-parfum-tutkulu-ve-cekici-bir-koku-p-886436355?boutiqueId=61&merchantId=1185514"
-    },
     {
       "source": "trendyol",
       "id": "672471753",
