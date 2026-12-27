@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1182791912",
+  "name": "Queen Mizrahi - Sexy Lady 50 ML Edp Kadın Parfüm %35 Esans Yüksek Kalıcılık Etkili Çekicilik - Kokun Konuşur Tanırlar Seni",
+  "url": "https://www.trendyol.com/goldmi/queen-mizrahi-sexy-lady-50-ml-edp-kadin-parfum-35-esans-yuksek-kalicilik-etkili-cekicilik-kokun-konusur-tanirlar-seni-p-1182791912?boutiqueId=61&merchantId=1239969",
+  "history": [
+    {
+      "at": "2026-12-27T06:14:08+00:00",
+      "price": 1424.25,
+      "old_price": 1899.0,
+      "discount_pct": 25.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T06:14:08+00:00",
+      "ended_at": null,
+      "max_discount_pct": 25.0,
+      "last_seen_at": "2026-12-27T06:14:08+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1424.25,
+    "all_time_high": 1424.25,
+    "avg_price": 1424.25,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 25.0,
+    "max_discount_pct": 25.0,
+    "last_discount_at": "2026-12-27T06:14:08+00:00"
+  }
+}

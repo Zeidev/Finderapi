@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "970174292",
+  "name": "Ombre Hakiki Deri Kişiye Özel İsim Baskılı El Çantası",
+  "url": "https://www.trendyol.com/getto-deri/ombre-hakiki-deri-kisiye-ozel-isim-baskili-el-cantasi-p-970174292?boutiqueId=61&merchantId=889949",
+  "history": [
+    {
+      "at": "2026-12-27T06:14:08+00:00",
+      "price": 4249.9,
+      "old_price": 4999.88,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T06:14:08+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-27T06:14:08+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 4249.9,
+    "all_time_high": 4249.9,
+    "avg_price": 4249.9,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-27T06:14:08+00:00"
+  }
+}

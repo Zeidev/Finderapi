@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:16:56+00:00",
+  "generated_at": "2026-12-27T06:14:08+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 106,
-    "verified_count": 58,
-    "products_tracked": 271,
-    "avg_discount_pct": 22.9,
-    "price_drop_count": 2
+    "deal_count": 102,
+    "verified_count": 52,
+    "products_tracked": 284,
+    "avg_discount_pct": 20.9,
+    "price_drop_count": 3
   },
   "by_source": {
     "trendyol": {
-      "deals": 75,
-      "verified": 54,
-      "avg_discount_pct": 24.7,
+      "deals": 72,
+      "verified": 49,
+      "avg_discount_pct": 21.9,
       "max_discount_pct": 85.0,
       "average_rating": 4.2
     },
@@ -29,9 +29,9 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 4,
-      "verified": 4,
-      "avg_discount_pct": 16.5,
+      "deals": 3,
+      "verified": 3,
+      "avg_discount_pct": 15.2,
       "max_discount_pct": 21.3,
       "average_rating": 4.3
     }
@@ -84,48 +84,48 @@
     },
     {
       "source": "trendyol",
-      "id": "1276159224",
-      "name": "Lumiére Edp Kadın Parfüm 50ml | Tatlı - Vanilya - Gurme | Narenciye, Müge, Orkide, Misk",
+      "id": "1083994298",
+      "name": "Doré EDP Kadın Parfüm 50ml | Tatlı-Gurme-Çiçeksi | Karamel, Yasemin, Vanilya",
       "price": 549.0,
       "old_price": 1199.0,
       "discount_pct": 54.2,
-      "url": "https://www.trendyol.com/illusione/lumiere-edp-kadin-parfum-50ml-tatli-vanilya-gurme-narenciye-muge-orkide-misk-p-1276159224?boutiqueId=61&merchantId=1194094"
+      "url": "https://www.trendyol.com/illusione/dore-edp-kadin-parfum-50ml-tatli-gurme-ciceksi-karamel-yasemin-vanilya-p-1083994298?boutiqueId=61&merchantId=1194094"
     },
     {
       "source": "trendyol",
-      "id": "637326428",
-      "name": "Poison Aphrodisiac Hypnotic Edt 100 Ml Kadın Parfüm",
-      "price": 499.0,
-      "old_price": 999.0,
-      "discount_pct": 50.1,
-      "url": "https://www.trendyol.com/viterbo-lazio/poison-aphrodisiac-hypnotic-edt-100-ml-kadin-parfum-p-637326428?boutiqueId=61&merchantId=115294"
+      "id": "279708971",
+      "name": "Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber",
+      "price": 619.0,
+      "old_price": 1099.0,
+      "discount_pct": 43.7,
+      "url": "https://www.trendyol.com/imprime/muse-edp-kadin-parfum-50ml-ciceksi-meyveli-frenk-uzumu-lavanta-yasemin-vanilya-misk-amber-p-279708971?boutiqueId=61&merchantId=122143"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZDCAW",
+      "name": "Mango Tokalı Cepli Omuz Çantası",
+      "price": 1299.99,
+      "old_price": 2299.99,
+      "discount_pct": 43.5,
+      "url": "https://www.hepsiburada.com/mango-tokali-cepli-omuz-cantasi-p-HBCV0000HZDCAW"
     },
     {
       "source": "trendyol",
-      "id": "1189356145",
-      "name": "Kahverengi Suni Kürk Mont",
-      "price": 8999.5,
-      "old_price": 17999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/kahverengi-suni-kurk-mont-p-1189356145?boutiqueId=61&merchantId=267"
+      "id": "1270727339",
+      "name": "Siyah Kapüşonlu Peluş Şişme Mont, Hafif Sürgülü Yaka, Günlük Kullanım",
+      "price": 899.0,
+      "old_price": 1500.0,
+      "discount_pct": 40.1,
+      "url": "https://www.trendyol.com/colivra/siyah-kapusonlu-pelus-sisme-mont-hafif-surgulu-yaka-gunluk-kullanim-p-1270727339?boutiqueId=61&merchantId=1307358"
     },
     {
       "source": "trendyol",
-      "id": "1200094427",
-      "name": "Siyah Çift Taraflı Mont",
-      "price": 7999.5,
-      "old_price": 15999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
-    },
-    {
-      "source": "trendyol",
-      "id": "374937294",
-      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
-      "price": 19325.0,
-      "old_price": 38650.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500"
+      "id": "1244533276",
+      "name": "Kahverengi Omuz Çantası 1913976-70230",
+      "price": 959.99,
+      "old_price": 1599.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
     }
   ],
   "price_drops": [
@@ -137,6 +137,15 @@
       "previous_price": 20683.02,
       "discount_pct": 17.3,
       "url": "https://www.trendyol.com/philips/5000-serisi-islak-kuru-robot-supurge-yuksek-emis-gucu-otomatik-bosaltma-homerun-gri-xu5100-10-p-988636730?boutiqueId=61&merchantId=293147"
+    },
+    {
+      "source": "trendyol",
+      "id": "886436355",
+      "name": "Aphrodisiac Etkili - Red 50 ml Edp Kadın Parfüm - Tutkulu Ve Çekici Bir Koku",
+      "price": 592.69,
+      "previous_price": 604.79,
+      "discount_pct": 13.5,
+      "url": "https://www.trendyol.com/lost-scent/aphrodisiac-etkili-red-50-ml-edp-kadin-parfum-tutkulu-ve-cekici-bir-koku-p-886436355?boutiqueId=61&merchantId=1185514"
     },
     {
       "source": "trendyol",

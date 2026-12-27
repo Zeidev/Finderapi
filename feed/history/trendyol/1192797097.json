@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1192797097",
+  "name": "Pad 20 8GB 256GB Paperlike Edition Wifi 12\" Gri Klavyeli Kılıf + Kalem",
+  "url": "https://www.trendyol.com/honor/pad-20-8gb-256gb-paperlike-edition-wifi-12-gri-klavyeli-kilif-kalem-p-1192797097?boutiqueId=61&merchantId=107638",
+  "history": [
+    {
+      "at": "2026-12-27T06:14:08+00:00",
+      "price": 24499.0,
+      "old_price": 28499.0,
+      "discount_pct": 14.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T06:14:08+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.0,
+      "last_seen_at": "2026-12-27T06:14:08+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 24499.0,
+    "all_time_high": 24499.0,
+    "avg_price": 24499.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.0,
+    "max_discount_pct": 14.0,
+    "last_discount_at": "2026-12-27T06:14:08+00:00"
+  }
+}

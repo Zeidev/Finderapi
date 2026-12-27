@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1270727339",
+  "name": "Siyah Kapüşonlu Peluş Şişme Mont, Hafif Sürgülü Yaka, Günlük Kullanım",
+  "url": "https://www.trendyol.com/colivra/siyah-kapusonlu-pelus-sisme-mont-hafif-surgulu-yaka-gunluk-kullanim-p-1270727339?boutiqueId=61&merchantId=1307358",
+  "history": [
+    {
+      "at": "2026-12-27T06:14:08+00:00",
+      "price": 899.0,
+      "old_price": 1500.0,
+      "discount_pct": 40.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T06:14:08+00:00",
+      "ended_at": null,
+      "max_discount_pct": 40.1,
+      "last_seen_at": "2026-12-27T06:14:08+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 899.0,
+    "all_time_high": 899.0,
+    "avg_price": 899.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 40.1,
+    "max_discount_pct": 40.1,
+    "last_discount_at": "2026-12-27T06:14:08+00:00"
+  }
+}
