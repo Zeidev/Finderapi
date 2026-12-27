@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "878842175",
+  "name": "Amour Infini EDP Kadın Parfüm 50 ml|Çiçeksi|Frenk Üzümü, Bergamot, Yasemin, Portakal Çiçeği, Vanilya",
+  "url": "https://www.trendyol.com/pierre-cardin/amour-infini-edp-kadin-parfum-50-ml-ciceksi-frenk-uzumu-bergamot-yasemin-portakal-cicegi-vanilya-p-878842175?boutiqueId=61&merchantId=1124648",
+  "history": [
+    {
+      "at": "2026-12-27T22:44:21+00:00",
+      "price": 1049.3,
+      "old_price": 1499.0,
+      "discount_pct": 30.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1049.3,
+    "all_time_high": 1049.3,
+    "avg_price": 1049.3,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

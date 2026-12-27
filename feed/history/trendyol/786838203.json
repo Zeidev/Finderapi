@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "786838203",
+  "name": "Kadın Kapüşonlu Parlak Bomber Şişme Mont",
+  "url": "https://www.trendyol.com/ekim-store/kadin-kapusonlu-parlak-bomber-sisme-mont-p-786838203?boutiqueId=61&merchantId=140411",
+  "history": [
+    {
+      "at": "2026-12-27T22:44:21+00:00",
+      "price": 2060.85,
+      "old_price": 2299.0,
+      "discount_pct": 10.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T22:44:21+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.4,
+      "last_seen_at": "2026-12-27T22:44:21+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2060.85,
+    "all_time_high": 2060.85,
+    "avg_price": 2060.85,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.4,
+    "max_discount_pct": 10.4,
+    "last_discount_at": "2026-12-27T22:44:21+00:00"
+  }
+}

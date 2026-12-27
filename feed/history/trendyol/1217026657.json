@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1217026657",
+  "name": "Kadın Bej Su İtici Mont 6K2TM84034",
+  "url": "https://www.trendyol.com/greyder/kadin-bej-su-itici-mont-6k2tm84034-p-1217026657?boutiqueId=61&merchantId=106365",
+  "history": [
+    {
+      "at": "2026-12-27T22:44:21+00:00",
+      "price": 9999.9,
+      "old_price": 13999.9,
+      "discount_pct": 28.6,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T22:44:21+00:00",
+      "ended_at": null,
+      "max_discount_pct": 28.6,
+      "last_seen_at": "2026-12-27T22:44:21+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 9999.9,
+    "all_time_high": 9999.9,
+    "avg_price": 9999.9,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 28.6,
+    "max_discount_pct": 28.6,
+    "last_discount_at": "2026-12-27T22:44:21+00:00"
+  }
+}

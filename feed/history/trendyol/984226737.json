@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "984226737",
+  "name": "Tab One 4GB 128GB Tablet",
+  "url": "https://www.trendyol.com/lenovo/tab-one-4gb-128gb-tablet-p-984226737?boutiqueId=61&merchantId=1165034",
+  "history": [
+    {
+      "at": "2026-12-27T22:44:21+00:00",
+      "price": 5838.71,
+      "old_price": 6500.0,
+      "discount_pct": 10.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T22:44:21+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.2,
+      "last_seen_at": "2026-12-27T22:44:21+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 5838.71,
+    "all_time_high": 5838.71,
+    "avg_price": 5838.71,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.2,
+    "max_discount_pct": 10.2,
+    "last_discount_at": "2026-12-27T22:44:21+00:00"
+  }
+}

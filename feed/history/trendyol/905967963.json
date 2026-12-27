@@ -1,0 +1,42 @@
+{
+  "source": "trendyol",
+  "id": "905967963",
+  "name": "Kolej Yaka Çıtçıtlı Pamuk Astarlı Keten Karışımlı Ceket",
+  "url": "https://www.trendyol.com/defacto/kolej-yaka-citcitli-pamuk-astarli-keten-karisimli-ceket-p-905967963?boutiqueId=61&merchantId=1188",
+  "history": [
+    {
+      "at": "2026-12-25T09:26:57+00:00",
+      "price": 999.99
+    },
+    {
+      "at": "2026-12-27T22:44:21+00:00",
+      "price": 999.99,
+      "old_price": 1999.99,
+      "discount_pct": 50.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T22:44:21+00:00",
+      "ended_at": null,
+      "max_discount_pct": 50.0,
+      "last_seen_at": "2026-12-27T22:44:21+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 999.99,
+    "all_time_high": 999.99,
+    "avg_price": 999.99,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 50.0,
+    "max_discount_pct": 50.0,
+    "last_discount_at": "2026-12-27T22:44:21+00:00"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1174462983",
+  "name": "Kadın Yazlık Bej Spor Ayakkabı Hafif Esnek Rahat Kaymaz Taban Yürüyüş Ayakkabısı",
+  "url": "https://www.trendyol.com/master-mind/kadin-yazlik-bej-spor-ayakkabi-hafif-esnek-rahat-kaymaz-taban-yuruyus-ayakkabisi-p-1174462983?boutiqueId=61&merchantId=1201479",
+  "history": [
+    {
+      "at": "2026-12-27T22:44:21+00:00",
+      "price": 662.0,
+      "old_price": 862.0,
+      "discount_pct": 23.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T22:44:21+00:00",
+      "ended_at": null,
+      "max_discount_pct": 23.2,
+      "last_seen_at": "2026-12-27T22:44:21+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 662.0,
+    "all_time_high": 662.0,
+    "avg_price": 662.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 23.2,
+    "max_discount_pct": 23.2,
+    "last_discount_at": "2026-12-27T22:44:21+00:00"
+  }
+}

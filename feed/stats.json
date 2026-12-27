@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T18:40:18+00:00",
+  "generated_at": "2026-12-27T22:44:21+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 101,
-    "verified_count": 53,
-    "products_tracked": 309,
-    "avg_discount_pct": 19.4,
+    "deal_count": 102,
+    "verified_count": 51,
+    "products_tracked": 325,
+    "avg_discount_pct": 21.0,
     "price_drop_count": 1
   },
   "by_source": {
     "trendyol": {
-      "deals": 71,
-      "verified": 50,
-      "avg_discount_pct": 19.9,
-      "max_discount_pct": 66.7,
+      "deals": 72,
+      "verified": 48,
+      "avg_discount_pct": 22.2,
+      "max_discount_pct": 68.0,
       "average_rating": 4.2
     },
     "hepsiburada": {
@@ -37,6 +37,15 @@
     }
   },
   "top_discounts": [
+    {
+      "source": "trendyol",
+      "id": "1246993271",
+      "name": "Siyah Kapaklı Cepli Büzgü Detaylı Kapitone Mont 50331133-VR046",
+      "price": 3519.68,
+      "old_price": 10999.0,
+      "discount_pct": 68.0,
+      "url": "https://www.trendyol.com/pierre-cardin/siyah-kapakli-cepli-buzgu-detayli-kapitone-mont-50331133-vr046-p-1246993271?boutiqueId=61&merchantId=150370"
+    },
     {
       "source": "trendyol",
       "id": "1180513610",
@@ -75,6 +84,15 @@
     },
     {
       "source": "trendyol",
+      "id": "905967963",
+      "name": "Kolej Yaka Çıtçıtlı Pamuk Astarlı Keten Karışımlı Ceket",
+      "price": 999.99,
+      "old_price": 1999.99,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/defacto/kolej-yaka-citcitli-pamuk-astarli-keten-karisimli-ceket-p-905967963?boutiqueId=61&merchantId=1188"
+    },
+    {
+      "source": "trendyol",
       "id": "279708971",
       "name": "Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber",
       "price": 619.0,
@@ -93,39 +111,21 @@
     },
     {
       "source": "trendyol",
+      "id": "1200064654",
+      "name": "Deri Görünümlü A Kesim Dik Yaka Kruvaze Düğmeli Pelerin Mont",
+      "price": 1679.99,
+      "old_price": 2799.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/defacto/deri-gorunumlu-a-kesim-dik-yaka-kruvaze-dugmeli-pelerin-mont-p-1200064654?boutiqueId=61&merchantId=1188"
+    },
+    {
+      "source": "trendyol",
       "id": "1244533276",
       "name": "Kahverengi Omuz Çantası 1913976-70230",
       "price": 959.99,
       "old_price": 1599.99,
       "discount_pct": 40.0,
       "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
-    },
-    {
-      "source": "trendyol",
-      "id": "920751219",
-      "name": "Kadın Beyaz Siyah Sneaker Günlük Spor Ayakkabı 044",
-      "price": 549.9,
-      "old_price": 907.51,
-      "discount_pct": 39.4,
-      "url": "https://www.trendyol.com/solazer/kadin-beyaz-siyah-sneaker-gunluk-spor-ayakkabi-044-p-920751219?boutiqueId=61&merchantId=256998"
-    },
-    {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ4NTK",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
-    },
-    {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ55Z5",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ55Z5"
     }
   ],
   "price_drops": [
@@ -136,7 +136,7 @@
       "price": 503.23,
       "previous_price": 506.7,
       "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
+      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286"
     }
   ]
 }

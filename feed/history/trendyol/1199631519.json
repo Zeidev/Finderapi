@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1199631519",
+  "name": "Aria Fular Detaylı Süet Omuz Çantası Taba",
+  "url": "https://www.trendyol.com/shule-bags/aria-fular-detayli-suet-omuz-cantasi-taba-p-1199631519?boutiqueId=61&merchantId=114814",
+  "history": [
+    {
+      "at": "2026-12-27T22:44:21+00:00",
+      "price": 650.88,
+      "old_price": 799.9,
+      "discount_pct": 18.6,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-27T22:44:21+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.6,
+      "last_seen_at": "2026-12-27T22:44:21+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 650.88,
+    "all_time_high": 650.88,
+    "avg_price": 650.88,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.6,
+    "max_discount_pct": 18.6,
+    "last_discount_at": "2026-12-27T22:44:21+00:00"
+  }
+}
