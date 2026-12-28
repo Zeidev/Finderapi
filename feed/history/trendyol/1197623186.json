@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1197623186",
+  "name": "Romy Fularlı Kadın El ve Omuz Çantası",
+  "url": "https://www.trendyol.com/lucky-bees/romy-fularli-kadin-el-ve-omuz-cantasi-p-1197623186?boutiqueId=61&merchantId=548154",
+  "history": [
+    {
+      "at": "2026-12-28T02:34:49+00:00",
+      "price": 896.76,
+      "old_price": 999.99,
+      "discount_pct": 10.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T02:34:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.3,
+      "last_seen_at": "2026-12-28T02:34:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 896.76,
+    "all_time_high": 896.76,
+    "avg_price": 896.76,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.3,
+    "max_discount_pct": 10.3,
+    "last_discount_at": "2026-12-28T02:34:49+00:00"
+  }
+}

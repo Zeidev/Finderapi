@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "241528489",
+  "name": "Beyaz Beyaz Kadın Sneaker 0012255",
+  "url": "https://www.trendyol.com/riccon/beyaz-beyaz-kadin-sneaker-0012255-p-241528489?boutiqueId=61&merchantId=180000",
+  "history": [
+    {
+      "at": "2026-12-28T02:34:49+00:00",
+      "price": 935.0,
+      "old_price": 1100.0,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T02:34:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-28T02:34:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 935.0,
+    "all_time_high": 935.0,
+    "avg_price": 935.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-28T02:34:49+00:00"
+  }
+}

@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T22:44:21+00:00",
+  "generated_at": "2026-12-28T02:34:49+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 102,
-    "verified_count": 51,
-    "products_tracked": 325,
-    "avg_discount_pct": 21.0,
+    "deal_count": 107,
+    "verified_count": 52,
+    "products_tracked": 340,
+    "avg_discount_pct": 21.7,
     "price_drop_count": 1
   },
   "by_source": {
     "trendyol": {
-      "deals": 72,
-      "verified": 48,
-      "avg_discount_pct": 22.2,
-      "max_discount_pct": 68.0,
+      "deals": 77,
+      "verified": 49,
+      "avg_discount_pct": 23.1,
+      "max_discount_pct": 85.0,
       "average_rating": 4.2
     },
     "hepsiburada": {
@@ -39,12 +39,12 @@
   "top_discounts": [
     {
       "source": "trendyol",
-      "id": "1246993271",
-      "name": "Siyah Kapaklı Cepli Büzgü Detaylı Kapitone Mont 50331133-VR046",
-      "price": 3519.68,
-      "old_price": 10999.0,
-      "discount_pct": 68.0,
-      "url": "https://www.trendyol.com/pierre-cardin/siyah-kapakli-cepli-buzgu-detayli-kapitone-mont-50331133-vr046-p-1246993271?boutiqueId=61&merchantId=150370"
+      "id": "1274421605",
+      "name": "Gold Aura Parfüm EDP 50 ml",
+      "price": 1499.0,
+      "old_price": 10000.0,
+      "discount_pct": 85.0,
+      "url": "https://www.trendyol.com/the-touch-by-seda-altin/gold-aura-parfum-edp-50-ml-p-1274421605?boutiqueId=61&merchantId=285256"
     },
     {
       "source": "trendyol",
@@ -84,21 +84,39 @@
     },
     {
       "source": "trendyol",
-      "id": "905967963",
-      "name": "Kolej Yaka Çıtçıtlı Pamuk Astarlı Keten Karışımlı Ceket",
-      "price": 999.99,
-      "old_price": 1999.99,
+      "id": "1189356145",
+      "name": "Kahverengi Suni Kürk Mont",
+      "price": 8999.5,
+      "old_price": 17999.0,
       "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/defacto/kolej-yaka-citcitli-pamuk-astarli-keten-karisimli-ceket-p-905967963?boutiqueId=61&merchantId=1188"
+      "url": "https://www.trendyol.com/network/kahverengi-suni-kurk-mont-p-1189356145?boutiqueId=61&merchantId=267"
     },
     {
       "source": "trendyol",
-      "id": "279708971",
-      "name": "Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber",
-      "price": 619.0,
-      "old_price": 1099.0,
-      "discount_pct": 43.7,
-      "url": "https://www.trendyol.com/imprime/muse-edp-kadin-parfum-50ml-ciceksi-meyveli-frenk-uzumu-lavanta-yasemin-vanilya-misk-amber-p-279708971?boutiqueId=61&merchantId=122143"
+      "id": "1197056346",
+      "name": "Haki Mont",
+      "price": 6999.5,
+      "old_price": 13999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/network/haki-mont-p-1197056346?boutiqueId=61&merchantId=267"
+    },
+    {
+      "source": "trendyol",
+      "id": "1200094427",
+      "name": "Siyah Çift Taraflı Mont",
+      "price": 7999.5,
+      "old_price": 15999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
+    },
+    {
+      "source": "trendyol",
+      "id": "374937294",
+      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
+      "price": 19325.0,
+      "old_price": 38650.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500"
     },
     {
       "source": "hepsiburada",
@@ -108,24 +126,6 @@
       "old_price": 2299.99,
       "discount_pct": 43.5,
       "url": "https://www.hepsiburada.com/mango-tokali-cepli-omuz-cantasi-p-HBCV0000HZDCAW"
-    },
-    {
-      "source": "trendyol",
-      "id": "1200064654",
-      "name": "Deri Görünümlü A Kesim Dik Yaka Kruvaze Düğmeli Pelerin Mont",
-      "price": 1679.99,
-      "old_price": 2799.99,
-      "discount_pct": 40.0,
-      "url": "https://www.trendyol.com/defacto/deri-gorunumlu-a-kesim-dik-yaka-kruvaze-dugmeli-pelerin-mont-p-1200064654?boutiqueId=61&merchantId=1188"
-    },
-    {
-      "source": "trendyol",
-      "id": "1244533276",
-      "name": "Kahverengi Omuz Çantası 1913976-70230",
-      "price": 959.99,
-      "old_price": 1599.99,
-      "discount_pct": 40.0,
-      "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
     }
   ],
   "price_drops": [

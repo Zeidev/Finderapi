@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "374871043",
+  "name": "Oyun Konsolu 400 Oyunlu Iki Oyunculu Mini El Atarisi Kırmızı-Mavi-Sarı-Siyah-Beyaz",
+  "url": "https://www.trendyol.com/gomax-sup/oyun-konsolu-400-oyunlu-iki-oyunculu-mini-el-atarisi-kirmizi-mavi-sari-siyah-beyaz-p-374871043?boutiqueId=61&merchantId=121458",
+  "history": [
+    {
+      "at": "2026-12-28T02:34:49+00:00",
+      "price": 395.1,
+      "old_price": 439.0,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 395.1,
+    "all_time_high": 395.1,
+    "avg_price": 395.1,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

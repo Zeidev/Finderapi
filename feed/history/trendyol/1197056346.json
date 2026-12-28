@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1197056346",
+  "name": "Haki Mont",
+  "url": "https://www.trendyol.com/network/haki-mont-p-1197056346?boutiqueId=61&merchantId=267",
+  "history": [
+    {
+      "at": "2026-12-28T02:34:49+00:00",
+      "price": 6999.5,
+      "old_price": 13999.0,
+      "discount_pct": 50.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 6999.5,
+    "all_time_high": 6999.5,
+    "avg_price": 6999.5,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

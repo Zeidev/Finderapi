@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1243307228",
+  "name": "Liva Yumuşak Hakiki Deri Anatomik Destekli Rahat Kalıp Siyah Günlük Kadın Yürüyüş Ayakkabısı",
+  "url": "https://www.trendyol.com/kemal-aygun/liva-yumusak-hakiki-deri-anatomik-destekli-rahat-kalip-siyah-gunluk-kadin-yuruyus-ayakkabisi-p-1243307228?boutiqueId=61&merchantId=311732",
+  "history": [
+    {
+      "at": "2026-12-28T02:34:49+00:00",
+      "price": 3134.29,
+      "old_price": 4399.0,
+      "discount_pct": 28.7,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T02:34:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 28.7,
+      "last_seen_at": "2026-12-28T02:34:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3134.29,
+    "all_time_high": 3134.29,
+    "avg_price": 3134.29,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 28.7,
+    "max_discount_pct": 28.7,
+    "last_discount_at": "2026-12-28T02:34:49+00:00"
+  }
+}
