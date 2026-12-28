@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "928872802",
+  "name": "Apple iPad 11. NESİL A16 ve 10.NESİL 10.9 Uyumlu Flip Kılıf Rose + Bluetoothlu Klavye Mouse + Kalem",
+  "url": "https://www.trendyol.com/covpor/apple-ipad-11-nesil-a16-ve-10-nesil-10-9-uyumlu-flip-kilif-rose-bluetoothlu-klavye-mouse-kalem-p-928872802?boutiqueId=61&merchantId=204426",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 1295.84,
+      "old_price": 1439.82,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T10:41:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-28T10:41:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1295.84,
+    "all_time_high": 1295.84,
+    "avg_price": 1295.84,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-28T10:41:48+00:00"
+  }
+}

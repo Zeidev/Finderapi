@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T02:34:49+00:00",
+  "generated_at": "2026-12-28T10:41:48+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 107,
-    "verified_count": 52,
-    "products_tracked": 340,
-    "avg_discount_pct": 21.7,
-    "price_drop_count": 1
+    "deal_count": 114,
+    "verified_count": 65,
+    "products_tracked": 363,
+    "avg_discount_pct": 21.6,
+    "price_drop_count": 2
   },
   "by_source": {
     "trendyol": {
-      "deals": 77,
-      "verified": 49,
-      "avg_discount_pct": 23.1,
+      "deals": 84,
+      "verified": 62,
+      "avg_discount_pct": 22.8,
       "max_discount_pct": 85.0,
-      "average_rating": 4.2
+      "average_rating": 4.3
     },
     "hepsiburada": {
       "deals": 27,
@@ -31,9 +31,9 @@
     "trendyolmilla": {
       "deals": 3,
       "verified": 3,
-      "avg_discount_pct": 15.2,
-      "max_discount_pct": 21.3,
-      "average_rating": 4.3
+      "avg_discount_pct": 13.8,
+      "max_discount_pct": 17.1,
+      "average_rating": 4.0
     }
   },
   "top_discounts": [
@@ -84,39 +84,21 @@
     },
     {
       "source": "trendyol",
-      "id": "1189356145",
-      "name": "Kahverengi Suni Kürk Mont",
-      "price": 8999.5,
-      "old_price": 17999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/kahverengi-suni-kurk-mont-p-1189356145?boutiqueId=61&merchantId=267"
+      "id": "1276144391",
+      "name": "Fortune Edp Kadın Parfüm 50ml | Vanilya-Çiçeksi-Amber | Narenciye, Paçuli, Sedir, Sandal",
+      "price": 549.0,
+      "old_price": 1199.0,
+      "discount_pct": 54.2,
+      "url": "https://www.trendyol.com/illusione/fortune-edp-kadin-parfum-50ml-vanilya-ciceksi-amber-narenciye-paculi-sedir-sandal-p-1276144391?boutiqueId=61&merchantId=1194094"
     },
     {
       "source": "trendyol",
-      "id": "1197056346",
-      "name": "Haki Mont",
-      "price": 6999.5,
-      "old_price": 13999.0,
+      "id": "905967963",
+      "name": "Kolej Yaka Çıtçıtlı Pamuk Astarlı Keten Karışımlı Ceket",
+      "price": 999.99,
+      "old_price": 1999.99,
       "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/haki-mont-p-1197056346?boutiqueId=61&merchantId=267"
-    },
-    {
-      "source": "trendyol",
-      "id": "1200094427",
-      "name": "Siyah Çift Taraflı Mont",
-      "price": 7999.5,
-      "old_price": 15999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
-    },
-    {
-      "source": "trendyol",
-      "id": "374937294",
-      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
-      "price": 19325.0,
-      "old_price": 38650.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500"
+      "url": "https://www.trendyol.com/defacto/kolej-yaka-citcitli-pamuk-astarli-keten-karisimli-ceket-p-905967963?boutiqueId=61&merchantId=1188"
     },
     {
       "source": "hepsiburada",
@@ -126,9 +108,36 @@
       "old_price": 2299.99,
       "discount_pct": 43.5,
       "url": "https://www.hepsiburada.com/mango-tokali-cepli-omuz-cantasi-p-HBCV0000HZDCAW"
+    },
+    {
+      "source": "trendyol",
+      "id": "1215816050",
+      "name": "Regular Fit Su İtici Kapitone Fermuarlı Mont",
+      "price": 1559.99,
+      "old_price": 2599.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
+    },
+    {
+      "source": "trendyol",
+      "id": "1244533276",
+      "name": "Kahverengi Omuz Çantası 1913976-70230",
+      "price": 959.99,
+      "old_price": 1599.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
     }
   ],
   "price_drops": [
+    {
+      "source": "trendyol",
+      "id": "1195087099",
+      "name": "Daısy Kadın Kürklü Kaz Tüyü Parlak Şişme Mont Siyah",
+      "price": 6399.99,
+      "previous_price": 6799.99,
+      "discount_pct": 20.0,
+      "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814"
+    },
     {
       "source": "trendyol",
       "id": "672471753",

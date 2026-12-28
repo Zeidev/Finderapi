@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "898899085",
+  "name": "Unisex Bej Poli Taban Anorak Desenli Yüksek Taban Bağcıklı Spor Ayakkabı",
+  "url": "https://www.trendyol.com/tonny-black/unisex-bej-poli-taban-anorak-desenli-yuksek-taban-bagcikli-spor-ayakkabi-p-898899085?boutiqueId=61&merchantId=106292",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 1376.78,
+      "old_price": 1529.76,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T10:41:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-28T10:41:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1376.78,
+    "all_time_high": 1376.78,
+    "avg_price": 1376.78,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-28T10:41:48+00:00"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "754767694",
+  "name": "Kadın Parfüm - Sexy Pour Femme Kadın Parfüm 50 Ml",
+  "url": "https://www.trendyol.com/gigi-milano/kadin-parfum-sexy-pour-femme-kadin-parfum-50-ml-p-754767694?boutiqueId=61&merchantId=852210",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 1580.0,
+      "old_price": 1980.0,
+      "discount_pct": 20.2,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T10:41:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.2,
+      "last_seen_at": "2026-12-28T10:41:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1580.0,
+    "all_time_high": 1580.0,
+    "avg_price": 1580.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.2,
+    "max_discount_pct": 20.2,
+    "last_discount_at": "2026-12-28T10:41:48+00:00"
+  }
+}

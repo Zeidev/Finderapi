@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1082333506",
+  "name": "Smash 3.0 Hearty Çocuk Beyaz Spor Ayakkabı",
+  "url": "https://www.trendyol.com/puma/smash-3-0-hearty-cocuk-beyaz-spor-ayakkabi-p-1082333506?boutiqueId=61&merchantId=106871",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 1147.5,
+      "old_price": 1350.0,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1147.5,
+    "all_time_high": 1147.5,
+    "avg_price": 1147.5,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

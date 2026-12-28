@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1188577711",
+  "name": "Kadın Kahverengi Klasik Omuz Çantası WB520005SF",
+  "url": "https://www.trendyol.com/derimod/kadin-kahverengi-klasik-omuz-cantasi-wb520005sf-p-1188577711?boutiqueId=61&merchantId=73",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 4599.2,
+      "old_price": 5749.0,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T10:41:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-28T10:41:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 4599.2,
+    "all_time_high": 4599.2,
+    "avg_price": 4599.2,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-28T10:41:48+00:00"
+  }
+}

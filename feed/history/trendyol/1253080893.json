@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1253080893",
+  "name": "Laila Kadın Şişme Mont, Kapüşonlu, Çift Taraflı, Suni Kürk Detaylı, Siyah",
+  "url": "https://www.trendyol.com/save-the-duck/laila-kadin-sisme-mont-kapusonlu-cift-tarafli-suni-kurk-detayli-siyah-p-1253080893?boutiqueId=61&merchantId=1113256",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 14925.0,
+      "old_price": 19900.0,
+      "discount_pct": 25.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 14925.0,
+    "all_time_high": 14925.0,
+    "avg_price": 14925.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

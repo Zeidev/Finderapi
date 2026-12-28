@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1206151399",
+  "name": "Unisex Bej Leopar Termo Taban Rahat Kalıp Bağcıklı Sneaker",
+  "url": "https://www.trendyol.com/tonny-black/unisex-bej-leopar-termo-taban-rahat-kalip-bagcikli-sneaker-p-1206151399?boutiqueId=61&merchantId=106292",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 844.52,
+      "old_price": 938.36,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 844.52,
+    "all_time_high": 844.52,
+    "avg_price": 844.52,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

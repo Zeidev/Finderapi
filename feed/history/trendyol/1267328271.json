@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1267328271",
+  "name": "32 D 8100 HD READY TV",
+  "url": "https://www.trendyol.com/dijitsu/32-d-8100-hd-ready-tv-p-1267328271?boutiqueId=61&merchantId=149126",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 5999.0,
+      "old_price": 6999.0,
+      "discount_pct": 14.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T10:41:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.3,
+      "last_seen_at": "2026-12-28T10:41:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 5999.0,
+    "all_time_high": 5999.0,
+    "avg_price": 5999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.3,
+    "max_discount_pct": 14.3,
+    "last_discount_at": "2026-12-28T10:41:48+00:00"
+  }
+}

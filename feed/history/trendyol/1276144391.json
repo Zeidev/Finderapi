@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1276144391",
+  "name": "Fortune Edp Kadın Parfüm 50ml | Vanilya-Çiçeksi-Amber | Narenciye, Paçuli, Sedir, Sandal",
+  "url": "https://www.trendyol.com/illusione/fortune-edp-kadin-parfum-50ml-vanilya-ciceksi-amber-narenciye-paculi-sedir-sandal-p-1276144391?boutiqueId=61&merchantId=1194094",
+  "history": [
+    {
+      "at": "2026-12-28T10:41:48+00:00",
+      "price": 549.0,
+      "old_price": 1199.0,
+      "discount_pct": 54.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T10:41:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 54.2,
+      "last_seen_at": "2026-12-28T10:41:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 549.0,
+    "all_time_high": 549.0,
+    "avg_price": 549.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 54.2,
+    "max_discount_pct": 54.2,
+    "last_discount_at": "2026-12-28T10:41:48+00:00"
+  }
+}
