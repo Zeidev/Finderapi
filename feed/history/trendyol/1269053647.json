@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1269053647",
+  "name": "Bluetooth Kulaküstü Kablosuz Kulaklık Pembe KH-42",
+  "url": "https://www.trendyol.com/bood/bluetooth-kulakustu-kablosuz-kulaklik-pembe-kh-42-p-1269053647?boutiqueId=61&merchantId=107439",
+  "history": [
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 315.12,
+      "old_price": 352.7,
+      "discount_pct": 10.7,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler",
+        "Büyük Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T21:17:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.7,
+      "last_seen_at": "2026-12-28T21:17:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 315.12,
+    "all_time_high": 315.12,
+    "avg_price": 315.12,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.7,
+    "max_discount_pct": 10.7,
+    "last_discount_at": "2026-12-28T21:17:53+00:00"
+  }
+}

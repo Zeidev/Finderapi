@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "924805033",
+  "name": "Salted Spirit | Saç & Vücut Misti 50 ml",
+  "url": "https://www.trendyol.com/matsu/salted-spirit-sac-vucut-misti-50-ml-p-924805033?boutiqueId=61&merchantId=217992",
+  "history": [
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 451.92,
+      "old_price": 531.67,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T21:17:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-28T21:17:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 451.92,
+    "all_time_high": 451.92,
+    "avg_price": 451.92,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-28T21:17:53+00:00"
+  }
+}

@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T10:41:48+00:00",
+  "generated_at": "2026-12-28T21:17:53+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 114,
-    "verified_count": 65,
-    "products_tracked": 363,
-    "avg_discount_pct": 21.6,
-    "price_drop_count": 2
+    "deal_count": 104,
+    "verified_count": 51,
+    "products_tracked": 377,
+    "avg_discount_pct": 19.4,
+    "price_drop_count": 5
   },
   "by_source": {
     "trendyol": {
-      "deals": 84,
-      "verified": 62,
-      "avg_discount_pct": 22.8,
+      "deals": 72,
+      "verified": 46,
+      "avg_discount_pct": 20.2,
       "max_discount_pct": 85.0,
       "average_rating": 4.3
     },
@@ -29,9 +29,9 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 3,
-      "verified": 3,
-      "avg_discount_pct": 13.8,
+      "deals": 5,
+      "verified": 5,
+      "avg_discount_pct": 13.1,
       "max_discount_pct": 17.1,
       "average_rating": 4.0
     }
@@ -45,15 +45,6 @@
       "old_price": 10000.0,
       "discount_pct": 85.0,
       "url": "https://www.trendyol.com/the-touch-by-seda-altin/gold-aura-parfum-edp-50-ml-p-1274421605?boutiqueId=61&merchantId=285256"
-    },
-    {
-      "source": "trendyol",
-      "id": "1180513610",
-      "name": "Kadın Haki Düğüm Detaylı Kapaklı Çapraz Çanta Günlük Omuz Çantası",
-      "price": 199.9,
-      "old_price": 599.9,
-      "discount_pct": 66.7,
-      "url": "https://www.trendyol.com/purpleart/kadin-haki-dugum-detayli-kapakli-capraz-canta-gunluk-omuz-cantasi-p-1180513610?boutiqueId=61&merchantId=512256"
     },
     {
       "source": "trendyol",
@@ -84,21 +75,21 @@
     },
     {
       "source": "trendyol",
-      "id": "1276144391",
-      "name": "Fortune Edp Kadın Parfüm 50ml | Vanilya-Çiçeksi-Amber | Narenciye, Paçuli, Sedir, Sandal",
+      "id": "1083994298",
+      "name": "Doré EDP Kadın Parfüm 50ml | Tatlı-Gurme-Çiçeksi | Karamel, Yasemin, Vanilya",
       "price": 549.0,
       "old_price": 1199.0,
       "discount_pct": 54.2,
-      "url": "https://www.trendyol.com/illusione/fortune-edp-kadin-parfum-50ml-vanilya-ciceksi-amber-narenciye-paculi-sedir-sandal-p-1276144391?boutiqueId=61&merchantId=1194094"
+      "url": "https://www.trendyol.com/illusione/dore-edp-kadin-parfum-50ml-tatli-gurme-ciceksi-karamel-yasemin-vanilya-p-1083994298?boutiqueId=61&merchantId=1194094"
     },
     {
       "source": "trendyol",
-      "id": "905967963",
-      "name": "Kolej Yaka Çıtçıtlı Pamuk Astarlı Keten Karışımlı Ceket",
-      "price": 999.99,
-      "old_price": 1999.99,
+      "id": "1200094427",
+      "name": "Siyah Çift Taraflı Mont",
+      "price": 7999.5,
+      "old_price": 15999.0,
       "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/defacto/kolej-yaka-citcitli-pamuk-astarli-keten-karisimli-ceket-p-905967963?boutiqueId=61&merchantId=1188"
+      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
     },
     {
       "source": "hepsiburada",
@@ -111,21 +102,30 @@
     },
     {
       "source": "trendyol",
-      "id": "1215816050",
-      "name": "Regular Fit Su İtici Kapitone Fermuarlı Mont",
-      "price": 1559.99,
-      "old_price": 2599.99,
-      "discount_pct": 40.0,
-      "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
-    },
-    {
-      "source": "trendyol",
       "id": "1244533276",
       "name": "Kahverengi Omuz Çantası 1913976-70230",
       "price": 959.99,
       "old_price": 1599.99,
       "discount_pct": 40.0,
       "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
+    },
+    {
+      "source": "trendyol",
+      "id": "920751219",
+      "name": "Kadın Beyaz Siyah Sneaker Günlük Spor Ayakkabı 044",
+      "price": 549.9,
+      "old_price": 907.51,
+      "discount_pct": 39.4,
+      "url": "https://www.trendyol.com/solazer/kadin-beyaz-siyah-sneaker-gunluk-spor-ayakkabi-044-p-920751219?boutiqueId=61&merchantId=256998"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZ4NTK",
+      "name": "Mango Kids Kapüşonlu kapitone anorak",
+      "price": 1099.99,
+      "old_price": 1799.99,
+      "discount_pct": 38.9,
+      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
     }
   ],
   "price_drops": [
@@ -137,6 +137,33 @@
       "previous_price": 6799.99,
       "discount_pct": 20.0,
       "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814"
+    },
+    {
+      "source": "trendyol",
+      "id": "898899085",
+      "name": "Unisex Bej Poli Taban Anorak Desenli Yüksek Taban Bağcıklı Spor Ayakkabı",
+      "price": 1300.3,
+      "previous_price": 1376.78,
+      "discount_pct": 15.0,
+      "url": "https://www.trendyol.com/tonny-black/unisex-bej-poli-taban-anorak-desenli-yuksek-taban-bagcikli-spor-ayakkabi-p-898899085?boutiqueId=61&merchantId=106292"
+    },
+    {
+      "source": "trendyol",
+      "id": "1200113123",
+      "name": "Alex 10 Moplu Ve Haritalamalı 10 KPa Akıllı Robot Süpürge Beyaz",
+      "price": 8399.0,
+      "previous_price": 9390.65,
+      "discount_pct": 10.6,
+      "url": "https://www.trendyol.com/homend/alex-10-moplu-ve-haritalamali-10-kpa-akilli-robot-supurge-beyaz-p-1200113123?boutiqueId=61&merchantId=230835"
+    },
+    {
+      "source": "trendyol",
+      "id": "1206151399",
+      "name": "Unisex Bej Leopar Termo Taban Rahat Kalıp Bağcıklı Sneaker",
+      "price": 797.61,
+      "previous_price": 844.52,
+      "discount_pct": 15.0,
+      "url": "https://www.trendyol.com/tonny-black/unisex-bej-leopar-termo-taban-rahat-kalip-bagcikli-sneaker-p-1206151399?boutiqueId=61&merchantId=106292"
     },
     {
       "source": "trendyol",

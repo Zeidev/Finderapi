@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "819543890",
+  "name": "Unisex Siyah Beyaz Nefes Alabilen Kumaş Poli Taban Bağcıklı Spor Ayakkabı",
+  "url": "https://www.trendyol.com/tonny-black/unisex-siyah-beyaz-nefes-alabilen-kumas-poli-taban-bagcikli-spor-ayakkabi-p-819543890?boutiqueId=61&merchantId=106292",
+  "history": [
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 717.17,
+      "old_price": 843.73,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T21:17:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-28T21:17:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 717.17,
+    "all_time_high": 717.17,
+    "avg_price": 717.17,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-28T21:17:53+00:00"
+  }
+}

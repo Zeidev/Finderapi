@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1207593643",
+  "name": "Trailborne Insulated Kadın Mont",
+  "url": "https://www.trendyol.com/columbia/trailborne-insulated-kadin-mont-p-1207593643?boutiqueId=61&merchantId=492363",
+  "history": [
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 29749.91,
+      "old_price": 34999.9,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 29749.91,
+    "all_time_high": 29749.91,
+    "avg_price": 29749.91,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

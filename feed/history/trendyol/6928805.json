@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "6928805",
+  "name": "Tkm 9961 B Telve Kahve Makinesi",
+  "url": "https://www.trendyol.com/arcelik/tkm-9961-b-telve-kahve-makinesi-p-6928805?boutiqueId=61&merchantId=763015",
+  "history": [
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 9249.0,
+      "old_price": 11000.0,
+      "discount_pct": 15.9,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T21:17:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.9,
+      "last_seen_at": "2026-12-28T21:17:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 9249.0,
+    "all_time_high": 9249.0,
+    "avg_price": 9249.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.9,
+    "max_discount_pct": 15.9,
+    "last_discount_at": "2026-12-28T21:17:53+00:00"
+  }
+}

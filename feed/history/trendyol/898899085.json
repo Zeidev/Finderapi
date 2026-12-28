@@ -13,25 +13,35 @@
       "trust_signals": [
         "Geçen Yıldan Düşük Fiyatlar"
       ]
+    },
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 1300.3,
+      "old_price": 1529.76,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
     }
   ],
   "episodes": [
     {
       "started_at": "2026-12-28T10:41:48+00:00",
       "ended_at": null,
-      "max_discount_pct": 10.0,
-      "last_seen_at": "2026-12-28T10:41:48+00:00"
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-28T21:17:53+00:00"
     }
   ],
   "analysis": {
-    "all_time_low": 1376.78,
+    "all_time_low": 1300.3,
     "all_time_high": 1376.78,
-    "avg_price": 1376.78,
-    "price_changes": 1,
+    "avg_price": 1338.54,
+    "price_changes": 2,
     "discount_count": 1,
     "active_discount": true,
-    "avg_discount_pct": 10.0,
-    "max_discount_pct": 10.0,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
     "last_discount_at": "2026-12-28T10:41:48+00:00"
   }
 }

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1202158330",
+  "name": "Siyah Bel Bağlamalı Kapüşonlu Nova Mont",
+  "url": "https://www.trendyol.com/imajbutik/siyah-bel-baglamali-kapusonlu-nova-mont-p-1202158330?boutiqueId=61&merchantId=244763",
+  "history": [
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 2603.55,
+      "old_price": 3224.21,
+      "discount_pct": 19.2,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T21:17:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 19.2,
+      "last_seen_at": "2026-12-28T21:17:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2603.55,
+    "all_time_high": 2603.55,
+    "avg_price": 2603.55,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 19.2,
+    "max_discount_pct": 19.2,
+    "last_discount_at": "2026-12-28T21:17:53+00:00"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1145075228",
+  "name": "Tulpar T7 V26.4 Intel Core Ultra 9 185H 16 GB RAM 500 GB SSD 8 GB RTX 5060 FreeDOS 17,3\" FHD 144 Hz",
+  "url": "https://www.trendyol.com/monster/tulpar-t7-v26-4-intel-core-ultra-9-185h-16-gb-ram-500-gb-ssd-8-gb-rtx-5060-freedos-17-3-fhd-144-hz-p-1145075228?boutiqueId=61&merchantId=105286",
+  "history": [
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 89999.0,
+      "old_price": 109999.0,
+      "discount_pct": 18.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-28T21:17:53+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.2,
+      "last_seen_at": "2026-12-28T21:17:53+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 89999.0,
+    "all_time_high": 89999.0,
+    "avg_price": 89999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.2,
+    "max_discount_pct": 18.2,
+    "last_discount_at": "2026-12-28T21:17:53+00:00"
+  }
+}

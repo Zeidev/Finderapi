@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1237091149",
+  "name": "Tulpar T7 V26.5.3 Intel Core Ultra 9 185H 16 GB RAM 500 GB SSD 8 GB RTX 5070 Windows 17,3\" QHD 165 Hz Oyun Bilgisayarı",
+  "url": "https://www.trendyol.com/monster/tulpar-t7-v26-5-3-intel-core-ultra-9-185h-16-gb-ram-500-gb-ssd-8-gb-rtx-5070-windows-17-3-qhd-165-hz-oyun-bilgisayari-p-1237091149?boutiqueId=61&merchantId=105286",
+  "history": [
+    {
+      "at": "2026-12-28T21:17:53+00:00",
+      "price": 99999.0,
+      "old_price": 119999.0,
+      "discount_pct": 16.7,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 99999.0,
+    "all_time_high": 99999.0,
+    "avg_price": 99999.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}
