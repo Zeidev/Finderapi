@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "810561180",
+  "name": "Yüksek Taban Beyaz Siyah Günlük Sneakers Ayakkabı",
+  "url": "https://www.trendyol.com/mcdark/yuksek-taban-beyaz-siyah-gunluk-sneakers-ayakkabi-p-810561180?boutiqueId=61&merchantId=356964",
+  "history": [
+    {
+      "at": "2026-12-29T19:28:18+00:00",
+      "price": 1449.62,
+      "old_price": 2999.25,
+      "discount_pct": 51.7,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T19:28:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 51.7,
+      "last_seen_at": "2026-12-29T19:28:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1449.62,
+    "all_time_high": 1449.62,
+    "avg_price": 1449.62,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 51.7,
+    "max_discount_pct": 51.7,
+    "last_discount_at": "2026-12-29T19:28:18+00:00"
+  }
+}

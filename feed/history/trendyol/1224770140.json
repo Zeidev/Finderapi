@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1224770140",
+  "name": "10.1 İnç HD Tablet 4G LTE Çift SIM 256 GB",
+  "url": "https://www.trendyol.com/genel-markalar/10-1-inc-hd-tablet-4g-lte-cift-sim-256-gb-p-1224770140?boutiqueId=61&merchantId=1169205",
+  "history": [
+    {
+      "at": "2026-12-29T19:28:18+00:00",
+      "price": 13174.92,
+      "old_price": 14971.5,
+      "discount_pct": 12.0,
+      "verified": true,
+      "trust_signals": [
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T19:28:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.0,
+      "last_seen_at": "2026-12-29T19:28:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 13174.92,
+    "all_time_high": 13174.92,
+    "avg_price": 13174.92,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.0,
+    "max_discount_pct": 12.0,
+    "last_discount_at": "2026-12-29T19:28:18+00:00"
+  }
+}

@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:54:01+00:00",
+  "generated_at": "2026-12-29T19:28:18+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 99,
-    "verified_count": 47,
-    "products_tracked": 407,
-    "avg_discount_pct": 20.9,
-    "price_drop_count": 11
+    "deal_count": 104,
+    "verified_count": 57,
+    "products_tracked": 421,
+    "avg_discount_pct": 21.2,
+    "price_drop_count": 8
   },
   "by_source": {
     "trendyol": {
-      "deals": 66,
-      "verified": 41,
-      "avg_discount_pct": 21.9,
+      "deals": 69,
+      "verified": 49,
+      "avg_discount_pct": 22.3,
       "max_discount_pct": 85.0,
       "average_rating": 4.3
     },
@@ -29,11 +29,11 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 6,
-      "verified": 6,
-      "avg_discount_pct": 20.4,
+      "deals": 8,
+      "verified": 8,
+      "avg_discount_pct": 20.6,
       "max_discount_pct": 30.1,
-      "average_rating": 3.9
+      "average_rating": 4.0
     }
   },
   "top_discounts": [
@@ -83,6 +83,24 @@
       "url": "https://www.trendyol.com/illusione/lumiere-edp-kadin-parfum-50ml-tatli-vanilya-gurme-narenciye-muge-orkide-misk-p-1276159224?boutiqueId=61&merchantId=1194094"
     },
     {
+      "source": "trendyol",
+      "id": "810561180",
+      "name": "Yüksek Taban Beyaz Siyah Günlük Sneakers Ayakkabı",
+      "price": 1449.62,
+      "old_price": 2999.25,
+      "discount_pct": 51.7,
+      "url": "https://www.trendyol.com/mcdark/yuksek-taban-beyaz-siyah-gunluk-sneakers-ayakkabi-p-810561180?boutiqueId=61&merchantId=356964"
+    },
+    {
+      "source": "trendyol",
+      "id": "1103245976",
+      "name": "Caven III TDP 409170-01 Unisex Spor Ayakkabı",
+      "price": 2499.5,
+      "old_price": 4999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/puma/caven-iii-tdp-409170-01-unisex-spor-ayakkabi-p-1103245976?boutiqueId=61&merchantId=62"
+    },
+    {
       "source": "hepsiburada",
       "id": "HBCV0000HZDCAW",
       "name": "Mango Tokalı Cepli Omuz Çantası",
@@ -108,36 +126,9 @@
       "old_price": 1599.99,
       "discount_pct": 40.0,
       "url": "https://www.trendyol.com/mavi/kahverengi-omuz-cantasi-1913976-70230-p-1244533276?boutiqueId=61&merchantId=63"
-    },
-    {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ4NTK",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
-    },
-    {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ55Z5",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ55Z5"
     }
   ],
   "price_drops": [
-    {
-      "source": "trendyol",
-      "id": "1195087099",
-      "name": "Daısy Kadın Kürklü Kaz Tüyü Parlak Şişme Mont Siyah",
-      "price": 6399.99,
-      "previous_price": 6799.99,
-      "discount_pct": 20.0,
-      "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814"
-    },
     {
       "source": "trendyol",
       "id": "878842175",
@@ -155,15 +146,6 @@
       "previous_price": 9390.65,
       "discount_pct": 10.6,
       "url": "https://www.trendyol.com/homend/alex-10-moplu-ve-haritalamali-10-kpa-akilli-robot-supurge-beyaz-p-1200113123?boutiqueId=61&merchantId=230835"
-    },
-    {
-      "source": "trendyol",
-      "id": "992137893",
-      "name": "5000 Serisi Islak Kuru Robot Süpürge, Yüksek Emiş Gücü, Otomatik Boşaltma, Beyaz, XU5100/20",
-      "price": 21596.77,
-      "previous_price": 21646.95,
-      "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/philips/5000-serisi-islak-kuru-robot-supurge-yuksek-emis-gucu-otomatik-bosaltma-beyaz-xu5100-20-p-992137893?boutiqueId=61&merchantId=175661"
     },
     {
       "source": "trendyol",
@@ -199,25 +181,7 @@
       "price": 503.23,
       "previous_price": 506.7,
       "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286"
-    },
-    {
-      "source": "trendyol",
-      "id": "1256653326",
-      "name": "WiFi Destekli El Oyun Konsolu J50 R36 Plus Versiyon | 15.000+ Oyun | YouTube, Video ve Müzik Oynatıcı | Taşınabilir Retro Oyun Konsolu",
-      "price": 2589.0,
-      "previous_price": 2600.1,
-      "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/omaze/wifi-destekli-el-oyun-konsolu-j50-r36-plus-versiyon-15-000-oyun-youtube-video-ve-muzik-oynatici-tasinabilir-retro-oyun-konsolu-p-1256653326?boutiqueId=61&merchantId=136965"
-    },
-    {
-      "source": "trendyol",
-      "id": "1257114488",
-      "name": "WiFi Destekli El Oyun Konsolu J50 R36 Plus Versiyon | 15.000+ Oyun | YouTube, Video ve Müzik Oynatıcı | Taşınabilir Retro Oyun Konsolu",
-      "price": 2599.0,
-      "previous_price": 2600.1,
-      "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/omaze/wifi-destekli-el-oyun-konsolu-j50-r36-plus-versiyon-15-000-oyun-youtube-video-ve-muzik-oynatici-tasinabilir-retro-oyun-konsolu-p-1257114488?boutiqueId=61&merchantId=136965"
+      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
     },
     {
       "source": "trendyol",
@@ -227,6 +191,15 @@
       "previous_price": 2869.0,
       "discount_pct": 10.0,
       "url": "https://www.trendyol.com/teknodrone/kablosuz-cift-kollu-oyun-konsolu-30-000-oyunlu-retro-4k-hdmi-uyumlu-53-emulatorlu-1080p-goruntu-2-4g-gaming-atari-p-1204811934?boutiqueId=61&merchantId=136965"
+    },
+    {
+      "source": "trendyol",
+      "id": "1256653326",
+      "name": "WiFi Destekli El Oyun Konsolu J50 R36 Plus Versiyon | 15.000+ Oyun | YouTube, Video ve Müzik Oynatıcı | Taşınabilir Retro Oyun Konsolu",
+      "price": 2589.0,
+      "previous_price": 2600.1,
+      "discount_pct": 10.0,
+      "url": "https://www.trendyol.com/omaze/wifi-destekli-el-oyun-konsolu-j50-r36-plus-versiyon-15-000-oyun-youtube-video-ve-muzik-oynatici-tasinabilir-retro-oyun-konsolu-p-1256653326?boutiqueId=61&merchantId=136965"
     }
   ]
 }

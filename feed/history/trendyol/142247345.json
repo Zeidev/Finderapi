@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "142247345",
+  "name": "Kadın Parfüm - Favori Hafif Ve Kalıcı Pudramsı Meyve Çiçek Koku 50 ml",
+  "url": "https://www.trendyol.com/duke-nickle/kadin-parfum-favori-hafif-ve-kalici-pudramsi-meyve-cicek-koku-50-ml-p-142247345?boutiqueId=61&merchantId=1992",
+  "history": [
+    {
+      "at": "2026-12-29T19:28:18+00:00",
+      "price": 305.15,
+      "old_price": 359.0,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 305.15,
+    "all_time_high": 305.15,
+    "avg_price": 305.15,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}
