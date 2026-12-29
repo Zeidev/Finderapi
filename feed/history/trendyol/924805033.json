@@ -15,6 +15,17 @@
         "Süper Fırsat Ürünü",
         "Bugün Fiyatı Düşenler"
       ]
+    },
+    {
+      "at": "2026-12-29T11:54:01+00:00",
+      "price": 456.11,
+      "old_price": 536.6,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
     }
   ],
   "episodes": [
@@ -22,14 +33,14 @@
       "started_at": "2026-12-28T21:17:53+00:00",
       "ended_at": null,
       "max_discount_pct": 15.0,
-      "last_seen_at": "2026-12-29T03:50:49+00:00"
+      "last_seen_at": "2026-12-29T11:54:01+00:00"
     }
   ],
   "analysis": {
     "all_time_low": 451.92,
-    "all_time_high": 451.92,
-    "avg_price": 451.92,
-    "price_changes": 1,
+    "all_time_high": 456.11,
+    "avg_price": 454.01,
+    "price_changes": 2,
     "discount_count": 1,
     "active_discount": true,
     "avg_discount_pct": 15.0,

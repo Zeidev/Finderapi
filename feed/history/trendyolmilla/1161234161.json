@@ -1,0 +1,37 @@
+{
+  "source": "trendyolmilla",
+  "id": "1161234161",
+  "name": "Taş Tok %100 Pamuk Ön ve Kol Baskılı Oversize/Geniş Kesim Örme T-Shirt TWOAW27TS00047",
+  "url": "https://www.trendyol.com/trendyolmilla/tas-tok-100-pamuk-on-ve-kol-baskili-oversize-genis-kesim-orme-t-shirt-twoaw27ts00047-p-1161234161?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-29T11:54:01+00:00",
+      "price": 279.0,
+      "old_price": 369.0,
+      "discount_pct": 24.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T11:54:01+00:00",
+      "ended_at": null,
+      "max_discount_pct": 24.4,
+      "last_seen_at": "2026-12-29T11:54:01+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 279.0,
+    "all_time_high": 279.0,
+    "avg_price": 279.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 24.4,
+    "max_discount_pct": 24.4,
+    "last_discount_at": "2026-12-29T11:54:01+00:00"
+  }
+}

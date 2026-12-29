@@ -11,18 +11,37 @@
       "discount_pct": 30.0,
       "verified": false,
       "trust_signals": []
+    },
+    {
+      "at": "2026-12-29T11:54:01+00:00",
+      "price": 799.0,
+      "old_price": 899.0,
+      "discount_pct": 11.1,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
     }
   ],
-  "episodes": [],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T11:54:01+00:00",
+      "ended_at": null,
+      "max_discount_pct": 11.1,
+      "last_seen_at": "2026-12-29T11:54:01+00:00"
+    }
+  ],
   "analysis": {
-    "all_time_low": 1049.3,
+    "all_time_low": 799.0,
     "all_time_high": 1049.3,
-    "avg_price": 1049.3,
-    "price_changes": 1,
-    "discount_count": 0,
-    "active_discount": false,
-    "avg_discount_pct": 0,
-    "max_discount_pct": 0,
-    "last_discount_at": null
+    "avg_price": 924.15,
+    "price_changes": 2,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 11.1,
+    "max_discount_pct": 11.1,
+    "last_discount_at": "2026-12-29T11:54:01+00:00"
   }
 }

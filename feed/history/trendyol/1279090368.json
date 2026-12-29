@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1279090368",
+  "name": "Flr 1090 Kadın 6 cm Dolgu Topuklu Simli ve Krokodil Detaylı Spor Ayakkabı Sneaker",
+  "url": "https://www.trendyol.com/oksit/flr-1090-kadin-6-cm-dolgu-topuklu-simli-ve-krokodil-detayli-spor-ayakkabi-sneaker-p-1279090368?boutiqueId=61&merchantId=301588",
+  "history": [
+    {
+      "at": "2026-12-29T11:54:01+00:00",
+      "price": 1967.92,
+      "old_price": 2399.9,
+      "discount_pct": 18.0,
+      "verified": true,
+      "trust_signals": [
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T11:54:01+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.0,
+      "last_seen_at": "2026-12-29T11:54:01+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1967.92,
+    "all_time_high": 1967.92,
+    "avg_price": 1967.92,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.0,
+    "max_discount_pct": 18.0,
+    "last_discount_at": "2026-12-29T11:54:01+00:00"
+  }
+}

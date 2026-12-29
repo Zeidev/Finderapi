@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "1178741734",
+  "name": "Trident T701 7 Litre XXL Buharlı Airfryer Siyah",
+  "url": "https://www.trendyol.com/robo/trident-t701-7-litre-xxl-buharli-airfryer-siyah-p-1178741734?boutiqueId=61&merchantId=527455",
+  "history": [
+    {
+      "at": "2026-12-29T11:54:01+00:00",
+      "price": 3182.0,
+      "old_price": 4500.0,
+      "discount_pct": 29.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "Bugün Fiyatı Düşenler",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T11:54:01+00:00",
+      "ended_at": null,
+      "max_discount_pct": 29.3,
+      "last_seen_at": "2026-12-29T11:54:01+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3182.0,
+    "all_time_high": 3182.0,
+    "avg_price": 3182.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 29.3,
+    "max_discount_pct": 29.3,
+    "last_discount_at": "2026-12-29T11:54:01+00:00"
+  }
+}

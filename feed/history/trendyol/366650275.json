@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "366650275",
+  "name": "Ka6 Angel Woman Kadın Parfümü - Özel Kutulu Etkili Ve Uzun Süre Kalıcı 55 ml",
+  "url": "https://www.trendyol.com/le-passion-perfume/ka6-angel-woman-kadin-parfumu-ozel-kutulu-etkili-ve-uzun-sure-kalici-55-ml-p-366650275?boutiqueId=61&merchantId=1193953",
+  "history": [
+    {
+      "at": "2026-12-29T11:54:01+00:00",
+      "price": 250.84,
+      "old_price": 300.84,
+      "discount_pct": 16.6,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T11:54:01+00:00",
+      "ended_at": null,
+      "max_discount_pct": 16.6,
+      "last_seen_at": "2026-12-29T11:54:01+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 250.84,
+    "all_time_high": 250.84,
+    "avg_price": 250.84,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 16.6,
+    "max_discount_pct": 16.6,
+    "last_discount_at": "2026-12-29T11:54:01+00:00"
+  }
+}

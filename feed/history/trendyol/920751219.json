@@ -14,23 +14,31 @@
         "Son 30 Günün En Düşük Fiyatı",
         "super-deal"
       ]
+    },
+    {
+      "at": "2026-12-29T11:54:01+00:00",
+      "price": 980.0,
+      "old_price": 1400.0,
+      "discount_pct": 30.0,
+      "verified": false,
+      "trust_signals": []
     }
   ],
   "episodes": [
     {
       "started_at": "2026-12-27T00:16:56+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-29T11:54:01+00:00",
       "max_discount_pct": 39.4,
-      "last_seen_at": "2026-12-29T03:50:49+00:00"
+      "last_seen_at": "2026-12-29T11:54:01+00:00"
     }
   ],
   "analysis": {
     "all_time_low": 549.9,
-    "all_time_high": 549.9,
-    "avg_price": 549.9,
-    "price_changes": 1,
+    "all_time_high": 980.0,
+    "avg_price": 764.95,
+    "price_changes": 2,
     "discount_count": 1,
-    "active_discount": true,
+    "active_discount": false,
     "avg_discount_pct": 39.4,
     "max_discount_pct": 39.4,
     "last_discount_at": "2026-12-27T00:16:56+00:00"

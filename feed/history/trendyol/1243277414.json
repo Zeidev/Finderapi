@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1243277414",
+  "name": "Yün Karışımlı Fermuarlı Cepli Balıksırtı Desenli Dik Yaka Reglan Kollu Oversize Ceket",
+  "url": "https://www.trendyol.com/koton/yun-karisimli-fermuarli-cepli-baliksirti-desenli-dik-yaka-reglan-kollu-oversize-ceket-p-1243277414?boutiqueId=61&merchantId=637",
+  "history": [
+    {
+      "at": "2026-12-29T11:54:01+00:00",
+      "price": 1749.99,
+      "old_price": 2499.99,
+      "discount_pct": 30.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T11:54:01+00:00",
+      "ended_at": null,
+      "max_discount_pct": 30.0,
+      "last_seen_at": "2026-12-29T11:54:01+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1749.99,
+    "all_time_high": 1749.99,
+    "avg_price": 1749.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 30.0,
+    "max_discount_pct": 30.0,
+    "last_discount_at": "2026-12-29T11:54:01+00:00"
+  }
+}
