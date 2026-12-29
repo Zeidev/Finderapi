@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "987847941",
+  "name": "Su Yolu Desenli Kapitone Oversize Düğmeli Mont",
+  "url": "https://www.trendyol.com/fullamoda/su-yolu-desenli-kapitone-oversize-dugmeli-mont-p-987847941?boutiqueId=61&merchantId=107516",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 899.99,
+      "old_price": 999.99,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 899.99,
+    "all_time_high": 899.99,
+    "avg_price": 899.99,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

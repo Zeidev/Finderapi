@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "1210302765",
+  "name": "3D Pandora Pro 30.000 Oyunlu RGB Işıklı Arcade Oyun Konsolu 2 Kişilik HDMI TV Bağlantılı",
+  "url": "https://www.trendyol.com/schitec/3d-pandora-pro-30-000-oyunlu-rgb-isikli-arcade-oyun-konsolu-2-kisilik-hdmi-tv-baglantili-p-1210302765?boutiqueId=61&merchantId=126501",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 9948.67,
+      "old_price": 12164.79,
+      "discount_pct": 18.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T03:50:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.2,
+      "last_seen_at": "2026-12-29T03:50:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 9948.67,
+    "all_time_high": 9948.67,
+    "avg_price": 9948.67,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.2,
+    "max_discount_pct": 18.2,
+    "last_discount_at": "2026-12-29T03:50:49+00:00"
+  }
+}

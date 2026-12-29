@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1206070180",
+  "name": "16-BU0021NT OmniBook 3 Intel Core 5-315 8 GB DDR5 512 GB SSD 16 inç Windows 11 Home Dizüstü Bilgisayar DX9T0EA",
+  "url": "https://www.trendyol.com/hp/16-bu0021nt-omnibook-3-intel-core-5-315-8-gb-ddr5-512-gb-ssd-16-inc-windows-11-home-dizustu-bilgisayar-dx9t0ea-p-1206070180?boutiqueId=689770&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 31897.05,
+      "old_price": 35439.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T03:50:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2026-12-29T03:50:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 31897.05,
+    "all_time_high": 31897.05,
+    "avg_price": 31897.05,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2026-12-29T03:50:49+00:00"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1015243251",
+  "name": "Fularlı(degişkenlik göstermektedir)Fermuarlı Ve Çıtçıt Kapamalı Shopper El Ve Omuz Çantası",
+  "url": "https://www.trendyol.com/mystobag/fularli-degiskenlik-gostermektedir-fermuarli-ve-citcit-kapamali-shopper-el-ve-omuz-cantasi-p-1015243251?boutiqueId=61&merchantId=1141564",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 151.46,
+      "old_price": 178.19,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T03:50:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-29T03:50:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 151.46,
+    "all_time_high": 151.46,
+    "avg_price": 151.46,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-29T03:50:49+00:00"
+  }
+}

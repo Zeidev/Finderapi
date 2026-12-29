@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:17:53+00:00",
+  "generated_at": "2026-12-29T03:50:49+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 104,
+    "deal_count": 101,
     "verified_count": 51,
-    "products_tracked": 377,
-    "avg_discount_pct": 19.4,
-    "price_drop_count": 5
+    "products_tracked": 395,
+    "avg_discount_pct": 21.1,
+    "price_drop_count": 4
   },
   "by_source": {
     "trendyol": {
-      "deals": 72,
-      "verified": 46,
-      "avg_discount_pct": 20.2,
-      "max_discount_pct": 85.0,
-      "average_rating": 4.3
+      "deals": 67,
+      "verified": 44,
+      "avg_discount_pct": 22.4,
+      "max_discount_pct": 60.0,
+      "average_rating": 4.2
     },
     "hepsiburada": {
       "deals": 27,
@@ -29,22 +29,22 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 5,
-      "verified": 5,
-      "avg_discount_pct": 13.1,
-      "max_discount_pct": 17.1,
-      "average_rating": 4.0
+      "deals": 7,
+      "verified": 7,
+      "avg_discount_pct": 18.9,
+      "max_discount_pct": 30.1,
+      "average_rating": 3.8
     }
   },
   "top_discounts": [
     {
       "source": "trendyol",
-      "id": "1274421605",
-      "name": "Gold Aura Parfüm EDP 50 ml",
-      "price": 1499.0,
-      "old_price": 10000.0,
-      "discount_pct": 85.0,
-      "url": "https://www.trendyol.com/the-touch-by-seda-altin/gold-aura-parfum-edp-50-ml-p-1274421605?boutiqueId=61&merchantId=285256"
+      "id": "1120722567",
+      "name": "Konos Speed Trail ATR Kadın Ayakkabı",
+      "price": 7799.96,
+      "old_price": 19499.9,
+      "discount_pct": 60.0,
+      "url": "https://www.trendyol.com/columbia/konos-speed-trail-atr-kadin-ayakkabi-p-1120722567?boutiqueId=61&merchantId=492363"
     },
     {
       "source": "trendyol",
@@ -66,6 +66,15 @@
     },
     {
       "source": "trendyol",
+      "id": "1276144391",
+      "name": "Fortune Edp Kadın Parfüm 50ml | Vanilya-Çiçeksi-Amber | Narenciye, Paçuli, Sedir, Sandal",
+      "price": 549.0,
+      "old_price": 1199.0,
+      "discount_pct": 54.2,
+      "url": "https://www.trendyol.com/illusione/fortune-edp-kadin-parfum-50ml-vanilya-ciceksi-amber-narenciye-paculi-sedir-sandal-p-1276144391?boutiqueId=61&merchantId=1194094"
+    },
+    {
+      "source": "trendyol",
       "id": "1276159224",
       "name": "Lumiére Edp Kadın Parfüm 50ml | Tatlı - Vanilya - Gurme | Narenciye, Müge, Orkide, Misk",
       "price": 549.0,
@@ -75,21 +84,21 @@
     },
     {
       "source": "trendyol",
-      "id": "1083994298",
-      "name": "Doré EDP Kadın Parfüm 50ml | Tatlı-Gurme-Çiçeksi | Karamel, Yasemin, Vanilya",
-      "price": 549.0,
-      "old_price": 1199.0,
-      "discount_pct": 54.2,
-      "url": "https://www.trendyol.com/illusione/dore-edp-kadin-parfum-50ml-tatli-gurme-ciceksi-karamel-yasemin-vanilya-p-1083994298?boutiqueId=61&merchantId=1194094"
+      "id": "1103245976",
+      "name": "Caven III TDP 409170-01 Unisex Spor Ayakkabı",
+      "price": 2499.5,
+      "old_price": 4999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/puma/caven-iii-tdp-409170-01-unisex-spor-ayakkabi-p-1103245976?boutiqueId=61&merchantId=62"
     },
     {
       "source": "trendyol",
-      "id": "1200094427",
-      "name": "Siyah Çift Taraflı Mont",
-      "price": 7999.5,
-      "old_price": 15999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
+      "id": "935540628",
+      "name": "Kadın Beyaz Buz Sneaker Günlük Spor Ayakkabı 041-2",
+      "price": 549.9,
+      "old_price": 1039.92,
+      "discount_pct": 47.1,
+      "url": "https://www.trendyol.com/solazer/kadin-beyaz-buz-sneaker-gunluk-spor-ayakkabi-041-2-p-935540628?boutiqueId=61&merchantId=256998"
     },
     {
       "source": "hepsiburada",
@@ -117,27 +126,9 @@
       "old_price": 907.51,
       "discount_pct": 39.4,
       "url": "https://www.trendyol.com/solazer/kadin-beyaz-siyah-sneaker-gunluk-spor-ayakkabi-044-p-920751219?boutiqueId=61&merchantId=256998"
-    },
-    {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ4NTK",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
     }
   ],
   "price_drops": [
-    {
-      "source": "trendyol",
-      "id": "1195087099",
-      "name": "Daısy Kadın Kürklü Kaz Tüyü Parlak Şişme Mont Siyah",
-      "price": 6399.99,
-      "previous_price": 6799.99,
-      "discount_pct": 20.0,
-      "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814"
-    },
     {
       "source": "trendyol",
       "id": "898899085",

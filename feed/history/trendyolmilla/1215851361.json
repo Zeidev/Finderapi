@@ -1,0 +1,37 @@
+{
+  "source": "trendyolmilla",
+  "id": "1215851361",
+  "name": "Mavi Sarı Renk Bloklu Reglan Kol Beyzbol Örme T-Shirt TWOAW27TS00123",
+  "url": "https://www.trendyol.com/trendyolmilla/mavi-sari-renk-bloklu-reglan-kol-beyzbol-orme-t-shirt-twoaw27ts00123-p-1215851361?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 209.0,
+      "old_price": 299.0,
+      "discount_pct": 30.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T03:50:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 30.1,
+      "last_seen_at": "2026-12-29T03:50:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 209.0,
+    "all_time_high": 209.0,
+    "avg_price": 209.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 30.1,
+    "max_discount_pct": 30.1,
+    "last_discount_at": "2026-12-29T03:50:49+00:00"
+  }
+}

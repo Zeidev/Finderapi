@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1076499015",
+  "name": "Kadın Süet Kahve Kilit Charm Detaylı El Omuz ve Çapraz Çanta Alice",
+  "url": "https://www.trendyol.com/nothing/kadin-suet-kahve-kilit-charm-detayli-el-omuz-ve-capraz-canta-alice-p-1076499015?boutiqueId=61&merchantId=212074",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 663.2,
+      "old_price": 829.0,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T03:50:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-29T03:50:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 663.2,
+    "all_time_high": 663.2,
+    "avg_price": 663.2,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-29T03:50:49+00:00"
+  }
+}

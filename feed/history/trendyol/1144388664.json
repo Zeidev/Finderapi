@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1144388664",
+  "name": "Elvira Siyah Kadın El ve Omuz Çantası",
+  "url": "https://www.trendyol.com/matmazel/elvira-siyah-kadin-el-ve-omuz-cantasi-p-1144388664?boutiqueId=61&merchantId=789941",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 1399.3,
+      "old_price": 1999.0,
+      "discount_pct": 30.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T03:50:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 30.0,
+      "last_seen_at": "2026-12-29T03:50:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1399.3,
+    "all_time_high": 1399.3,
+    "avg_price": 1399.3,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 30.0,
+    "max_discount_pct": 30.0,
+    "last_discount_at": "2026-12-29T03:50:49+00:00"
+  }
+}

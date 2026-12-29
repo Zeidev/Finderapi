@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1074514688",
+  "name": "kahverengi fermuarlı oval mini el ve omuz çantası",
+  "url": "https://www.trendyol.com/zealous/kahverengi-fermuarli-oval-mini-el-ve-omuz-cantasi-p-1074514688?boutiqueId=61&merchantId=1139338",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 292.25,
+      "old_price": 334.99,
+      "discount_pct": 12.8,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T03:50:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.8,
+      "last_seen_at": "2026-12-29T03:50:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 292.25,
+    "all_time_high": 292.25,
+    "avg_price": 292.25,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.8,
+    "max_discount_pct": 12.8,
+    "last_discount_at": "2026-12-29T03:50:49+00:00"
+  }
+}

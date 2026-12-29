@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1230998917",
+  "name": "Kadın Siyah Su İtici Kaz Tüyü Mont 6K2TM84035",
+  "url": "https://www.trendyol.com/greyder/kadin-siyah-su-itici-kaz-tuyu-mont-6k2tm84035-p-1230998917?boutiqueId=61&merchantId=106365",
+  "history": [
+    {
+      "at": "2026-12-29T03:50:49+00:00",
+      "price": 9999.9,
+      "old_price": 12999.9,
+      "discount_pct": 23.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-29T03:50:49+00:00",
+      "ended_at": null,
+      "max_discount_pct": 23.1,
+      "last_seen_at": "2026-12-29T03:50:49+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 9999.9,
+    "all_time_high": 9999.9,
+    "avg_price": 9999.9,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 23.1,
+    "max_discount_pct": 23.1,
+    "last_discount_at": "2026-12-29T03:50:49+00:00"
+  }
+}
