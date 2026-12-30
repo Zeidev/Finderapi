@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "37548254",
+  "name": "Kadın Buz Mor Sneaker 0012072",
+  "url": "https://www.trendyol.com/riccon/kadin-buz-mor-sneaker-0012072-p-37548254?boutiqueId=61&merchantId=180000",
+  "history": [
+    {
+      "at": "2026-12-30T21:45:02+00:00",
+      "price": 1210.4,
+      "old_price": 1424.0,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1210.4,
+    "all_time_high": 1210.4,
+    "avg_price": 1210.4,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

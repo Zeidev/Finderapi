@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1088293849",
+  "name": "Power Of You EDP 30 ml Kadın Parfüm 3614274752038",
+  "url": "https://www.trendyol.com/emporio-armani/power-of-you-edp-30-ml-kadin-parfum-3614274752038-p-1088293849?boutiqueId=61&merchantId=236420",
+  "history": [
+    {
+      "at": "2026-12-30T21:45:02+00:00",
+      "price": 3045.0,
+      "old_price": 4350.0,
+      "discount_pct": 30.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 3045.0,
+    "all_time_high": 3045.0,
+    "avg_price": 3045.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

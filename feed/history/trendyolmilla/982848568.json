@@ -1,0 +1,39 @@
+{
+  "source": "trendyolmilla",
+  "id": "982848568",
+  "name": "Bordo Bağlama Detaylı Hafif Transparan Yumuşak Hisli Boho Gömlek TWOAW26GO00111",
+  "url": "https://www.trendyol.com/trendyolmilla/bordo-baglama-detayli-hafif-transparan-yumusak-hisli-boho-gomlek-twoaw26go00111-p-982848568?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-30T21:45:02+00:00",
+      "price": 686.99,
+      "old_price": 769.0,
+      "discount_pct": 10.7,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Son 10 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T21:45:02+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.7,
+      "last_seen_at": "2026-12-30T21:45:02+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 686.99,
+    "all_time_high": 686.99,
+    "avg_price": 686.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.7,
+    "max_discount_pct": 10.7,
+    "last_discount_at": "2026-12-30T21:45:02+00:00"
+  }
+}

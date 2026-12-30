@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T15:41:47+00:00",
+  "generated_at": "2026-12-30T21:45:02+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 111,
-    "verified_count": 55,
-    "products_tracked": 469,
-    "avg_discount_pct": 21.8,
+    "deal_count": 112,
+    "verified_count": 49,
+    "products_tracked": 475,
+    "avg_discount_pct": 20.4,
     "price_drop_count": 8
   },
   "by_source": {
     "trendyol": {
-      "deals": 74,
-      "verified": 45,
-      "avg_discount_pct": 23.2,
-      "max_discount_pct": 60.0,
+      "deals": 73,
+      "verified": 37,
+      "avg_discount_pct": 21.3,
+      "max_discount_pct": 58.9,
       "average_rating": 4.3
     },
     "hepsiburada": {
@@ -29,23 +29,14 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 10,
-      "verified": 10,
-      "avg_discount_pct": 20.1,
+      "deals": 12,
+      "verified": 12,
+      "avg_discount_pct": 18.9,
       "max_discount_pct": 30.1,
-      "average_rating": 4.2
+      "average_rating": 4.1
     }
   },
   "top_discounts": [
-    {
-      "source": "trendyol",
-      "id": "1120722567",
-      "name": "Konos Speed Trail ATR Kadın Ayakkabı",
-      "price": 7799.96,
-      "old_price": 19499.9,
-      "discount_pct": 60.0,
-      "url": "https://www.trendyol.com/columbia/konos-speed-trail-atr-kadin-ayakkabi-p-1120722567?boutiqueId=61&merchantId=492363"
-    },
     {
       "source": "trendyol",
       "id": "458904548",
@@ -57,75 +48,84 @@
     },
     {
       "source": "trendyol",
-      "id": "1276159224",
-      "name": "Lumiére Edp Kadın Parfüm 50ml | Tatlı - Vanilya - Gurme | Narenciye, Müge, Orkide, Misk",
-      "price": 549.0,
-      "old_price": 1199.0,
-      "discount_pct": 54.2,
-      "url": "https://www.trendyol.com/illusione/lumiere-edp-kadin-parfum-50ml-tatli-vanilya-gurme-narenciye-muge-orkide-misk-p-1276159224?boutiqueId=61&merchantId=1194094"
-    },
-    {
-      "source": "trendyol",
-      "id": "844048329",
-      "name": "Mirage Edp Kadın Parfüm 50ml | Çiçeksi -Odunsu- Kremsi | Portakal Çiçeği, Sümbülteber, Vanilya, Misk",
-      "price": 549.0,
-      "old_price": 1199.0,
-      "discount_pct": 54.2,
-      "url": "https://www.trendyol.com/illusione/mirage-edp-kadin-parfum-50ml-ciceksi-odunsu-kremsi-portakal-cicegi-sumbulteber-vanilya-misk-p-844048329?boutiqueId=61&merchantId=1194094"
-    },
-    {
-      "source": "trendyol",
-      "id": "810561180",
-      "name": "Yüksek Taban Beyaz Siyah Günlük Sneakers Ayakkabı",
-      "price": 1449.62,
-      "old_price": 2999.25,
-      "discount_pct": 51.7,
-      "url": "https://www.trendyol.com/mcdark/yuksek-taban-beyaz-siyah-gunluk-sneakers-ayakkabi-p-810561180?boutiqueId=61&merchantId=356964"
-    },
-    {
-      "source": "trendyol",
-      "id": "772733279",
-      "name": "Exotic Kaos Extrait De Parfum 50 ml Kadın Parfümü",
-      "price": 1999.95,
-      "old_price": 3999.9,
+      "id": "905967963",
+      "name": "Kolej Yaka Çıtçıtlı Pamuk Astarlı Keten Karışımlı Ceket",
+      "price": 999.99,
+      "old_price": 1999.99,
       "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/selinbeauty/exotic-kaos-extrait-de-parfum-50-ml-kadin-parfumu-p-772733279?boutiqueId=61&merchantId=803797"
+      "url": "https://www.trendyol.com/defacto/kolej-yaka-citcitli-pamuk-astarli-keten-karisimli-ceket-p-905967963?boutiqueId=61&merchantId=1188"
     },
     {
       "source": "trendyol",
-      "id": "1189356145",
-      "name": "Kahverengi Suni Kürk Mont",
-      "price": 8999.5,
-      "old_price": 17999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/kahverengi-suni-kurk-mont-p-1189356145?boutiqueId=61&merchantId=267"
+      "id": "1193473449",
+      "name": "Orijinal Çok Gözlü Geniş İç Hacimli Su Geçirmez & Fermuarlı Yan Cepli Tote Bag | Ofis Okul Üniversite Spor İçin Askılı Anne Shopper Günlük Çok Amaçlı El Kol ve Omuz Çantası | Büyük Boy - 35x34x9 cm",
+      "price": 479.2,
+      "old_price": 879.2,
+      "discount_pct": 45.5,
+      "url": "https://www.trendyol.com/soho/orijinal-cok-gozlu-genis-ic-hacimli-su-gecirmez-fermuarli-yan-cepli-tote-bag-ofis-okul-universite-spor-icin-askili-anne-shopper-gunluk-cok-amacli-el-kol-ve-omuz-cantasi-buyuk-boy-35x34x9-cm-p-1193473449?boutiqueId=61&merchantId=352179"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZDCAW",
+      "name": "Mango Tokalı Cepli Omuz Çantası",
+      "price": 1299.99,
+      "old_price": 2299.99,
+      "discount_pct": 43.5,
+      "url": "https://www.hepsiburada.com/mango-tokali-cepli-omuz-cantasi-p-HBCV0000HZDCAW"
     },
     {
       "source": "trendyol",
-      "id": "1197056346",
-      "name": "Haki Mont",
-      "price": 6999.5,
-      "old_price": 13999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/haki-mont-p-1197056346?boutiqueId=61&merchantId=267"
+      "id": "971113110",
+      "name": "Orijinal Kadın Geniş Hacimli Shopper Su Geçirmez Paraşüt Kumaş Astarlı & Dayanıklı Fermuarlı Tote Bag Okul Üniversite İş Spor Seyahat Günlük Kullanım İçin Özel Tasarım Büyük Boy Omuz ve Kol Çantası",
+      "price": 577.12,
+      "old_price": 977.12,
+      "discount_pct": 40.9,
+      "url": "https://www.trendyol.com/pologrand-london/orijinal-kadin-genis-hacimli-shopper-su-gecirmez-parasut-kumas-astarli-dayanikli-fermuarli-tote-bag-okul-universite-is-spor-seyahat-gunluk-kullanim-icin-ozel-tasarim-buyuk-boy-omuz-ve-kol-cantasi-p-971113110?boutiqueId=61&merchantId=352179"
     },
     {
       "source": "trendyol",
-      "id": "1200094427",
-      "name": "Siyah Çift Taraflı Mont",
-      "price": 7999.5,
-      "old_price": 15999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
+      "id": "1215816050",
+      "name": "Regular Fit Su İtici Kapitone Fermuarlı Mont",
+      "price": 1559.99,
+      "old_price": 2599.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
     },
     {
       "source": "trendyol",
-      "id": "1172457911",
-      "name": "Dondurma Makinesi - Otomatik Karıştırma Sistemi - Evde Külahlı Kolay Dondurma Hazırlama ,20-25 Dakikada Pratik Servis - Ev Tipi Kullanımı İçin Kompakt Tasarım - BPA’sız Çelik ve Geniş Hazne",
-      "price": 6499.0,
-      "old_price": 11999.0,
-      "discount_pct": 45.8,
-      "url": "https://www.trendyol.com/mkio/dondurma-makinesi-otomatik-karistirma-sistemi-evde-kulahli-kolay-dondurma-hazirlama-20-25-dakikada-pratik-servis-ev-tipi-kullanimi-icin-kompakt-tasarim-bpa-siz-celik-ve-genis-hazne-p-1172457911?boutiqueId=61&merchantId=1127666"
+      "id": "2851636",
+      "name": "Si Eau de Parfüm Çiçeksi Şipre 30 ml Kadın Parfüm 3605521816511",
+      "price": 3030.0,
+      "old_price": 5050.0,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/giorgio-armani/si-eau-de-parfum-ciceksi-sipre-30-ml-kadin-parfum-3605521816511-p-2851636?boutiqueId=61&merchantId=236420"
+    },
+    {
+      "source": "trendyol",
+      "id": "4569760",
+      "name": "Mon Paris EDP 30 ml Kadın Parfüm 3614270561665",
+      "price": 3090.0,
+      "old_price": 5150.0,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/yves-saint-laurent/mon-paris-edp-30-ml-kadin-parfum-3614270561665-p-4569760?boutiqueId=61&merchantId=236430"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZ4NTK",
+      "name": "Mango Kids Kapüşonlu kapitone anorak",
+      "price": 1099.99,
+      "old_price": 1799.99,
+      "discount_pct": 38.9,
+      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
+    },
+    {
+      "source": "hepsiburada",
+      "id": "HBCV0000HZ55Z5",
+      "name": "Mango Kids Kapüşonlu kapitone anorak",
+      "price": 1099.99,
+      "old_price": 1799.99,
+      "discount_pct": 38.9,
+      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ55Z5"
     }
   ],
   "price_drops": [
@@ -140,12 +140,12 @@
     },
     {
       "source": "trendyol",
-      "id": "878842175",
-      "name": "Amour Infini EDP Kadın Parfüm 50 ml|Çiçeksi|Frenk Üzümü, Bergamot, Yasemin, Portakal Çiçeği, Vanilya",
-      "price": 799.0,
-      "previous_price": 1049.3,
-      "discount_pct": 11.1,
-      "url": "https://www.trendyol.com/pierre-cardin/amour-infini-edp-kadin-parfum-50-ml-ciceksi-frenk-uzumu-bergamot-yasemin-portakal-cicegi-vanilya-p-878842175?boutiqueId=61&merchantId=1124648"
+      "id": "1195087099",
+      "name": "Daısy Kadın Kürklü Kaz Tüyü Parlak Şişme Mont Siyah",
+      "price": 6399.99,
+      "previous_price": 6799.99,
+      "discount_pct": 20.0,
+      "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814"
     },
     {
       "source": "trendyol",
@@ -194,12 +194,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1230829048",
-      "name": "Air Pro 5 ANC Bluetooth Kablosuz Kulaklık – Aktif Gürültü Engelleme, Dokunmatik Kontrol, USB-C Şarj Kutusu, iOS ve Android Uyumlu",
-      "price": 989.0,
-      "previous_price": 990.0,
+      "id": "1204295697",
+      "name": "Kablosuz Çift Kollu Retro Oyun Konsolu 30.000+ Oyunlu 53 Emülatörlü 1080P Görüntü 4K HDMI Uyumlu 2.4G Gaming Atari",
+      "price": 2869.0,
+      "previous_price": 2954.0,
       "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/tarcin/air-pro-5-anc-bluetooth-kablosuz-kulaklik-aktif-gurultu-engelleme-dokunmatik-kontrol-usb-c-sarj-kutusu-ios-ve-android-uyumlu-p-1230829048?boutiqueId=61&merchantId=953397"
+      "url": "https://www.trendyol.com/omaze/kablosuz-cift-kollu-retro-oyun-konsolu-30-000-oyunlu-53-emulatorlu-1080p-goruntu-4k-hdmi-uyumlu-2-4g-gaming-atari-p-1204295697?boutiqueId=61&merchantId=136965"
     }
   ]
 }
