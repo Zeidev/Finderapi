@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1198018101",
+  "name": "İÇİ KÜRKLÜ KADIN MONT",
+  "url": "https://www.trendyol.com/velline/ici-kurklu-kadin-mont-p-1198018101?boutiqueId=61&merchantId=719628",
+  "history": [
+    {
+      "at": "2026-12-30T07:32:44+00:00",
+      "price": 819.99,
+      "old_price": 959.99,
+      "discount_pct": 14.6,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T07:32:44+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.6,
+      "last_seen_at": "2026-12-30T07:32:44+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 819.99,
+    "all_time_high": 819.99,
+    "avg_price": 819.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.6,
+    "max_discount_pct": 14.6,
+    "last_discount_at": "2026-12-30T07:32:44+00:00"
+  }
+}

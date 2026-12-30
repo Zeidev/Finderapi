@@ -1,0 +1,35 @@
+{
+  "source": "trendyol",
+  "id": "1188946593",
+  "name": "Kadın Deri Efektli Shopper Çanta",
+  "url": "https://www.trendyol.com/parfois/kadin-deri-efektli-shopper-canta-p-1188946593?boutiqueId=61&merchantId=1041846",
+  "history": [
+    {
+      "at": "2026-12-30T07:32:44+00:00",
+      "price": 1499.99,
+      "old_price": 2099.99,
+      "discount_pct": 28.6,
+      "verified": true,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T07:32:44+00:00",
+      "ended_at": null,
+      "max_discount_pct": 28.6,
+      "last_seen_at": "2026-12-30T07:32:44+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1499.99,
+    "all_time_high": 1499.99,
+    "avg_price": 1499.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 28.6,
+    "max_discount_pct": 28.6,
+    "last_discount_at": "2026-12-30T07:32:44+00:00"
+  }
+}

@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:55:46+00:00",
+  "generated_at": "2026-12-30T07:32:44+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 108,
-    "verified_count": 56,
-    "products_tracked": 442,
-    "avg_discount_pct": 20.8,
-    "price_drop_count": 6
+    "deal_count": 100,
+    "verified_count": 53,
+    "products_tracked": 455,
+    "avg_discount_pct": 21.5,
+    "price_drop_count": 7
   },
   "by_source": {
     "trendyol": {
-      "deals": 70,
-      "verified": 45,
-      "avg_discount_pct": 21.9,
+      "deals": 60,
+      "verified": 40,
+      "avg_discount_pct": 23.2,
       "max_discount_pct": 85.0,
-      "average_rating": 4.3
+      "average_rating": 4.2
     },
     "hepsiburada": {
       "deals": 27,
@@ -29,11 +29,11 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 11,
-      "verified": 11,
-      "avg_discount_pct": 19.6,
+      "deals": 13,
+      "verified": 13,
+      "avg_discount_pct": 19.8,
       "max_discount_pct": 30.1,
-      "average_rating": 4.1
+      "average_rating": 4.2
     }
   },
   "top_discounts": [
@@ -48,12 +48,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1220126766",
-      "name": "Kadın Koyu Haki Kapüşonlu Çıtçıt Kapamalı Kapitone Uzun Kaban 50328177-VR111",
-      "price": 2951.98,
-      "old_price": 7999.95,
-      "discount_pct": 63.1,
-      "url": "https://www.trendyol.com/u-s-polo-assn/kadin-koyu-haki-kapusonlu-citcit-kapamali-kapitone-uzun-kaban-50328177-vr111-p-1220126766?boutiqueId=61&merchantId=163"
+      "id": "982791513",
+      "name": "EVENA - Kadın Küçük Boy Kahverengi Tek Bölmeli Çıkarılabilir Ayarlı Çapraz Askılı Omuz Çantası",
+      "price": 3662.59,
+      "old_price": 9898.9,
+      "discount_pct": 63.0,
+      "url": "https://www.trendyol.com/aldo/evena-kadin-kucuk-boy-kahverengi-tek-bolmeli-cikarilabilir-ayarli-capraz-askili-omuz-cantasi-p-982791513?boutiqueId=61&merchantId=430075"
     },
     {
       "source": "trendyol",
@@ -63,15 +63,6 @@
       "old_price": 27999.0,
       "discount_pct": 58.9,
       "url": "https://www.trendyol.com/xiaomi/mi-robot-vacuum-s10t-8000pa-akilli-robot-supurge-p-458904548?boutiqueId=61&merchantId=984136"
-    },
-    {
-      "source": "trendyol",
-      "id": "844048329",
-      "name": "Mirage Edp Kadın Parfüm 50ml | Çiçeksi -Odunsu- Kremsi | Portakal Çiçeği, Sümbülteber, Vanilya, Misk",
-      "price": 549.0,
-      "old_price": 1199.0,
-      "discount_pct": 54.2,
-      "url": "https://www.trendyol.com/illusione/mirage-edp-kadin-parfum-50ml-ciceksi-odunsu-kremsi-portakal-cicegi-sumbulteber-vanilya-misk-p-844048329?boutiqueId=61&merchantId=1194094"
     },
     {
       "source": "trendyol",
@@ -101,6 +92,15 @@
       "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
     },
     {
+      "source": "trendyol",
+      "id": "1193473449",
+      "name": "Orijinal Çok Gözlü Geniş İç Hacimli Su Geçirmez & Fermuarlı Yan Cepli Tote Bag | Ofis Okul Üniversite Spor İçin Askılı Anne Shopper Günlük Çok Amaçlı El Kol ve Omuz Çantası | Büyük Boy - 35x34x9 cm",
+      "price": 479.2,
+      "old_price": 879.2,
+      "discount_pct": 45.5,
+      "url": "https://www.trendyol.com/soho/orijinal-cok-gozlu-genis-ic-hacimli-su-gecirmez-fermuarli-yan-cepli-tote-bag-ofis-okul-universite-spor-icin-askili-anne-shopper-gunluk-cok-amacli-el-kol-ve-omuz-cantasi-buyuk-boy-35x34x9-cm-p-1193473449?boutiqueId=61&merchantId=352179"
+    },
+    {
       "source": "hepsiburada",
       "id": "HBCV0000HZDCAW",
       "name": "Mango Tokalı Cepli Omuz Çantası",
@@ -110,33 +110,42 @@
       "url": "https://www.hepsiburada.com/mango-tokali-cepli-omuz-cantasi-p-HBCV0000HZDCAW"
     },
     {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ4NTK",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ4NTK"
+      "source": "trendyol",
+      "id": "971113110",
+      "name": "Orijinal Kadın Geniş Hacimli Shopper Su Geçirmez Paraşüt Kumaş Astarlı & Dayanıklı Fermuarlı Tote Bag Okul Üniversite İş Spor Seyahat Günlük Kullanım İçin Özel Tasarım Büyük Boy Omuz ve Kol Çantası",
+      "price": 577.12,
+      "old_price": 977.12,
+      "discount_pct": 40.9,
+      "url": "https://www.trendyol.com/pologrand-london/orijinal-kadin-genis-hacimli-shopper-su-gecirmez-parasut-kumas-astarli-dayanikli-fermuarli-tote-bag-okul-universite-is-spor-seyahat-gunluk-kullanim-icin-ozel-tasarim-buyuk-boy-omuz-ve-kol-cantasi-p-971113110?boutiqueId=61&merchantId=352179"
     },
     {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZ55Z5",
-      "name": "Mango Kids Kapüşonlu kapitone anorak",
-      "price": 1099.99,
-      "old_price": 1799.99,
-      "discount_pct": 38.9,
-      "url": "https://www.hepsiburada.com/mango-kids-kapusonlu-kapitone-anorak-p-HBCV0000HZ55Z5"
+      "source": "trendyol",
+      "id": "1215816050",
+      "name": "Regular Fit Su İtici Kapitone Fermuarlı Mont",
+      "price": 1559.99,
+      "old_price": 2599.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
     }
   ],
   "price_drops": [
     {
       "source": "trendyol",
-      "id": "878842175",
-      "name": "Amour Infini EDP Kadın Parfüm 50 ml|Çiçeksi|Frenk Üzümü, Bergamot, Yasemin, Portakal Çiçeği, Vanilya",
-      "price": 799.0,
-      "previous_price": 1049.3,
-      "discount_pct": 11.1,
-      "url": "https://www.trendyol.com/pierre-cardin/amour-infini-edp-kadin-parfum-50-ml-ciceksi-frenk-uzumu-bergamot-yasemin-portakal-cicegi-vanilya-p-878842175?boutiqueId=61&merchantId=1124648"
+      "id": "886435856",
+      "name": "Afordizyak Etkili - Kadın Parfüm 100 ml - Sentier De Nuit - Extrait De Parfüm",
+      "price": 1755.0,
+      "previous_price": 1800.0,
+      "discount_pct": 22.0,
+      "url": "https://www.trendyol.com/le-cardes/afordizyak-etkili-kadin-parfum-100-ml-sentier-de-nuit-extrait-de-parfum-p-886435856?boutiqueId=61&merchantId=1146336"
+    },
+    {
+      "source": "trendyol",
+      "id": "1195087099",
+      "name": "Daısy Kadın Kürklü Kaz Tüyü Parlak Şişme Mont Siyah",
+      "price": 6399.99,
+      "previous_price": 6799.99,
+      "discount_pct": 20.0,
+      "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814"
     },
     {
       "source": "trendyol",
@@ -158,12 +167,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1015243251",
-      "name": "Fularlı(degişkenlik göstermektedir)Fermuarlı Ve Çıtçıt Kapamalı Shopper El Ve Omuz Çantası",
-      "price": 248.99,
-      "previous_price": 254.99,
-      "discount_pct": 17.0,
-      "url": "https://www.trendyol.com/mystobag/fularli-degiskenlik-gostermektedir-fermuarli-ve-citcit-kapamali-shopper-el-ve-omuz-cantasi-p-1015243251?boutiqueId=61&merchantId=1141564"
+      "id": "1079557737",
+      "name": "Yeni Sezon Kadın Deri Mont Kürk Yaka Mont Deri Kürk Yaka Deri Ceket Mont Kadın",
+      "price": 1699.15,
+      "previous_price": 1716.15,
+      "discount_pct": 15.0,
+      "url": "https://www.trendyol.com/gm-butikk/yeni-sezon-kadin-deri-mont-kurk-yaka-mont-deri-kurk-yaka-deri-ceket-mont-kadin-p-1079557737?boutiqueId=61&merchantId=614862"
     },
     {
       "source": "trendyol",

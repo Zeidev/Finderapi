@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "971113110",
+  "name": "Orijinal Kadın Geniş Hacimli Shopper Su Geçirmez Paraşüt Kumaş Astarlı & Dayanıklı Fermuarlı Tote Bag Okul Üniversite İş Spor Seyahat Günlük Kullanım İçin Özel Tasarım Büyük Boy Omuz ve Kol Çantası",
+  "url": "https://www.trendyol.com/pologrand-london/orijinal-kadin-genis-hacimli-shopper-su-gecirmez-parasut-kumas-astarli-dayanikli-fermuarli-tote-bag-okul-universite-is-spor-seyahat-gunluk-kullanim-icin-ozel-tasarim-buyuk-boy-omuz-ve-kol-cantasi-p-971113110?boutiqueId=61&merchantId=352179",
+  "history": [
+    {
+      "at": "2026-12-30T07:32:44+00:00",
+      "price": 577.12,
+      "old_price": 977.12,
+      "discount_pct": 40.9,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar",
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T07:32:44+00:00",
+      "ended_at": null,
+      "max_discount_pct": 40.9,
+      "last_seen_at": "2026-12-30T07:32:44+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 577.12,
+    "all_time_high": 577.12,
+    "avg_price": 577.12,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 40.9,
+    "max_discount_pct": 40.9,
+    "last_discount_at": "2026-12-30T07:32:44+00:00"
+  }
+}

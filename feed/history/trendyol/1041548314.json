@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1041548314",
+  "name": "930 Unisex Spor Ayakkabı 900911",
+  "url": "https://www.trendyol.com/hummel/930-unisex-spor-ayakkabi-900911-p-1041548314?boutiqueId=61&merchantId=109687",
+  "history": [
+    {
+      "at": "2026-12-30T07:32:44+00:00",
+      "price": 1379.53,
+      "old_price": 2059.0,
+      "discount_pct": 33.0,
+      "verified": true,
+      "trust_signals": [
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T07:32:44+00:00",
+      "ended_at": null,
+      "max_discount_pct": 33.0,
+      "last_seen_at": "2026-12-30T07:32:44+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1379.53,
+    "all_time_high": 1379.53,
+    "avg_price": 1379.53,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 33.0,
+    "max_discount_pct": 33.0,
+    "last_discount_at": "2026-12-30T07:32:44+00:00"
+  }
+}

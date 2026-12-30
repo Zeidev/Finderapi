@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "450350040",
+  "name": "Yeni Sezon Kadın Içi Rapitli Kemer Detaylı Zr Deri Süet Mont",
+  "url": "https://www.trendyol.com/foot-sneakerss/yeni-sezon-kadin-ici-rapitli-kemer-detayli-zr-deri-suet-mont-p-450350040?boutiqueId=61&merchantId=651407",
+  "history": [
+    {
+      "at": "2026-12-30T07:32:44+00:00",
+      "price": 1457.82,
+      "old_price": 1699.0,
+      "discount_pct": 14.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü",
+        "Geçen Yıldan Düşük Fiyatlar"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T07:32:44+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.2,
+      "last_seen_at": "2026-12-30T07:32:44+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1457.82,
+    "all_time_high": 1457.82,
+    "avg_price": 1457.82,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.2,
+    "max_discount_pct": 14.2,
+    "last_discount_at": "2026-12-30T07:32:44+00:00"
+  }
+}

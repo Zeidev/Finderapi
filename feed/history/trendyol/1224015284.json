@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1224015284",
+  "name": "Oversize Dik Yaka Fermuarlı Peluş Büyük Cepli Kahverengi Kadın Mont I2762AX/BN530",
+  "url": "https://www.trendyol.com/defacto/oversize-dik-yaka-fermuarli-pelus-buyuk-cepli-kahverengi-kadin-mont-i2762ax-bn530-p-1224015284?boutiqueId=61&merchantId=1188",
+  "history": [
+    {
+      "at": "2026-12-30T07:32:44+00:00",
+      "price": 2239.99,
+      "old_price": 2799.99,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T07:32:44+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-30T07:32:44+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2239.99,
+    "all_time_high": 2239.99,
+    "avg_price": 2239.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-30T07:32:44+00:00"
+  }
+}

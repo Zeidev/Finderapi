@@ -1,0 +1,37 @@
+{
+  "source": "trendyolmilla",
+  "id": "1202607458",
+  "name": "Ekru-Kahverengi Çizgili Regular/Normal Kalıp Pamuklu Örme T-Shirt TWOAW27TS00135",
+  "url": "https://www.trendyol.com/trendyolmilla/ekru-kahverengi-cizgili-regular-normal-kalip-pamuklu-orme-t-shirt-twoaw27ts00135-p-1202607458?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-30T07:32:44+00:00",
+      "price": 469.0,
+      "old_price": 549.0,
+      "discount_pct": 14.6,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T07:32:44+00:00",
+      "ended_at": null,
+      "max_discount_pct": 14.6,
+      "last_seen_at": "2026-12-30T07:32:44+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 469.0,
+    "all_time_high": 469.0,
+    "avg_price": 469.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 14.6,
+    "max_discount_pct": 14.6,
+    "last_discount_at": "2026-12-30T07:32:44+00:00"
+  }
+}

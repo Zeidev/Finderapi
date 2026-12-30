@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1039875754",
+  "name": "ThinkPad E14 G7 Ultra 7 255H 16GB 512GB SSD 14\" WUXGA Windows 11 Pro Notebook 21SX007CTX 017",
+  "url": "https://www.trendyol.com/lenovo/thinkpad-e14-g7-ultra-7-255h-16gb-512gb-ssd-14-wuxga-windows-11-pro-notebook-21sx007ctx-017-p-1039875754?boutiqueId=61&merchantId=114271",
+  "history": [
+    {
+      "at": "2026-12-30T07:32:44+00:00",
+      "price": 89999.0,
+      "old_price": 102999.0,
+      "discount_pct": 12.6,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T07:32:44+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.6,
+      "last_seen_at": "2026-12-30T07:32:44+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 89999.0,
+    "all_time_high": 89999.0,
+    "avg_price": 89999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.6,
+    "max_discount_pct": 12.6,
+    "last_discount_at": "2026-12-30T07:32:44+00:00"
+  }
+}
