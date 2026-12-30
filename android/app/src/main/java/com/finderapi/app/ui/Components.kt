@@ -1,5 +1,6 @@
 package com.finderapi.app.ui
 
+import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.Spring
@@ -9,6 +10,7 @@ import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -39,6 +41,10 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -97,9 +103,9 @@ fun BrandHeader(
                     fontWeight = FontWeight.Bold,
                     color = contentColor,
                 )
-                if (!subtitle.isNullOrBlank()) {
+                Crossfade(targetState = subtitle.orEmpty(), label = "headerSubtitle") { text ->
                     Text(
-                        subtitle,
+                        text,
                         style = MaterialTheme.typography.labelMedium,
                         color = contentColor.copy(alpha = 0.85f),
                         maxLines = 1,
@@ -111,6 +117,27 @@ fun BrandHeader(
         }
         }
     }
+}
+
+@Composable
+private fun EntryAnimation(
+    key: String,
+    modifier: Modifier,
+    content: @Composable (Modifier) -> Unit,
+) {
+    var visible by remember(key) { mutableStateOf(false) }
+    LaunchedEffect(key) { visible = true }
+    val progress by animateFloatAsState(
+        targetValue = if (visible) 1f else 0f,
+        animationSpec = tween(durationMillis = 280, easing = FastOutSlowInEasing),
+        label = "entry",
+    )
+    content(
+        modifier.graphicsLayer {
+            alpha = progress
+            translationY = (1f - progress) * 36f
+        },
+    )
 }
 
 @Composable
@@ -155,13 +182,14 @@ fun DealCard(
     val lowest = deal.analysis?.allTimeLow ?: deal.lowestPrice
     val isLowest = lowest != null && lowest > 0.0 && deal.price <= lowest + 0.01
 
-    Card(
-        onClick = onClick,
-        shape = RoundedCornerShape(24.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
-        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp, pressedElevation = 6.dp),
-        modifier = modifier.fillMaxWidth().padding(horizontal = 16.dp),
-    ) {
+    EntryAnimation(key = "card-${deal.key}", modifier = modifier) { entryModifier ->
+        Card(
+            onClick = onClick,
+            shape = RoundedCornerShape(24.dp),
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+            elevation = CardDefaults.cardElevation(defaultElevation = 2.dp, pressedElevation = 6.dp),
+            modifier = entryModifier.fillMaxWidth().padding(horizontal = 16.dp),
+        ) {
         Row(Modifier.padding(10.dp)) {
             Box(
                 modifier = Modifier
@@ -260,6 +288,7 @@ fun DealCard(
                 }
             }
         }
+        }
     }
 }
 
@@ -269,12 +298,13 @@ fun FeaturedCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    Card(
+    EntryAnimation(key = "featured-${deal.key}", modifier = modifier) { entryModifier ->
+        Card(
         onClick = onClick,
         shape = RoundedCornerShape(26.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
         elevation = CardDefaults.cardElevation(defaultElevation = 3.dp, pressedElevation = 7.dp),
-        modifier = modifier.width(244.dp),
+        modifier = entryModifier.width(244.dp),
     ) {
         Column {
             Box(
@@ -351,6 +381,7 @@ fun FeaturedCard(
                     )
                 }
             }
+        }
         }
     }
 }
