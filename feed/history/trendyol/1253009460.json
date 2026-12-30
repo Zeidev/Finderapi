@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1253009460",
+  "name": "MODEL 5034 CÜZDAN DETAYLI HAKİKİ DERİ SÜET ÇANTA (VİZON)",
+  "url": "https://www.trendyol.com/v-shine/model-5034-cuzdan-detayli-hakiki-deri-suet-canta-vizon-p-1253009460?boutiqueId=61&merchantId=411556",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 3637.15,
+      "old_price": 4279.0,
+      "discount_pct": 15.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.0,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3637.15,
+    "all_time_high": 3637.15,
+    "avg_price": 3637.15,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.0,
+    "max_discount_pct": 15.0,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

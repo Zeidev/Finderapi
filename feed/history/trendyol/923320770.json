@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "923320770",
+  "name": "Love Gift Kadın Niche Parfüm 100 ml EDP Afrodisiac Etkili",
+  "url": "https://www.trendyol.com/soel-parfum/love-gift-kadin-niche-parfum-100-ml-edp-afrodisiac-etkili-p-923320770?boutiqueId=61&merchantId=410513",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 1402.22,
+      "old_price": 1749.0,
+      "discount_pct": 19.8,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 19.8,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1402.22,
+    "all_time_high": 1402.22,
+    "avg_price": 1402.22,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 19.8,
+    "max_discount_pct": 19.8,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

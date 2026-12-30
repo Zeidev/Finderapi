@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1220073060",
+  "name": "MODEL 5029 CÜZDAN DETAYLI HAKİKİ DERİ SÜET ÇANTA (KAHVE)",
+  "url": "https://www.trendyol.com/v-shine/model-5029-cuzdan-detayli-hakiki-deri-suet-canta-kahve-p-1220073060?boutiqueId=61&merchantId=411556",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 3651.17,
+      "old_price": 4399.0,
+      "discount_pct": 17.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 17.0,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3651.17,
+    "all_time_high": 3651.17,
+    "avg_price": 3651.17,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 17.0,
+    "max_discount_pct": 17.0,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

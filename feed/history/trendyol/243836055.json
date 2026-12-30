@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "243836055",
+  "name": "Parfüm Afrodite Bayan Parfümü 50 Ml Edp Yeni Nich Seri",
+  "url": "https://www.trendyol.com/soel-parfum/parfum-afrodite-bayan-parfumu-50-ml-edp-yeni-nich-seri-p-243836055?boutiqueId=61&merchantId=410513",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 1019.2,
+      "old_price": 1249.0,
+      "discount_pct": 18.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.4,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1019.2,
+    "all_time_high": 1019.2,
+    "avg_price": 1019.2,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.4,
+    "max_discount_pct": 18.4,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

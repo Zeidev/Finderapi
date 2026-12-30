@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1220126766",
+  "name": "Kadın Koyu Haki Kapüşonlu Çıtçıt Kapamalı Kapitone Uzun Kaban 50328177-VR111",
+  "url": "https://www.trendyol.com/u-s-polo-assn/kadin-koyu-haki-kapusonlu-citcit-kapamali-kapitone-uzun-kaban-50328177-vr111-p-1220126766?boutiqueId=61&merchantId=163",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 2951.98,
+      "old_price": 7999.95,
+      "discount_pct": 63.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 63.1,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2951.98,
+    "all_time_high": 2951.98,
+    "avg_price": 2951.98,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 63.1,
+    "max_discount_pct": 63.1,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

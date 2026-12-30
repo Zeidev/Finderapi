@@ -1,0 +1,37 @@
+{
+  "source": "trendyolmilla",
+  "id": "1184785108",
+  "name": "Yeşil Düğme Detaylı Çizgili Oversize Geniş Kalıp Uzun Kollu Örme T-Shirt TWOAW27TS00099",
+  "url": "https://www.trendyol.com/trendyolmilla/yesil-dugme-detayli-cizgili-oversize-genis-kalip-uzun-kollu-orme-t-shirt-twoaw27ts00099-p-1184785108?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 239.0,
+      "old_price": 289.0,
+      "discount_pct": 17.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 17.3,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 239.0,
+    "all_time_high": 239.0,
+    "avg_price": 239.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 17.3,
+    "max_discount_pct": 17.3,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

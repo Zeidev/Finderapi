@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "706406205",
+  "name": "Watch 11 Pro Akıllı Saat Iphone ve Android Tüm Telefonlara Uyumlu Smartwatch Uyumlu",
+  "url": "https://www.trendyol.com/seyuwatch/watch-11-pro-akilli-saat-iphone-ve-android-tum-telefonlara-uyumlu-smartwatch-uyumlu-p-706406205?boutiqueId=61&merchantId=803260",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 1796.98,
+      "old_price": 2049.0,
+      "discount_pct": 12.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.3,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1796.98,
+    "all_time_high": 1796.98,
+    "avg_price": 1796.98,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.3,
+    "max_discount_pct": 12.3,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

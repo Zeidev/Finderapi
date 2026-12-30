@@ -1,0 +1,37 @@
+{
+  "source": "trendyolmilla",
+  "id": "1200225095",
+  "name": "Yağ Yeşili Çizgili Oversize/Geniş Kesim Bisiklet Yaka Örme T-Shirt TWOAW27TS00064",
+  "url": "https://www.trendyol.com/trendyolmilla/yag-yesili-cizgili-oversize-genis-kesim-bisiklet-yaka-orme-t-shirt-twoaw27ts00064-p-1200225095?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 479.0,
+      "old_price": 539.0,
+      "discount_pct": 11.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 11.1,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 479.0,
+    "all_time_high": 479.0,
+    "avg_price": 479.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 11.1,
+    "max_discount_pct": 11.1,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

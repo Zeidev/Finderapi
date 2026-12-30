@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1270537219",
+  "name": "Katlanır Fermuarlı Büyük Boy Kadın El Ve Omuz Çantası",
+  "url": "https://www.trendyol.com/mussen/katlanir-fermuarli-buyuk-boy-kadin-el-ve-omuz-cantasi-p-1270537219?boutiqueId=61&merchantId=999324",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 924.0,
+      "old_price": 1199.9,
+      "discount_pct": 23.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 23.0,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 924.0,
+    "all_time_high": 924.0,
+    "avg_price": 924.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 23.0,
+    "max_discount_pct": 23.0,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

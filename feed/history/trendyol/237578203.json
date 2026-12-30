@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "237578203",
+  "name": "Beyaz Kadın Sneaker 0012140",
+  "url": "https://www.trendyol.com/riccon/beyaz-kadin-sneaker-0012140-p-237578203?boutiqueId=61&merchantId=180000",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 1417.8,
+      "old_price": 1668.0,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1417.8,
+    "all_time_high": 1417.8,
+    "avg_price": 1417.8,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

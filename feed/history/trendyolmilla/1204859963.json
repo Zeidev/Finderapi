@@ -1,0 +1,37 @@
+{
+  "source": "trendyolmilla",
+  "id": "1204859963",
+  "name": "Yağ Yeşil Tül Pelerin Detaylı Skater/Belden Açılan Maxi Dokuma Saten Elbise TPRAW27EL00026",
+  "url": "https://www.trendyol.com/trendyolmilla/yag-yesil-tul-pelerin-detayli-skater-belden-acilan-maxi-dokuma-saten-elbise-tpraw27el00026-p-1204859963?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 559.0,
+      "old_price": 699.0,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 559.0,
+    "all_time_high": 559.0,
+    "avg_price": 559.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}

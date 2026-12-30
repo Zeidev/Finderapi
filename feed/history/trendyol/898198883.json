@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "898198883",
+  "name": "Kadın fularlı Fermuarlı Shopper El Ve Omuz Çantası",
+  "url": "https://www.trendyol.com/kontes/kadin-fularli-fermuarli-shopper-el-ve-omuz-cantasi-p-898198883?boutiqueId=61&merchantId=1141564",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 248.17,
+      "old_price": 299.0,
+      "discount_pct": 17.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 248.17,
+    "all_time_high": 248.17,
+    "avg_price": 248.17,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

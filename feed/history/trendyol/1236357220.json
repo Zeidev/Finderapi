@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1236357220",
+  "name": "MODEL 5012 YAVRU ÇANTALI HAKİKİ DERİ SÜET ÇANTA (KAHVE)",
+  "url": "https://www.trendyol.com/v-shine/model-5012-yavru-cantali-hakiki-deri-suet-canta-kahve-p-1236357220?boutiqueId=61&merchantId=411556",
+  "history": [
+    {
+      "at": "2026-12-30T00:55:46+00:00",
+      "price": 3644.8,
+      "old_price": 4556.0,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T00:55:46+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-30T00:55:46+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3644.8,
+    "all_time_high": 3644.8,
+    "avg_price": 3644.8,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-30T00:55:46+00:00"
+  }
+}
