@@ -105,7 +105,6 @@ fun DealsScreen(
                     Icon(
                         if (searchOpen) Icons.Rounded.Close else Icons.Rounded.Search,
                         contentDescription = if (searchOpen) "Aramayı kapat" else "Ara",
-                        tint = MaterialTheme.colorScheme.onPrimary,
                     )
                 }
             },
