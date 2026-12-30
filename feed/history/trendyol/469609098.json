@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "469609098",
+  "name": "Hatır Közde Türk Kahvesi ve Türk Kahve Makinesi Shiny Black 5 Fincan Kapasiteli Bol Köpüklü",
+  "url": "https://www.trendyol.com/karaca/hatir-kozde-turk-kahvesi-ve-turk-kahve-makinesi-shiny-black-5-fincan-kapasiteli-bol-kopuklu-p-469609098?boutiqueId=692306&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-30T15:41:47+00:00",
+      "price": 1399.0,
+      "old_price": 1799.0,
+      "discount_pct": 22.2,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T15:41:47+00:00",
+      "ended_at": null,
+      "max_discount_pct": 22.2,
+      "last_seen_at": "2026-12-30T15:41:47+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1399.0,
+    "all_time_high": 1399.0,
+    "avg_price": 1399.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 22.2,
+    "max_discount_pct": 22.2,
+    "last_discount_at": "2026-12-30T15:41:47+00:00"
+  }
+}

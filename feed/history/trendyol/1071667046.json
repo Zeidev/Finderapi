@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1071667046",
+  "name": "Just Coffee Aroma 2 in 1 Lisanslı Filtre Kahve ve Çay Demleme Makinesi Beşiktaş",
+  "url": "https://www.trendyol.com/karaca/just-coffee-aroma-2-in-1-lisansli-filtre-kahve-ve-cay-demleme-makinesi-besiktas-p-1071667046?boutiqueId=692306&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-30T15:41:47+00:00",
+      "price": 2999.0,
+      "old_price": 3335.55,
+      "discount_pct": 10.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T15:41:47+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.1,
+      "last_seen_at": "2026-12-30T15:41:47+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2999.0,
+    "all_time_high": 2999.0,
+    "avg_price": 2999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.1,
+    "max_discount_pct": 10.1,
+    "last_discount_at": "2026-12-30T15:41:47+00:00"
+  }
+}

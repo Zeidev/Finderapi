@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "776526630",
+  "name": "Unisex Günlük Sneaker",
+  "url": "https://www.trendyol.com/muwago/unisex-gunluk-sneaker-p-776526630?boutiqueId=61&merchantId=200597",
+  "history": [
+    {
+      "at": "2026-12-30T15:41:47+00:00",
+      "price": 806.65,
+      "old_price": 949.0,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 806.65,
+    "all_time_high": 806.65,
+    "avg_price": 806.65,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

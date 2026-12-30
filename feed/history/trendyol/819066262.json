@@ -15,14 +15,22 @@
       "discount_pct": 10.0,
       "verified": false,
       "trust_signals": []
+    },
+    {
+      "at": "2026-12-30T15:41:47+00:00",
+      "price": 879.0,
+      "old_price": 976.67,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
     }
   ],
   "episodes": [],
   "analysis": {
     "all_time_low": 878.4,
-    "all_time_high": 878.4,
-    "avg_price": 878.4,
-    "price_changes": 2,
+    "all_time_high": 879.0,
+    "avg_price": 878.6,
+    "price_changes": 3,
     "discount_count": 0,
     "active_discount": false,
     "avg_discount_pct": 0,

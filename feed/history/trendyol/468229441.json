@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "468229441",
+  "name": "Kadın Kırmızı Kapüşonlu Su Geçirmez Rüzgara Dayanıklı Şişme Astarlı Mont & Kaban & Parka",
+  "url": "https://www.trendyol.com/montland/kadin-kirmizi-kapusonlu-su-gecirmez-ruzgara-dayanikli-sisme-astarli-mont-kaban-parka-p-468229441?boutiqueId=61&merchantId=743136",
+  "history": [
+    {
+      "at": "2026-12-30T15:41:47+00:00",
+      "price": 1791.34,
+      "old_price": 2031.0,
+      "discount_pct": 11.8,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-30T15:41:47+00:00",
+      "ended_at": null,
+      "max_discount_pct": 11.8,
+      "last_seen_at": "2026-12-30T15:41:47+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1791.34,
+    "all_time_high": 1791.34,
+    "avg_price": 1791.34,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 11.8,
+    "max_discount_pct": 11.8,
+    "last_discount_at": "2026-12-30T15:41:47+00:00"
+  }
+}
