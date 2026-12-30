@@ -3,6 +3,7 @@ package com.finderapi.app
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.getValue
@@ -15,7 +16,9 @@ import com.finderapi.app.ui.theme.FinderApiTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+        )
         setContent {
             val themeMode by AppSettings.themeMode.collectAsStateWithLifecycle()
             val dynamicColor by AppSettings.dynamicColor.collectAsStateWithLifecycle()

@@ -23,6 +23,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -89,6 +90,7 @@ fun FinderApp(viewModel: FeedViewModel = viewModel()) {
 
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
         snackbarHost = { SnackbarHost(snackbarHostState) },
         bottomBar = { FinderBottomBar(tab = tab, onSelect = { tab = it }) },
     ) { inner ->
@@ -174,7 +176,7 @@ private fun FinderBottomBar(tab: Int, onSelect: (Int) -> Unit) {
             items.forEachIndexed { index, item ->
                 val selected = tab == index
                 val background by animateColorAsState(
-                    targetValue = if (selected) MaterialTheme.colorScheme.primaryContainer else Color.Transparent,
+                    targetValue = if (selected) MaterialTheme.colorScheme.primary else Color.Transparent,
                     label = "tabBackground",
                 )
                 Row(
@@ -191,7 +193,7 @@ private fun FinderBottomBar(tab: Int, onSelect: (Int) -> Unit) {
                         item.icon,
                         contentDescription = item.label,
                         tint = if (selected) {
-                            MaterialTheme.colorScheme.onPrimaryContainer
+                            MaterialTheme.colorScheme.onPrimary
                         } else {
                             MaterialTheme.colorScheme.onSurfaceVariant
                         },
@@ -208,7 +210,7 @@ private fun FinderBottomBar(tab: Int, onSelect: (Int) -> Unit) {
                                 item.label,
                                 style = MaterialTheme.typography.labelMedium,
                                 fontWeight = FontWeight.SemiBold,
-                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                color = MaterialTheme.colorScheme.onPrimary,
                             )
                         }
                     }

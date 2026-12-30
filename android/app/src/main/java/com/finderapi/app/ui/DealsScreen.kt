@@ -15,7 +15,6 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -47,20 +46,17 @@ import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.material3.rememberModalBottomSheetState
-import androidx.compose.material3.rememberTopAppBarState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -75,7 +71,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.finderapi.app.data.DealDto
@@ -92,66 +87,38 @@ fun DealsScreen(
     onToggleWatch: (DealDto) -> Unit,
     onDealClick: (DealDto) -> Unit,
 ) {
-    val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior(rememberTopAppBarState())
     var searchOpen by rememberSaveable { mutableStateOf(false) }
     var showFilters by remember { mutableStateOf(false) }
 
-    Scaffold(
-        modifier = Modifier.fillMaxSize().nestedScroll(scrollBehavior.nestedScrollConnection),
-        containerColor = MaterialTheme.colorScheme.background,
-        contentWindowInsets = WindowInsets(0, 0, 0, 0),
-        topBar = {
-            TopAppBar(
-                title = {
-                    Column {
-                        Text(
-                            "Fırsatlar",
-                            style = MaterialTheme.typography.titleLarge,
-                            fontWeight = FontWeight.Bold,
-                        )
-                        Text(
-                            "${state.feed?.stats?.dealCount ?: 0} fırsat · " +
-                                "${state.feed?.stats?.verifiedCount ?: 0} doğrulanmış",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                    }
-                },
-                actions = {
-                    IconButton(
-                        onClick = {
-                            searchOpen = !searchOpen
-                            if (!searchOpen) onFiltersChange(state.filters.copy(query = ""))
-                        },
-                    ) {
-                        Icon(
-                            if (searchOpen) Icons.Rounded.Close else Icons.Rounded.Search,
-                            contentDescription = if (searchOpen) "Aramayı kapat" else "Ara",
-                        )
-                    }
-                },
-                windowInsets = WindowInsets(0, 0, 0, 0),
-                scrollBehavior = scrollBehavior,
-                colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.background,
-                    scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer,
-                ),
-            )
-        },
-    ) { inner ->
+    Column(Modifier.fillMaxSize()) {
+        BrandHeader(
+            title = "Fırsatlar",
+            subtitle = "${state.feed?.stats?.dealCount ?: 0} fırsat · " +
+                "${state.feed?.stats?.verifiedCount ?: 0} doğrulanmış",
+            actions = {
+                IconButton(
+                    onClick = {
+                        searchOpen = !searchOpen
+                        if (!searchOpen) onFiltersChange(state.filters.copy(query = ""))
+                    },
+                ) {
+                    Icon(
+                        if (searchOpen) Icons.Rounded.Close else Icons.Rounded.Search,
+                        contentDescription = if (searchOpen) "Aramayı kapat" else "Ara",
+                        tint = MaterialTheme.colorScheme.onPrimary,
+                    )
+                }
+            },
+        )
         when {
-            state.loading && state.feed == null -> Column(
-                Modifier.fillMaxSize().padding(inner),
-            ) {
-                DealsSkeleton()
-            }
+            state.loading && state.feed == null -> DealsSkeleton(Modifier.weight(1f))
             state.error != null && state.feed == null -> Box(
-                Modifier.fillMaxSize().padding(inner),
+                modifier = Modifier.fillMaxSize().weight(1f),
                 contentAlignment = Alignment.Center,
             ) {
                 FeedErrorState(state.error, onRetry = onRefresh)
             }
-            else -> Column(Modifier.fillMaxSize().padding(inner).imePadding()) {
+            else -> Column(Modifier.fillMaxSize().imePadding()) {
                 AnimatedVisibility(
                     visible = searchOpen,
                     enter = expandVertically() + fadeIn(),
@@ -180,7 +147,7 @@ fun DealsScreen(
                 PullToRefreshBox(
                     isRefreshing = state.refreshing,
                     onRefresh = onRefresh,
-                    modifier = Modifier.fillMaxSize(),
+                    modifier = Modifier.fillMaxSize().weight(1f),
                 ) {
                     DealsList(
                         state = state,
@@ -337,6 +304,7 @@ private fun FilterBar(
         AssistChip(
             onClick = onOpenFilters,
             label = { Text("Filtreler") },
+            border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
             leadingIcon = {
                 Icon(Icons.Rounded.Tune, contentDescription = null, modifier = Modifier.size(18.dp))
             },
@@ -362,7 +330,7 @@ private fun FilterBar(
                 containerColor = if (activeFilters > 0) {
                     MaterialTheme.colorScheme.primaryContainer
                 } else {
-                    Color.Transparent
+                    MaterialTheme.colorScheme.surfaceContainerLow
                 },
                 labelColor = if (activeFilters > 0) {
                     MaterialTheme.colorScheme.onPrimaryContainer
@@ -388,6 +356,7 @@ private fun CategoryDropdown(state: FeedScreenState, onCategoryChange: (String) 
         AssistChip(
             onClick = { expanded = true },
             label = { Text(current.label) },
+            border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
             leadingIcon = { Icon(current.icon, contentDescription = null, modifier = Modifier.size(18.dp)) },
             trailingIcon = { Icon(Icons.Rounded.ExpandMore, contentDescription = null, modifier = Modifier.size(18.dp)) },
         )
@@ -579,6 +548,7 @@ private fun FilterSheet(
                         selected = filters.sort == option,
                         onClick = { onFiltersChange(filters.copy(sort = option)) },
                         label = { Text(option.label) },
+                        colors = sheetChipColors(),
                     )
                 }
             }
@@ -590,6 +560,7 @@ private fun FilterSheet(
                         selected = filters.minDiscount == threshold,
                         onClick = { onFiltersChange(filters.copy(minDiscount = threshold)) },
                         label = { Text(if (threshold == 0.0) "Tümü" else "%${threshold.toInt()}+") },
+                        colors = sheetChipColors(),
                     )
                 }
             }
@@ -600,12 +571,14 @@ private fun FilterSheet(
                     selected = filters.source == "all",
                     onClick = { onFiltersChange(filters.copy(source = "all")) },
                     label = { Text("Tümü") },
+                    colors = sheetChipColors(),
                 )
                 state.feed?.sources.orEmpty().forEach { source ->
                     FilterChip(
                         selected = filters.source == source,
                         onClick = { onFiltersChange(filters.copy(source = source)) },
                         label = { Text(sourceLabel(source)) },
+                        colors = sheetChipColors(),
                     )
                 }
             }
@@ -648,6 +621,12 @@ private fun SheetSection(title: String) {
     )
     Spacer(Modifier.height(6.dp))
 }
+
+@Composable
+private fun sheetChipColors() = FilterChipDefaults.filterChipColors(
+    selectedContainerColor = MaterialTheme.colorScheme.primary,
+    selectedLabelColor = MaterialTheme.colorScheme.onPrimary,
+)
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
