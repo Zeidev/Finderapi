@@ -19,3 +19,4 @@ Thumbs.db
 # Yerel ajan kopyası (skills symlink)
 .claude/
 android/app/screenshots/
+.shots/

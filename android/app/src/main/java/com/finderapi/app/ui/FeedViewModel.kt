@@ -146,15 +146,32 @@ class FeedViewModel(application: Application) : AndroidViewModel(application) {
     }
 }
 
+private fun normalizeForSearch(text: String): String = text
+    .lowercase(Locale("tr", "TR"))
+    .map { char ->
+        when (char) {
+            'ı', 'İ', 'i' -> 'i'
+            'ü', 'Ü', 'u' -> 'u'
+            'ö', 'Ö', 'o' -> 'o'
+            'ş', 'Ş', 's' -> 's'
+            'ğ', 'Ğ', 'g' -> 'g'
+            'ç', 'Ç', 'c' -> 'c'
+            'â', 'Â', 'a' -> 'a'
+            else -> char
+        }
+    }
+    .joinToString("")
+
 private fun visibleDeals(deals: List<DealDto>, filters: Filters): List<DealDto> {
-    val needle = filters.query.trim().lowercase(Locale("tr", "TR"))
+    val needle = normalizeForSearch(filters.query.trim())
     val filtered = deals.filter { deal ->
         (filters.source == "all" || deal.source == filters.source) &&
             (filters.category == DealCategory.ALL.id || deal.categoryGroup().id == filters.category) &&
             (!filters.onlyVerified || deal.verified) &&
             deal.discountPct >= filters.minDiscount &&
-            (needle.isEmpty() || deal.name.lowercase(Locale("tr", "TR")).contains(needle) ||
-                deal.brand.lowercase(Locale("tr", "TR")).contains(needle))
+            (needle.isEmpty() || normalizeForSearch(deal.name).contains(needle) ||
+                normalizeForSearch(deal.brand).contains(needle) ||
+                normalizeForSearch(deal.category).contains(needle))
     }
     return when (filters.sort) {
         SortOption.RECOMMENDED -> filtered.sortedWith(
