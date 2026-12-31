@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1149771169",
+  "name": "Unisex UA Explor Trail Outdoor Ayakkabısı",
+  "url": "https://www.trendyol.com/under-armour/unisex-ua-explor-trail-outdoor-ayakkabisi-p-1149771169?boutiqueId=61&merchantId=926688",
+  "history": [
+    {
+      "at": "2026-12-31T02:05:00+00:00",
+      "price": 7990.0,
+      "old_price": 10990.0,
+      "discount_pct": 27.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T02:05:00+00:00",
+      "ended_at": null,
+      "max_discount_pct": 27.3,
+      "last_seen_at": "2026-12-31T02:05:00+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 7990.0,
+    "all_time_high": 7990.0,
+    "avg_price": 7990.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 27.3,
+    "max_discount_pct": 27.3,
+    "last_discount_at": "2026-12-31T02:05:00+00:00"
+  }
+}

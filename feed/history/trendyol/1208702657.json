@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1208702657",
+  "name": "Nest 6Pr Kırık Beyaz Kadın Sneaker 102695272",
+  "url": "https://www.trendyol.com/lumberjack/nest-6pr-kirik-beyaz-kadin-sneaker-102695272-p-1208702657?boutiqueId=61&merchantId=1024",
+  "history": [
+    {
+      "at": "2026-12-31T02:05:00+00:00",
+      "price": 1947.74,
+      "old_price": 2596.99,
+      "discount_pct": 25.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T02:05:00+00:00",
+      "ended_at": null,
+      "max_discount_pct": 25.0,
+      "last_seen_at": "2026-12-31T02:05:00+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1947.74,
+    "all_time_high": 1947.74,
+    "avg_price": 1947.74,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 25.0,
+    "max_discount_pct": 25.0,
+    "last_discount_at": "2026-12-31T02:05:00+00:00"
+  }
+}

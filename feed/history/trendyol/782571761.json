@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "782571761",
+  "name": "5000 Serisi Türk Kahvesi Makinesi, Közde Türk Kahvesi Pişirme Fonksiyonu, HDA150/61",
+  "url": "https://www.trendyol.com/philips/5000-serisi-turk-kahvesi-makinesi-kozde-turk-kahvesi-pisirme-fonksiyonu-hda150-61-p-782571761?boutiqueId=61&merchantId=4513",
+  "history": [
+    {
+      "at": "2026-12-31T02:05:00+00:00",
+      "price": 1999.0,
+      "old_price": 3799.0,
+      "discount_pct": 47.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T02:05:00+00:00",
+      "ended_at": null,
+      "max_discount_pct": 47.4,
+      "last_seen_at": "2026-12-31T02:05:00+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1999.0,
+    "all_time_high": 1999.0,
+    "avg_price": 1999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 47.4,
+    "max_discount_pct": 47.4,
+    "last_discount_at": "2026-12-31T02:05:00+00:00"
+  }
+}

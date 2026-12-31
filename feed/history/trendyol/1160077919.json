@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "1160077919",
+  "name": "Tempus 44 mm, Dikdörtgen Kasa, IOS ve Android Uyumlu, 22mm Değiştirilebilir Kordonlu, Akıllı Saat Siyah 2S13WV3",
+  "url": "https://www.trendyol.com/ttec/tempus-44-mm-dikdortgen-kasa-ios-ve-android-uyumlu-22mm-degistirilebilir-kordonlu-akilli-saat-siyah-2s13wv3-p-1160077919?boutiqueId=61&merchantId=107419",
+  "history": [
+    {
+      "at": "2026-12-31T02:05:00+00:00",
+      "price": 1549.08,
+      "old_price": 1999.0,
+      "discount_pct": 22.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T02:05:00+00:00",
+      "ended_at": null,
+      "max_discount_pct": 22.5,
+      "last_seen_at": "2026-12-31T02:05:00+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1549.08,
+    "all_time_high": 1549.08,
+    "avg_price": 1549.08,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 22.5,
+    "max_discount_pct": 22.5,
+    "last_discount_at": "2026-12-31T02:05:00+00:00"
+  }
+}

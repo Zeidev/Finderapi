@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1283953615",
+  "name": "Kadın Bej Süet Ortopedik Yüksek Poliüreten Taban Taban Taşlı Tokalı Mary Jane Günlük Spor Babet Sneaker Ayakkabı",
+  "url": "https://www.trendyol.com/bahrina/kadin-bej-suet-ortopedik-yuksek-poliureten-taban-taban-tasli-tokali-mary-jane-gunluk-spor-babet-sneaker-ayakkabi-p-1283953615?boutiqueId=61&merchantId=918005",
+  "history": [
+    {
+      "at": "2026-12-31T02:05:00+00:00",
+      "price": 1231.65,
+      "old_price": 1449.0,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1231.65,
+    "all_time_high": 1231.65,
+    "avg_price": 1231.65,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}
