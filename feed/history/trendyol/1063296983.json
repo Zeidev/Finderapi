@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1063296983",
+  "name": "Gabb S Küçük Boy Omuz Çantası",
+  "url": "https://www.trendyol.com/kipling/gabb-s-kucuk-boy-omuz-cantasi-p-1063296983?boutiqueId=61&merchantId=192632",
+  "history": [
+    {
+      "at": "2026-12-31T22:59:55+00:00",
+      "price": 8837.76,
+      "old_price": 13809.0,
+      "discount_pct": 36.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T22:59:55+00:00",
+      "ended_at": null,
+      "max_discount_pct": 36.0,
+      "last_seen_at": "2026-12-31T22:59:55+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 8837.76,
+    "all_time_high": 8837.76,
+    "avg_price": 8837.76,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 36.0,
+    "max_discount_pct": 36.0,
+    "last_discount_at": "2026-12-31T22:59:55+00:00"
+  }
+}

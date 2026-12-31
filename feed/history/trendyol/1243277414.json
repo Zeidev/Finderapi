@@ -13,25 +13,36 @@
       "trust_signals": [
         "Son 14 Günün En Düşük Fiyatı"
       ]
+    },
+    {
+      "at": "2026-12-31T22:59:55+00:00",
+      "price": 1249.99,
+      "old_price": 2499.99,
+      "discount_pct": 50.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
     }
   ],
   "episodes": [
     {
       "started_at": "2026-12-29T11:54:01+00:00",
       "ended_at": null,
-      "max_discount_pct": 30.0,
-      "last_seen_at": "2026-12-29T11:54:01+00:00"
+      "max_discount_pct": 50.0,
+      "last_seen_at": "2026-12-31T22:59:55+00:00"
     }
   ],
   "analysis": {
-    "all_time_low": 1749.99,
+    "all_time_low": 1249.99,
     "all_time_high": 1749.99,
-    "avg_price": 1749.99,
-    "price_changes": 1,
+    "avg_price": 1499.99,
+    "price_changes": 2,
     "discount_count": 1,
     "active_discount": true,
-    "avg_discount_pct": 30.0,
-    "max_discount_pct": 30.0,
+    "avg_discount_pct": 50.0,
+    "max_discount_pct": 50.0,
     "last_discount_at": "2026-12-29T11:54:01+00:00"
   }
 }

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "175324874",
+  "name": "KI6017 Cool Defea Basc Plus Kadın Omuz Çantası",
+  "url": "https://www.trendyol.com/kipling/ki6017-cool-defea-basc-plus-kadin-omuz-cantasi-p-175324874?boutiqueId=61&merchantId=192632",
+  "history": [
+    {
+      "at": "2026-12-31T22:59:55+00:00",
+      "price": 9778.56,
+      "old_price": 15279.0,
+      "discount_pct": 36.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T22:59:55+00:00",
+      "ended_at": null,
+      "max_discount_pct": 36.0,
+      "last_seen_at": "2026-12-31T22:59:55+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 9778.56,
+    "all_time_high": 9778.56,
+    "avg_price": 9778.56,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 36.0,
+    "max_discount_pct": 36.0,
+    "last_discount_at": "2026-12-31T22:59:55+00:00"
+  }
+}

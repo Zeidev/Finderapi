@@ -2,7 +2,7 @@
   "source": "trendyol",
   "id": "789004656",
   "name": "Gourmet 9l Smart Color Screen Geniş Hazne Inox Airfryer",
-  "url": "https://www.trendyol.com/karaca/gourmet-9l-smart-color-screen-genis-hazne-inox-airfryer-p-789004656?boutiqueId=61&merchantId=253958",
+  "url": "https://www.trendyol.com/karaca/gourmet-9l-smart-color-screen-genis-hazne-inox-airfryer-p-789004656?boutiqueId=61&merchantId=298582",
   "history": [
     {
       "at": "2026-12-29T11:54:01+00:00",
@@ -15,25 +15,36 @@
         "Bugün Fiyatı Düşenler",
         "Son 10 Günün En Düşük Fiyatı"
       ]
+    },
+    {
+      "at": "2026-12-31T22:59:55+00:00",
+      "price": 4900.0,
+      "old_price": 5900.0,
+      "discount_pct": 16.9,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
     }
   ],
   "episodes": [
     {
       "started_at": "2026-12-29T11:54:01+00:00",
       "ended_at": null,
-      "max_discount_pct": 15.6,
-      "last_seen_at": "2026-12-30T07:32:44+00:00"
+      "max_discount_pct": 16.9,
+      "last_seen_at": "2026-12-31T22:59:55+00:00"
     }
   ],
   "analysis": {
     "all_time_low": 3799.0,
-    "all_time_high": 3799.0,
-    "avg_price": 3799.0,
-    "price_changes": 1,
+    "all_time_high": 4900.0,
+    "avg_price": 4349.5,
+    "price_changes": 2,
     "discount_count": 1,
     "active_discount": true,
-    "avg_discount_pct": 15.6,
-    "max_discount_pct": 15.6,
+    "avg_discount_pct": 16.9,
+    "max_discount_pct": 16.9,
     "last_discount_at": "2026-12-29T11:54:01+00:00"
   }
 }

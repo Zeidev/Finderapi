@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1243020429",
+  "name": "Gabardin Omuz Çantası Büyük Boy Günlük, Alışveriş ve plaj için uygundur.",
+  "url": "https://www.trendyol.com/revenko/gabardin-omuz-cantasi-buyuk-boy-gunluk-alisveris-ve-plaj-icin-uygundur-p-1243020429?boutiqueId=61&merchantId=976919",
+  "history": [
+    {
+      "at": "2026-12-31T22:59:55+00:00",
+      "price": 468.67,
+      "old_price": 624.9,
+      "discount_pct": 25.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T22:59:55+00:00",
+      "ended_at": null,
+      "max_discount_pct": 25.0,
+      "last_seen_at": "2026-12-31T22:59:55+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 468.67,
+    "all_time_high": 468.67,
+    "avg_price": 468.67,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 25.0,
+    "max_discount_pct": 25.0,
+    "last_discount_at": "2026-12-31T22:59:55+00:00"
+  }
+}

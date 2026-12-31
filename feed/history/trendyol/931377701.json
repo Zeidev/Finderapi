@@ -2,7 +2,7 @@
   "source": "trendyol",
   "id": "931377701",
   "name": "P-6000 (GS) KADIN SNEAKER AYAKKABI",
-  "url": "https://www.trendyol.com/nike/p-6000-gs-kadin-sneaker-ayakkabi-p-931377701?boutiqueId=61&merchantId=675500",
+  "url": "https://www.trendyol.com/nike/p-6000-gs-kadin-sneaker-ayakkabi-p-931377701?boutiqueId=61&merchantId=793684",
   "history": [
     {
       "at": "2026-12-28T21:17:53+00:00",
@@ -14,6 +14,17 @@
         "Geçen Yıldan Düşük Fiyatlar",
         "super-deal"
       ]
+    },
+    {
+      "at": "2026-12-31T22:59:55+00:00",
+      "price": 3347.16,
+      "old_price": 3999.0,
+      "discount_pct": 16.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
     }
   ],
   "episodes": [
@@ -21,14 +32,14 @@
       "started_at": "2026-12-28T21:17:53+00:00",
       "ended_at": null,
       "max_discount_pct": 20.0,
-      "last_seen_at": "2026-12-31T17:39:13+00:00"
+      "last_seen_at": "2026-12-31T22:59:55+00:00"
     }
   ],
   "analysis": {
     "all_time_low": 3199.2,
-    "all_time_high": 3199.2,
-    "avg_price": 3199.2,
-    "price_changes": 1,
+    "all_time_high": 3347.16,
+    "avg_price": 3273.18,
+    "price_changes": 2,
     "discount_count": 1,
     "active_discount": true,
     "avg_discount_pct": 20.0,

@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1139072151",
+  "name": "W12 Kadın Parfüm Çiçeksi Amber Edp 50 ML Ahududu Vanilya Gül Kalıcı",
+  "url": "https://www.trendyol.com/swars-parfum/w12-kadin-parfum-ciceksi-amber-edp-50-ml-ahududu-vanilya-gul-kalici-p-1139072151?boutiqueId=61&merchantId=1112413",
+  "history": [
+    {
+      "at": "2026-12-31T22:59:55+00:00",
+      "price": 1274.15,
+      "old_price": 1499.0,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1274.15,
+    "all_time_high": 1274.15,
+    "avg_price": 1274.15,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}
