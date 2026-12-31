@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1097295333",
+  "name": "Cuir de Nuit EDP-Pleines Natures-100ml",
+  "url": "https://www.trendyol.com/yves-rocher/cuir-de-nuit-edp-pleines-natures-100ml-p-1097295333?boutiqueId=61&merchantId=107109",
+  "history": [
+    {
+      "at": "2026-12-31T17:39:13+00:00",
+      "price": 2157.0,
+      "old_price": 2696.25,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T17:39:13+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2026-12-31T17:39:13+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2157.0,
+    "all_time_high": 2157.0,
+    "avg_price": 2157.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2026-12-31T17:39:13+00:00"
+  }
+}

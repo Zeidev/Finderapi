@@ -1,0 +1,38 @@
+{
+  "source": "trendyolmilla",
+  "id": "1051498801",
+  "name": "Mürdüm Kapama Detaylı %100 Pamuk Dokuma Gömlek TWOSS26GO00022",
+  "url": "https://www.trendyol.com/trendyolmilla/murdum-kapama-detayli-100-pamuk-dokuma-gomlek-twoss26go00022-p-1051498801?boutiqueId=692128&merchantId=968",
+  "history": [
+    {
+      "at": "2026-12-31T17:39:13+00:00",
+      "price": 631.99,
+      "old_price": 719.0,
+      "discount_pct": 12.1,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T17:39:13+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.1,
+      "last_seen_at": "2026-12-31T17:39:13+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 631.99,
+    "all_time_high": 631.99,
+    "avg_price": 631.99,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.1,
+    "max_discount_pct": 12.1,
+    "last_discount_at": "2026-12-31T17:39:13+00:00"
+  }
+}

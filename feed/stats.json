@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T09:41:56+00:00",
+  "generated_at": "2026-12-31T17:39:13+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 105,
-    "verified_count": 43,
-    "products_tracked": 491,
-    "avg_discount_pct": 22.0,
-    "price_drop_count": 9
+    "deal_count": 117,
+    "verified_count": 56,
+    "products_tracked": 508,
+    "avg_discount_pct": 22.2,
+    "price_drop_count": 10
   },
   "by_source": {
     "trendyol": {
-      "deals": 75,
-      "verified": 40,
-      "avg_discount_pct": 23.6,
+      "deals": 86,
+      "verified": 52,
+      "avg_discount_pct": 23.7,
       "max_discount_pct": 61.8,
       "average_rating": 4.2
     },
@@ -29,11 +29,11 @@
       "average_rating": 4.3
     },
     "trendyolmilla": {
-      "deals": 3,
-      "verified": 3,
-      "avg_discount_pct": 13.3,
+      "deals": 4,
+      "verified": 4,
+      "avg_discount_pct": 13.0,
       "max_discount_pct": 15.0,
-      "average_rating": 4.0
+      "average_rating": 4.1
     }
   },
   "top_discounts": [
@@ -48,12 +48,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1120722567",
-      "name": "Konos Speed Trail ATR Kadın Ayakkabı",
-      "price": 7799.96,
-      "old_price": 19499.9,
+      "id": "806350662",
+      "name": "Serenıty Kadın Parfümü - 95 ml",
+      "price": 693.6,
+      "old_price": 1734.0,
       "discount_pct": 60.0,
-      "url": "https://www.trendyol.com/columbia/konos-speed-trail-atr-kadin-ayakkabi-p-1120722567?boutiqueId=61&merchantId=492363"
+      "url": "https://www.trendyol.com/alberto-taccini/serenity-kadin-parfumu-95-ml-p-806350662?boutiqueId=61&merchantId=2727"
     },
     {
       "source": "trendyol",
@@ -66,12 +66,48 @@
     },
     {
       "source": "trendyol",
-      "id": "905967963",
-      "name": "Kolej Yaka Çıtçıtlı Pamuk Astarlı Keten Karışımlı Ceket",
-      "price": 999.99,
-      "old_price": 1999.99,
+      "id": "690567371",
+      "name": "W303 Kadın Parfüm EDP 50 ML | Ferah Seri",
+      "price": 250.0,
+      "old_price": 580.0,
+      "discount_pct": 56.9,
+      "url": "https://www.trendyol.com/royal-platinum/w303-kadin-parfum-edp-50-ml-ferah-seri-p-690567371?boutiqueId=61&merchantId=774143"
+    },
+    {
+      "source": "trendyol",
+      "id": "884548258",
+      "name": "Exotic Ixir Extrait De 50 ml Kadın",
+      "price": 1999.5,
+      "old_price": 3999.0,
       "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/defacto/kolej-yaka-citcitli-pamuk-astarli-keten-karisimli-ceket-p-905967963?boutiqueId=61&merchantId=1188"
+      "url": "https://www.trendyol.com/selinbeauty/exotic-ixir-extrait-de-50-ml-kadin-p-884548258?boutiqueId=61&merchantId=803797"
+    },
+    {
+      "source": "trendyol",
+      "id": "1200094427",
+      "name": "Siyah Çift Taraflı Mont",
+      "price": 7999.5,
+      "old_price": 15999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
+    },
+    {
+      "source": "trendyol",
+      "id": "1189356145",
+      "name": "Kahverengi Suni Kürk Mont",
+      "price": 8999.5,
+      "old_price": 17999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/network/kahverengi-suni-kurk-mont-p-1189356145?boutiqueId=61&merchantId=267"
+    },
+    {
+      "source": "trendyol",
+      "id": "1197056346",
+      "name": "Haki Mont",
+      "price": 6999.5,
+      "old_price": 13999.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/network/haki-mont-p-1197056346?boutiqueId=61&merchantId=267"
     },
     {
       "source": "trendyol",
@@ -90,42 +126,6 @@
       "old_price": 1039.92,
       "discount_pct": 47.1,
       "url": "https://www.trendyol.com/solazer/kadin-beyaz-pudra-sneaker-gunluk-spor-ayakkabi-041-2-p-935540741?boutiqueId=61&merchantId=256998"
-    },
-    {
-      "source": "hepsiburada",
-      "id": "HBCV0000HZDCAW",
-      "name": "Mango Tokalı Cepli Omuz Çantası",
-      "price": 1299.99,
-      "old_price": 2299.99,
-      "discount_pct": 43.5,
-      "url": "https://www.hepsiburada.com/mango-tokali-cepli-omuz-cantasi-p-HBCV0000HZDCAW"
-    },
-    {
-      "source": "trendyol",
-      "id": "971113110",
-      "name": "Orijinal Kadın Geniş Hacimli Shopper Su Geçirmez Paraşüt Kumaş Astarlı & Dayanıklı Fermuarlı Tote Bag Okul Üniversite İş Spor Seyahat Günlük Kullanım İçin Özel Tasarım Büyük Boy Omuz ve Kol Çantası",
-      "price": 577.12,
-      "old_price": 977.12,
-      "discount_pct": 40.9,
-      "url": "https://www.trendyol.com/pologrand-london/orijinal-kadin-genis-hacimli-shopper-su-gecirmez-parasut-kumas-astarli-dayanikli-fermuarli-tote-bag-okul-universite-is-spor-seyahat-gunluk-kullanim-icin-ozel-tasarim-buyuk-boy-omuz-ve-kol-cantasi-p-971113110?boutiqueId=61&merchantId=352179"
-    },
-    {
-      "source": "trendyol",
-      "id": "1215816050",
-      "name": "Regular Fit Su İtici Kapitone Fermuarlı Mont",
-      "price": 1559.99,
-      "old_price": 2599.99,
-      "discount_pct": 40.0,
-      "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
-    },
-    {
-      "source": "trendyol",
-      "id": "4569760",
-      "name": "Mon Paris EDP 30 ml Kadın Parfüm 3614270561665",
-      "price": 3090.0,
-      "old_price": 5150.0,
-      "discount_pct": 40.0,
-      "url": "https://www.trendyol.com/yves-saint-laurent/mon-paris-edp-30-ml-kadin-parfum-3614270561665-p-4569760?boutiqueId=61&merchantId=236430"
     }
   ],
   "price_drops": [
@@ -167,6 +167,15 @@
     },
     {
       "source": "trendyol",
+      "id": "1079557737",
+      "name": "Yeni Sezon Kadın Deri Mont Kürk Yaka Mont Deri Kürk Yaka Deri Ceket Mont Kadın",
+      "price": 1699.15,
+      "previous_price": 1716.15,
+      "discount_pct": 15.0,
+      "url": "https://www.trendyol.com/gm-butikk/yeni-sezon-kadin-deri-mont-kurk-yaka-mont-deri-kurk-yaka-deri-ceket-mont-kadin-p-1079557737?boutiqueId=61&merchantId=614862"
+    },
+    {
+      "source": "trendyol",
       "id": "685744930",
       "name": "Beyaz 1. Nesil Pro A Kalite Uyumlu Tüm Telefonlar Ile Uyumlu Bluetooth 5.0 Kulaklık",
       "price": 503.73,
@@ -181,7 +190,7 @@
       "price": 503.23,
       "previous_price": 506.7,
       "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286"
+      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
     },
     {
       "source": "trendyol",

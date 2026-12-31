@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1271679630",
+  "name": "%100 El Nakışı İşlemeli Vintage Acı Kahverengi Kadife Kumaş Çanta . Rokoko Kır çiçek Temalı .23x15 cm Kadife Hafif Çanta",
+  "url": "https://www.trendyol.com/arzu-demir/100-el-nakisi-islemeli-vintage-aci-kahverengi-kadife-kumas-canta-rokoko-kir-cicek-temali-23x15-cm-kadife-hafif-canta-p-1271679630?boutiqueId=61&merchantId=1011318",
+  "history": [
+    {
+      "at": "2026-12-31T17:39:13+00:00",
+      "price": 3102.42,
+      "old_price": 3750.0,
+      "discount_pct": 17.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T17:39:13+00:00",
+      "ended_at": null,
+      "max_discount_pct": 17.3,
+      "last_seen_at": "2026-12-31T17:39:13+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3102.42,
+    "all_time_high": 3102.42,
+    "avg_price": 3102.42,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 17.3,
+    "max_discount_pct": 17.3,
+    "last_discount_at": "2026-12-31T17:39:13+00:00"
+  }
+}

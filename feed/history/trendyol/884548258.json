@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "884548258",
+  "name": "Exotic Ixir Extrait De 50 ml Kadın",
+  "url": "https://www.trendyol.com/selinbeauty/exotic-ixir-extrait-de-50-ml-kadin-p-884548258?boutiqueId=61&merchantId=803797",
+  "history": [
+    {
+      "at": "2026-12-31T17:39:13+00:00",
+      "price": 1999.5,
+      "old_price": 3999.0,
+      "discount_pct": 50.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T17:39:13+00:00",
+      "ended_at": null,
+      "max_discount_pct": 50.0,
+      "last_seen_at": "2026-12-31T17:39:13+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1999.5,
+    "all_time_high": 1999.5,
+    "avg_price": 1999.5,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 50.0,
+    "max_discount_pct": 50.0,
+    "last_discount_at": "2026-12-31T17:39:13+00:00"
+  }
+}

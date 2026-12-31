@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1191574294",
+  "name": "Kadın Vegan Deri Çapraz El Omuz Çantası Ve Cüzdan Kartlık",
+  "url": "https://www.trendyol.com/newish-polo/kadin-vegan-deri-capraz-el-omuz-cantasi-ve-cuzdan-kartlik-p-1191574294?boutiqueId=61&merchantId=189440",
+  "history": [
+    {
+      "at": "2026-12-31T17:39:13+00:00",
+      "price": 909.93,
+      "old_price": 1299.9,
+      "discount_pct": 30.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T17:39:13+00:00",
+      "ended_at": null,
+      "max_discount_pct": 30.0,
+      "last_seen_at": "2026-12-31T17:39:13+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 909.93,
+    "all_time_high": 909.93,
+    "avg_price": 909.93,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 30.0,
+    "max_discount_pct": 30.0,
+    "last_discount_at": "2026-12-31T17:39:13+00:00"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "806350662",
+  "name": "Serenıty Kadın Parfümü - 95 ml",
+  "url": "https://www.trendyol.com/alberto-taccini/serenity-kadin-parfumu-95-ml-p-806350662?boutiqueId=61&merchantId=2727",
+  "history": [
+    {
+      "at": "2026-12-31T17:39:13+00:00",
+      "price": 693.6,
+      "old_price": 1734.0,
+      "discount_pct": 60.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T17:39:13+00:00",
+      "ended_at": null,
+      "max_discount_pct": 60.0,
+      "last_seen_at": "2026-12-31T17:39:13+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 693.6,
+    "all_time_high": 693.6,
+    "avg_price": 693.6,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 60.0,
+    "max_discount_pct": 60.0,
+    "last_discount_at": "2026-12-31T17:39:13+00:00"
+  }
+}

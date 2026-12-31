@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "690567371",
+  "name": "W303 Kadın Parfüm EDP 50 ML | Ferah Seri",
+  "url": "https://www.trendyol.com/royal-platinum/w303-kadin-parfum-edp-50-ml-ferah-seri-p-690567371?boutiqueId=61&merchantId=774143",
+  "history": [
+    {
+      "at": "2026-12-31T17:39:13+00:00",
+      "price": 250.0,
+      "old_price": 580.0,
+      "discount_pct": 56.9,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2026-12-31T17:39:13+00:00",
+      "ended_at": null,
+      "max_discount_pct": 56.9,
+      "last_seen_at": "2026-12-31T17:39:13+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 250.0,
+    "all_time_high": 250.0,
+    "avg_price": 250.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 56.9,
+    "max_discount_pct": 56.9,
+    "last_discount_at": "2026-12-31T17:39:13+00:00"
+  }
+}
