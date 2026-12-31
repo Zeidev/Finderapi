@@ -15,23 +15,31 @@
         "Süper Fırsat Ürünü",
         "super-deal"
       ]
+    },
+    {
+      "at": "2026-12-31T09:41:56+00:00",
+      "price": 3059.98,
+      "old_price": 7999.95,
+      "discount_pct": 61.8,
+      "verified": false,
+      "trust_signals": []
     }
   ],
   "episodes": [
     {
       "started_at": "2026-12-30T00:55:46+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-31T09:41:56+00:00",
       "max_discount_pct": 63.1,
-      "last_seen_at": "2026-12-30T00:55:46+00:00"
+      "last_seen_at": "2026-12-31T09:41:56+00:00"
     }
   ],
   "analysis": {
     "all_time_low": 2951.98,
-    "all_time_high": 2951.98,
-    "avg_price": 2951.98,
-    "price_changes": 1,
+    "all_time_high": 3059.98,
+    "avg_price": 3005.98,
+    "price_changes": 2,
     "discount_count": 1,
-    "active_discount": true,
+    "active_discount": false,
     "avg_discount_pct": 63.1,
     "max_discount_pct": 63.1,
     "last_discount_at": "2026-12-30T00:55:46+00:00"

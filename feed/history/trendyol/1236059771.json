@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1236059771",
+  "name": "Nova 2’li Kadın Çanta Seti Acı Kahve",
+  "url": "https://www.trendyol.com/lamour/nova-2-li-kadin-canta-seti-aci-kahve-p-1236059771?boutiqueId=61&merchantId=1290942",
+  "history": [
+    {
+      "at": "2026-12-31T09:41:56+00:00",
+      "price": 2351.38,
+      "old_price": 2766.33,
+      "discount_pct": 15.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2351.38,
+    "all_time_high": 2351.38,
+    "avg_price": 2351.38,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

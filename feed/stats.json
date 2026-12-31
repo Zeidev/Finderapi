@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:05:00+00:00",
+  "generated_at": "2026-12-31T09:41:56+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
@@ -8,18 +8,18 @@
   ],
   "totals": {
     "deal_count": 105,
-    "verified_count": 39,
-    "products_tracked": 487,
-    "avg_discount_pct": 21.5,
-    "price_drop_count": 8
+    "verified_count": 43,
+    "products_tracked": 491,
+    "avg_discount_pct": 22.0,
+    "price_drop_count": 9
   },
   "by_source": {
     "trendyol": {
       "deals": 75,
-      "verified": 36,
-      "avg_discount_pct": 22.9,
-      "max_discount_pct": 63.0,
-      "average_rating": 4.3
+      "verified": 40,
+      "avg_discount_pct": 23.6,
+      "max_discount_pct": 61.8,
+      "average_rating": 4.2
     },
     "hepsiburada": {
       "deals": 27,
@@ -39,12 +39,21 @@
   "top_discounts": [
     {
       "source": "trendyol",
-      "id": "982791513",
-      "name": "EVENA - Kadın Küçük Boy Kahverengi Tek Bölmeli Çıkarılabilir Ayarlı Çapraz Askılı Omuz Çantası",
-      "price": 3662.59,
-      "old_price": 9898.9,
-      "discount_pct": 63.0,
-      "url": "https://www.trendyol.com/aldo/evena-kadin-kucuk-boy-kahverengi-tek-bolmeli-cikarilabilir-ayarli-capraz-askili-omuz-cantasi-p-982791513?boutiqueId=61&merchantId=430075"
+      "id": "1220126766",
+      "name": "Kadın Koyu Haki Kapüşonlu Çıtçıt Kapamalı Kapitone Uzun Kaban 50328177-VR111",
+      "price": 3059.98,
+      "old_price": 7999.95,
+      "discount_pct": 61.8,
+      "url": "https://www.trendyol.com/u-s-polo-assn/kadin-koyu-haki-kapusonlu-citcit-kapamali-kapitone-uzun-kaban-50328177-vr111-p-1220126766?boutiqueId=61&merchantId=163"
+    },
+    {
+      "source": "trendyol",
+      "id": "1120722567",
+      "name": "Konos Speed Trail ATR Kadın Ayakkabı",
+      "price": 7799.96,
+      "old_price": 19499.9,
+      "discount_pct": 60.0,
+      "url": "https://www.trendyol.com/columbia/konos-speed-trail-atr-kadin-ayakkabi-p-1120722567?boutiqueId=61&merchantId=492363"
     },
     {
       "source": "trendyol",
@@ -57,39 +66,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1189356145",
-      "name": "Kahverengi Suni Kürk Mont",
-      "price": 8999.5,
-      "old_price": 17999.0,
+      "id": "905967963",
+      "name": "Kolej Yaka Çıtçıtlı Pamuk Astarlı Keten Karışımlı Ceket",
+      "price": 999.99,
+      "old_price": 1999.99,
       "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/kahverengi-suni-kurk-mont-p-1189356145?boutiqueId=61&merchantId=267"
-    },
-    {
-      "source": "trendyol",
-      "id": "1200094427",
-      "name": "Siyah Çift Taraflı Mont",
-      "price": 7999.5,
-      "old_price": 15999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/siyah-cift-tarafli-mont-p-1200094427?boutiqueId=61&merchantId=267"
-    },
-    {
-      "source": "trendyol",
-      "id": "1197056346",
-      "name": "Haki Mont",
-      "price": 6999.5,
-      "old_price": 13999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/haki-mont-p-1197056346?boutiqueId=61&merchantId=267"
-    },
-    {
-      "source": "trendyol",
-      "id": "1195130365",
-      "name": "Vizon Suni Kürk Kolları Triko Mont",
-      "price": 8999.5,
-      "old_price": 17999.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/network/vizon-suni-kurk-kollari-triko-mont-p-1195130365?boutiqueId=61&merchantId=267"
+      "url": "https://www.trendyol.com/defacto/kolej-yaka-citcitli-pamuk-astarli-keten-karisimli-ceket-p-905967963?boutiqueId=61&merchantId=1188"
     },
     {
       "source": "trendyol",
@@ -102,12 +84,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1193473449",
-      "name": "Orijinal Çok Gözlü Geniş İç Hacimli Su Geçirmez & Fermuarlı Yan Cepli Tote Bag | Ofis Okul Üniversite Spor İçin Askılı Anne Shopper Günlük Çok Amaçlı El Kol ve Omuz Çantası | Büyük Boy - 35x34x9 cm",
-      "price": 479.2,
-      "old_price": 879.2,
-      "discount_pct": 45.5,
-      "url": "https://www.trendyol.com/soho/orijinal-cok-gozlu-genis-ic-hacimli-su-gecirmez-fermuarli-yan-cepli-tote-bag-ofis-okul-universite-spor-icin-askili-anne-shopper-gunluk-cok-amacli-el-kol-ve-omuz-cantasi-buyuk-boy-35x34x9-cm-p-1193473449?boutiqueId=61&merchantId=352179"
+      "id": "935540741",
+      "name": "Kadın Beyaz Pudra Sneaker Günlük Spor Ayakkabı 041-2",
+      "price": 549.9,
+      "old_price": 1039.92,
+      "discount_pct": 47.1,
+      "url": "https://www.trendyol.com/solazer/kadin-beyaz-pudra-sneaker-gunluk-spor-ayakkabi-041-2-p-935540741?boutiqueId=61&merchantId=256998"
     },
     {
       "source": "hepsiburada",
@@ -126,6 +108,24 @@
       "old_price": 977.12,
       "discount_pct": 40.9,
       "url": "https://www.trendyol.com/pologrand-london/orijinal-kadin-genis-hacimli-shopper-su-gecirmez-parasut-kumas-astarli-dayanikli-fermuarli-tote-bag-okul-universite-is-spor-seyahat-gunluk-kullanim-icin-ozel-tasarim-buyuk-boy-omuz-ve-kol-cantasi-p-971113110?boutiqueId=61&merchantId=352179"
+    },
+    {
+      "source": "trendyol",
+      "id": "1215816050",
+      "name": "Regular Fit Su İtici Kapitone Fermuarlı Mont",
+      "price": 1559.99,
+      "old_price": 2599.99,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/defacto/regular-fit-su-itici-kapitone-fermuarli-mont-p-1215816050?boutiqueId=61&merchantId=1188"
+    },
+    {
+      "source": "trendyol",
+      "id": "4569760",
+      "name": "Mon Paris EDP 30 ml Kadın Parfüm 3614270561665",
+      "price": 3090.0,
+      "old_price": 5150.0,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/yves-saint-laurent/mon-paris-edp-30-ml-kadin-parfum-3614270561665-p-4569760?boutiqueId=61&merchantId=236430"
     }
   ],
   "price_drops": [
@@ -140,12 +140,12 @@
     },
     {
       "source": "trendyol",
-      "id": "71216984",
-      "name": "Afrodizyak Etkili - Taze Ve Çekici Koku - Spring 60 ml Extrait De Parfum Kadın Parfüm",
-      "price": 1396.2,
-      "previous_price": 1432.0,
-      "discount_pct": 22.0,
-      "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-taze-ve-cekici-koku-spring-60-ml-extrait-de-parfum-kadin-parfum-p-71216984?boutiqueId=61&merchantId=1146336"
+      "id": "1195087099",
+      "name": "Daısy Kadın Kürklü Kaz Tüyü Parlak Şişme Mont Siyah",
+      "price": 6399.99,
+      "previous_price": 6799.99,
+      "discount_pct": 20.0,
+      "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814"
     },
     {
       "source": "trendyol",
@@ -158,6 +158,15 @@
     },
     {
       "source": "trendyol",
+      "id": "1113052048",
+      "name": "J36 Ultra Android Oyun Konsolu Güncel El Atarisi 15.000 Oyun Hd Ekran Retro Oyunlar",
+      "price": 2555.0,
+      "previous_price": 2669.0,
+      "discount_pct": 10.0,
+      "url": "https://www.trendyol.com/omaze/j36-ultra-android-oyun-konsolu-guncel-el-atarisi-15-000-oyun-hd-ekran-retro-oyunlar-p-1113052048?boutiqueId=61&merchantId=136965"
+    },
+    {
+      "source": "trendyol",
       "id": "685744930",
       "name": "Beyaz 1. Nesil Pro A Kalite Uyumlu Tüm Telefonlar Ile Uyumlu Bluetooth 5.0 Kulaklık",
       "price": 503.73,
@@ -167,21 +176,21 @@
     },
     {
       "source": "trendyol",
+      "id": "672471753",
+      "name": "Pro 2 Kablosuz Kulak İçi Bluetooth Kulaklık Mikrofonlu Dokunmatik Kontrollü iOS ve Android Uyumlu",
+      "price": 503.23,
+      "previous_price": 506.7,
+      "discount_pct": 10.0,
+      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286"
+    },
+    {
+      "source": "trendyol",
       "id": "893370327",
       "name": "Air 4 Pro ANC Bluetooth Kulaklık Gürültü Engelleyici 4.Nesil K2 Çipli %40 Güçlendirilmiş Batarya",
       "price": 969.0,
       "previous_price": 969.3,
       "discount_pct": 10.0,
       "url": "https://www.trendyol.com/tarcin/air-4-pro-anc-bluetooth-kulaklik-gurultu-engelleyici-4-nesil-k2-cipli-40-guclendirilmis-batarya-p-893370327?boutiqueId=61&merchantId=953397"
-    },
-    {
-      "source": "trendyol",
-      "id": "672471753",
-      "name": "Pro 2 Kablosuz Kulak İçi Bluetooth Kulaklık Mikrofonlu Dokunmatik Kontrollü iOS ve Android Uyumlu",
-      "price": 503.23,
-      "previous_price": 506.7,
-      "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
     },
     {
       "source": "trendyol",
