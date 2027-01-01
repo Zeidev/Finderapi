@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "743605009",
+  "name": "Palmi Sıcak Tutma Özellikli 7 Litre Geniş XXL Dokunmatik 10 Ön Ayarlı Airfryer Sıcak Hava Fritözü",
+  "url": "https://www.trendyol.com/goldmaster/palmi-sicak-tutma-ozellikli-7-litre-genis-xxl-dokunmatik-10-on-ayarli-airfryer-sicak-hava-fritozu-p-743605009?boutiqueId=61&merchantId=865222",
+  "history": [
+    {
+      "at": "2027-01-01T12:01:48+00:00",
+      "price": 3779.82,
+      "old_price": 4999.0,
+      "discount_pct": 24.4,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T12:01:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 24.4,
+      "last_seen_at": "2027-01-01T12:01:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3779.82,
+    "all_time_high": 3779.82,
+    "avg_price": 3779.82,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 24.4,
+    "max_discount_pct": 24.4,
+    "last_discount_at": "2027-01-01T12:01:48+00:00"
+  }
+}

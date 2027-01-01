@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "903779041",
+  "name": "Vizon Bağlama Kemerli Geniş Yaka Normal Kesim Suni Deri Mont 50297363-VR052",
+  "url": "https://www.trendyol.com/pierre-cardin/vizon-baglama-kemerli-genis-yaka-normal-kesim-suni-deri-mont-50297363-vr052-p-903779041?boutiqueId=61&merchantId=150370",
+  "history": [
+    {
+      "at": "2027-01-01T12:01:48+00:00",
+      "price": 3199.68,
+      "old_price": 9999.0,
+      "discount_pct": 68.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T12:01:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 68.0,
+      "last_seen_at": "2027-01-01T12:01:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3199.68,
+    "all_time_high": 3199.68,
+    "avg_price": 3199.68,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 68.0,
+    "max_discount_pct": 68.0,
+    "last_discount_at": "2027-01-01T12:01:48+00:00"
+  }
+}

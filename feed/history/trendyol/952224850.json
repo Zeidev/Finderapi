@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "952224850",
+  "name": "D20 Ultra Robot Süpürge Beyaz, 13,000Pa Emiş Gücü, DuoScrub™ Paspaslama Sistemi",
+  "url": "https://www.trendyol.com/dreame/d20-ultra-robot-supurge-beyaz-13-000pa-emis-gucu-duoscrub-paspaslama-sistemi-p-952224850?boutiqueId=61&merchantId=150414",
+  "history": [
+    {
+      "at": "2027-01-01T12:01:48+00:00",
+      "price": 22300.0,
+      "old_price": 27664.0,
+      "discount_pct": 19.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T12:01:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 19.4,
+      "last_seen_at": "2027-01-01T12:01:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 22300.0,
+    "all_time_high": 22300.0,
+    "avg_price": 22300.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 19.4,
+    "max_discount_pct": 19.4,
+    "last_discount_at": "2027-01-01T12:01:48+00:00"
+  }
+}

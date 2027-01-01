@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "822681494",
+  "name": "LatteGo Tam Otomatik Espresso Makinesi, 20 Sıcak ve Soğuk İçecek, Silent Brew, EP5544/80",
+  "url": "https://www.trendyol.com/philips/lattego-tam-otomatik-espresso-makinesi-20-sicak-ve-soguk-icecek-silent-brew-ep5544-80-p-822681494?boutiqueId=61&merchantId=106394",
+  "history": [
+    {
+      "at": "2027-01-01T12:01:48+00:00",
+      "price": 22999.0,
+      "old_price": 39999.0,
+      "discount_pct": 42.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T12:01:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 42.5,
+      "last_seen_at": "2027-01-01T12:01:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 22999.0,
+    "all_time_high": 22999.0,
+    "avg_price": 22999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 42.5,
+    "max_discount_pct": 42.5,
+    "last_discount_at": "2027-01-01T12:01:48+00:00"
+  }
+}

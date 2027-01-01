@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1015804964",
+  "name": "Kadın Acı Kahverengi Süet Çıt Çıt Kapamalı Salash Omuz Çantası",
+  "url": "https://www.trendyol.com/densila/kadin-aci-kahverengi-suet-cit-cit-kapamali-salash-omuz-cantasi-p-1015804964?boutiqueId=61&merchantId=322674",
+  "history": [
+    {
+      "at": "2027-01-01T12:01:48+00:00",
+      "price": 422.69,
+      "old_price": 469.66,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T12:01:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2027-01-01T12:01:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 422.69,
+    "all_time_high": 422.69,
+    "avg_price": 422.69,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2027-01-01T12:01:48+00:00"
+  }
+}

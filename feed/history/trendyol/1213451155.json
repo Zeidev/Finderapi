@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1213451155",
+  "name": "Ribana Detaylı Crop Şişme Mont",
+  "url": "https://www.trendyol.com/basel-co/ribana-detayli-crop-sisme-mont-p-1213451155?boutiqueId=61&merchantId=788324",
+  "history": [
+    {
+      "at": "2027-01-01T12:01:48+00:00",
+      "price": 1258.31,
+      "old_price": 1402.35,
+      "discount_pct": 10.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T12:01:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.3,
+      "last_seen_at": "2027-01-01T12:01:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1258.31,
+    "all_time_high": 1258.31,
+    "avg_price": 1258.31,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.3,
+    "max_discount_pct": 10.3,
+    "last_discount_at": "2027-01-01T12:01:48+00:00"
+  }
+}

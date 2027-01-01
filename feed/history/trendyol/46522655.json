@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "46522655",
+  "name": "Troya Unisex Niche Parfüm 100 ml EDP Etkili",
+  "url": "https://www.trendyol.com/soel-parfum/troya-unisex-niche-parfum-100-ml-edp-etkili-p-46522655?boutiqueId=61&merchantId=410513",
+  "history": [
+    {
+      "at": "2027-01-01T12:01:48+00:00",
+      "price": 1513.8,
+      "old_price": 1879.0,
+      "discount_pct": 19.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T12:01:48+00:00",
+      "ended_at": null,
+      "max_discount_pct": 19.4,
+      "last_seen_at": "2027-01-01T12:01:48+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1513.8,
+    "all_time_high": 1513.8,
+    "avg_price": 1513.8,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 19.4,
+    "max_discount_pct": 19.4,
+    "last_discount_at": "2027-01-01T12:01:48+00:00"
+  }
+}
