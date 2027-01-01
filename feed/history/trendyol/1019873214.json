@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1019873214",
+  "name": "ARABOY DÜĞMELİ KAŞE KABAN",
+  "url": "https://www.trendyol.com/moda-acar/araboy-dugmeli-kase-kaban-p-1019873214?boutiqueId=61&merchantId=309757",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 2790.0,
+      "old_price": 3100.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2790.0,
+    "all_time_high": 2790.0,
+    "avg_price": 2790.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

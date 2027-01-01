@@ -2,7 +2,7 @@
   "source": "trendyol",
   "id": "71216984",
   "name": "Afrodizyak Etkili - Taze Ve Çekici Koku - Spring 60 ml Extrait De Parfum Kadın Parfüm",
-  "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-taze-ve-cekici-koku-spring-60-ml-extrait-de-parfum-kadin-parfum-p-71216984?boutiqueId=61&merchantId=1146336",
+  "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-taze-ve-cekici-koku-spring-60-ml-extrait-de-parfum-kadin-parfum-p-71216984?boutiqueId=61&merchantId=1185514",
   "history": [
     {
       "at": "2026-12-29T03:50:49+00:00",
@@ -25,23 +25,31 @@
         "Süper Fırsat Ürünü",
         "super-deal"
       ]
+    },
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 1194.6,
+      "old_price": 1344.6,
+      "discount_pct": 11.2,
+      "verified": false,
+      "trust_signals": []
     }
   ],
   "episodes": [
     {
       "started_at": "2026-12-29T03:50:49+00:00",
-      "ended_at": null,
+      "ended_at": "2027-01-01T20:13:50+00:00",
       "max_discount_pct": 22.0,
-      "last_seen_at": "2026-12-31T02:05:00+00:00"
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
     }
   ],
   "analysis": {
-    "all_time_low": 1396.2,
+    "all_time_low": 1194.6,
     "all_time_high": 1432.0,
-    "avg_price": 1414.1,
-    "price_changes": 2,
+    "avg_price": 1340.93,
+    "price_changes": 3,
     "discount_count": 1,
-    "active_discount": true,
+    "active_discount": false,
     "avg_discount_pct": 22.0,
     "max_discount_pct": 22.0,
     "last_discount_at": "2026-12-29T03:50:49+00:00"

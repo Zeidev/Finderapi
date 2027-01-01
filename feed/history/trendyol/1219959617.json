@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1219959617",
+  "name": "Kadın Kahverengi Yılan Desenli Çapraz Çanta AB100009SY",
+  "url": "https://www.trendyol.com/derimod/kadin-kahverengi-yilan-desenli-capraz-canta-ab100009sy-p-1219959617?boutiqueId=61&merchantId=73",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 2999.2,
+      "old_price": 3749.0,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2999.2,
+    "all_time_high": 2999.2,
+    "avg_price": 2999.2,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

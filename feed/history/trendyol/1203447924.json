@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1203447924",
+  "name": "Assn. Kadın Beyaz Strong sneaker Ayakkabı",
+  "url": "https://www.trendyol.com/polo/assn-kadin-beyaz-strong-sneaker-ayakkabi-p-1203447924?boutiqueId=61&merchantId=1247324",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 810.81,
+      "old_price": 925.0,
+      "discount_pct": 12.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.3,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 810.81,
+    "all_time_high": 810.81,
+    "avg_price": 810.81,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.3,
+    "max_discount_pct": 12.3,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

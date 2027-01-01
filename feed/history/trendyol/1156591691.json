@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1156591691",
+  "name": "Running stili spor ayakkabı",
+  "url": "https://www.trendyol.com/oysho/running-stili-spor-ayakkabi-p-1156591691?boutiqueId=61&merchantId=140957",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 1990.0,
+      "old_price": 2990.0,
+      "discount_pct": 33.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 33.4,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1990.0,
+    "all_time_high": 1990.0,
+    "avg_price": 1990.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 33.4,
+    "max_discount_pct": 33.4,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

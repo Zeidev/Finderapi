@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "697525312",
+  "name": "Kadın Siyah El Ve Omuz Çantası Yeni Sezon",
+  "url": "https://www.trendyol.com/just-polo/kadin-siyah-el-ve-omuz-cantasi-yeni-sezon-p-697525312?boutiqueId=61&merchantId=405661",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 1516.56,
+      "old_price": 1704.0,
+      "discount_pct": 11.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1516.56,
+    "all_time_high": 1516.56,
+    "avg_price": 1516.56,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

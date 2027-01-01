@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1183657500",
+  "name": "Kapüşonlu şişme mont",
+  "url": "https://www.trendyol.com/bershka/kapusonlu-sisme-mont-p-1183657500?boutiqueId=61&merchantId=104961",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 1390.0,
+      "old_price": 2590.0,
+      "discount_pct": 46.3,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 46.3,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1390.0,
+    "all_time_high": 1390.0,
+    "avg_price": 1390.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 46.3,
+    "max_discount_pct": 46.3,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

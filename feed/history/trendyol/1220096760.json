@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1220096760",
+  "name": "Lenovo Yoga Tab 11.1'' Tablet Kılıfı Yumuşak Kalem Bölmeli Akıllı Modlu Yatay ve Dikey Standlı Tri Folding",
+  "url": "https://www.trendyol.com/m-tk-moveteck/lenovo-yoga-tab-11-1-tablet-kilifi-yumusak-kalem-bolmeli-akilli-modlu-yatay-ve-dikey-standli-tri-folding-p-1220096760?boutiqueId=61&merchantId=193621",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 609.3,
+      "old_price": 677.0,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 609.3,
+    "all_time_high": 609.3,
+    "avg_price": 609.3,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

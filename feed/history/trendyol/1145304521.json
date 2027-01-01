@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1145304521",
+  "name": "S011 Basic retro spor ayakkabı",
+  "url": "https://www.trendyol.com/stradivarius/s011-basic-retro-spor-ayakkabi-p-1145304521?boutiqueId=61&merchantId=150331",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 950.0,
+      "old_price": 1390.0,
+      "discount_pct": 31.7,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 31.7,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 950.0,
+    "all_time_high": 950.0,
+    "avg_price": 950.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 31.7,
+    "max_discount_pct": 31.7,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

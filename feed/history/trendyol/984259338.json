@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "984259338",
+  "name": "Kapüşonlu suni kürk ceket",
+  "url": "https://www.trendyol.com/pull-bear/kapusonlu-suni-kurk-ceket-p-984259338?boutiqueId=61&merchantId=112044",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 1590.0,
+      "old_price": 2190.0,
+      "discount_pct": 27.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 27.4,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1590.0,
+    "all_time_high": 1590.0,
+    "avg_price": 1590.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 27.4,
+    "max_discount_pct": 27.4,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

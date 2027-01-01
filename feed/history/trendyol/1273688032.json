@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "1273688032",
+  "name": "Suni kürk detaylı bomber ceket",
+  "url": "https://www.trendyol.com/stradivarius/suni-kurk-detayli-bomber-ceket-p-1273688032?boutiqueId=61&merchantId=150331",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 2890.0,
+      "old_price": 4590.0,
+      "discount_pct": 37.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 37.0,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2890.0,
+    "all_time_high": 2890.0,
+    "avg_price": 2890.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 37.0,
+    "max_discount_pct": 37.0,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

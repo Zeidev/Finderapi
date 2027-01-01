@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1210403910",
+  "name": "Galaxy Tab S9 Fe/s10 Fe/S10 Lite 10.9 Uyumlu Kılıf Yumuşak Kalem Bölmeli Akıllı Uyku Modlu Yatay ve Dikey Standlı Kapak - Leopar Fiyonk Desenli",
+  "url": "https://www.trendyol.com/m-tk-moveteck/galaxy-tab-s9-fe-s10-fe-s10-lite-10-9-uyumlu-kilif-yumusak-kalem-bolmeli-akilli-uyku-modlu-yatay-ve-dikey-standli-kapak-leopar-fiyonk-desenli-p-1210403910?boutiqueId=61&merchantId=193621",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 647.1,
+      "old_price": 719.0,
+      "discount_pct": 10.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 10.0,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 647.1,
+    "all_time_high": 647.1,
+    "avg_price": 647.1,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 10.0,
+    "max_discount_pct": 10.0,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}

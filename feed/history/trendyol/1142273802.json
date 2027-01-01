@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1142273802",
+  "name": "Kadın Vegan Deri Yeşil El Çantası - Going on an Adventure Tasarım",
+  "url": "https://www.trendyol.com/dogo/kadin-vegan-deri-yesil-el-cantasi-going-on-an-adventure-tasarim-p-1142273802?boutiqueId=61&merchantId=4620",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 2799.99,
+      "old_price": 3499.99,
+      "discount_pct": 20.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2799.99,
+    "all_time_high": 2799.99,
+    "avg_price": 2799.99,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

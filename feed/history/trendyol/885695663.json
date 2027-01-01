@@ -11,14 +11,22 @@
       "discount_pct": 12.1,
       "verified": false,
       "trust_signals": []
+    },
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 14599.0,
+      "old_price": 16499.0,
+      "discount_pct": 11.5,
+      "verified": false,
+      "trust_signals": []
     }
   ],
   "episodes": [],
   "analysis": {
     "all_time_low": 14499.0,
-    "all_time_high": 14499.0,
-    "avg_price": 14499.0,
-    "price_changes": 1,
+    "all_time_high": 14599.0,
+    "avg_price": 14549.0,
+    "price_changes": 2,
     "discount_count": 0,
     "active_discount": false,
     "avg_discount_pct": 0,

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1030858201",
+  "name": "Kadın su geçirmez rüzgar geçirmez kalın kapüşonlu kemerli uzun mont",
+  "url": "https://www.trendyol.com/ressho/kadin-su-gecirmez-ruzgar-gecirmez-kalin-kapusonlu-kemerli-uzun-mont-p-1030858201?boutiqueId=61&merchantId=1055332",
+  "history": [
+    {
+      "at": "2027-01-01T20:13:50+00:00",
+      "price": 1759.2,
+      "old_price": 2199.0,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T20:13:50+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2027-01-01T20:13:50+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1759.2,
+    "all_time_high": 1759.2,
+    "avg_price": 1759.2,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2027-01-01T20:13:50+00:00"
+  }
+}
