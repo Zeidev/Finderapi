@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1074984346",
+  "name": "REDMI Note 15 Pro Plus 5G 8 GB+256 GB Buz Mavisi (Xiaomi Türkiye Garantili )",
+  "url": "https://www.trendyol.com/xiaomi/redmi-note-15-pro-plus-5g-8-gb-256-gb-buz-mavisi-xiaomi-turkiye-garantili-p-1074984346?boutiqueId=61&merchantId=984136",
+  "history": [
+    {
+      "at": "2027-01-01T03:38:55+00:00",
+      "price": 28499.0,
+      "old_price": 39999.0,
+      "discount_pct": 28.8,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı",
+        "Bugün Fiyatı Düşenler"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T03:38:55+00:00",
+      "ended_at": null,
+      "max_discount_pct": 28.8,
+      "last_seen_at": "2027-01-01T03:38:55+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 28499.0,
+    "all_time_high": 28499.0,
+    "avg_price": 28499.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 28.8,
+    "max_discount_pct": 28.8,
+    "last_discount_at": "2027-01-01T03:38:55+00:00"
+  }
+}

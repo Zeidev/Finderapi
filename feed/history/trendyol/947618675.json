@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "947618675",
+  "name": "Redmi Pad 2 4GB RAM 128GB ROM, Yeşil (Xiaomi Türkiye Garantili)",
+  "url": "https://www.trendyol.com/xiaomi/redmi-pad-2-4gb-ram-128gb-rom-yesil-xiaomi-turkiye-garantili-p-947618675?boutiqueId=61&merchantId=984136",
+  "history": [
+    {
+      "at": "2027-01-01T03:38:55+00:00",
+      "price": 9599.0,
+      "old_price": 12999.0,
+      "discount_pct": 26.2,
+      "verified": true,
+      "trust_signals": [
+        "Bugün Fiyatı Düşenler",
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T03:38:55+00:00",
+      "ended_at": null,
+      "max_discount_pct": 26.2,
+      "last_seen_at": "2027-01-01T03:38:55+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 9599.0,
+    "all_time_high": 9599.0,
+    "avg_price": 9599.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 26.2,
+    "max_discount_pct": 26.2,
+    "last_discount_at": "2027-01-01T03:38:55+00:00"
+  }
+}

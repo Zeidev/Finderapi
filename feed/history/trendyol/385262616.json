@@ -2,7 +2,7 @@
   "source": "trendyol",
   "id": "385262616",
   "name": "Afrodizyak Etkili - Kadın Parfüm - Soleil Levant 100 ml Extrait De Parfum",
-  "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-kadin-parfum-soleil-levant-100-ml-extrait-de-parfum-p-385262616?boutiqueId=61&merchantId=1146336",
+  "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-kadin-parfum-soleil-levant-100-ml-extrait-de-parfum-p-385262616?boutiqueId=61&merchantId=1185514",
   "history": [
     {
       "at": "2026-12-26T10:26:29+00:00",
@@ -17,23 +17,31 @@
         "Süper Fırsat Ürünü",
         "super-deal"
       ]
+    },
+    {
+      "at": "2027-01-01T03:38:55+00:00",
+      "price": 1343.28,
+      "old_price": 1493.28,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
     }
   ],
   "episodes": [
     {
       "started_at": "2026-12-26T10:26:29+00:00",
-      "ended_at": null,
+      "ended_at": "2027-01-01T03:38:55+00:00",
       "max_discount_pct": 16.6,
-      "last_seen_at": "2026-12-27T00:16:56+00:00"
+      "last_seen_at": "2027-01-01T03:38:55+00:00"
     }
   ],
   "analysis": {
     "all_time_low": 1328.4,
-    "all_time_high": 1328.4,
-    "avg_price": 1328.4,
-    "price_changes": 1,
+    "all_time_high": 1343.28,
+    "avg_price": 1335.84,
+    "price_changes": 2,
     "discount_count": 1,
-    "active_discount": true,
+    "active_discount": false,
     "avg_discount_pct": 16.6,
     "max_discount_pct": 16.6,
     "last_discount_at": "2026-12-26T10:26:29+00:00"

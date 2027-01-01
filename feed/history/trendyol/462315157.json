@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "462315157",
+  "name": "STN Kablosuz Bluetooth Kulaklık Led Işıklı Mikrofonlu Kedili Kulaklık",
+  "url": "https://www.trendyol.com/10numara/stn-kablosuz-bluetooth-kulaklik-led-isikli-mikrofonlu-kedili-kulaklik-p-462315157?boutiqueId=61&merchantId=1386725",
+  "history": [
+    {
+      "at": "2027-01-01T03:38:55+00:00",
+      "price": 349.0,
+      "old_price": 429.0,
+      "discount_pct": 18.6,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T03:38:55+00:00",
+      "ended_at": null,
+      "max_discount_pct": 18.6,
+      "last_seen_at": "2027-01-01T03:38:55+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 349.0,
+    "all_time_high": 349.0,
+    "avg_price": 349.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 18.6,
+    "max_discount_pct": 18.6,
+    "last_discount_at": "2027-01-01T03:38:55+00:00"
+  }
+}

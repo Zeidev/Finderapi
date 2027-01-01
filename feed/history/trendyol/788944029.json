@@ -1,0 +1,39 @@
+{
+  "source": "trendyol",
+  "id": "788944029",
+  "name": "Afrodizyaklı Etkili Kadın Parfüm Favori Hafif Ve Kalıcı Red Edp 50ml",
+  "url": "https://www.trendyol.com/lost-scent/afrodizyakli-etkili-kadin-parfum-favori-hafif-ve-kalici-red-edp-50ml-p-788944029?boutiqueId=61&merchantId=1185514",
+  "history": [
+    {
+      "at": "2027-01-01T03:38:55+00:00",
+      "price": 775.15,
+      "old_price": 1011.5,
+      "discount_pct": 23.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı",
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-01T03:38:55+00:00",
+      "ended_at": null,
+      "max_discount_pct": 23.4,
+      "last_seen_at": "2027-01-01T03:38:55+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 775.15,
+    "all_time_high": 775.15,
+    "avg_price": 775.15,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 23.4,
+    "max_discount_pct": 23.4,
+    "last_discount_at": "2027-01-01T03:38:55+00:00"
+  }
+}
