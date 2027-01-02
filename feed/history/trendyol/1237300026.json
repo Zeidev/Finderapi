@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1237300026",
+  "name": "Desenli şişme mont",
+  "url": "https://www.trendyol.com/ipekyol/desenli-sisme-mont-p-1237300026?boutiqueId=61&merchantId=1138",
+  "history": [
+    {
+      "at": "2027-01-02T15:13:28+00:00",
+      "price": 6999.5,
+      "old_price": 11199.2,
+      "discount_pct": 37.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T15:13:28+00:00",
+      "ended_at": null,
+      "max_discount_pct": 37.5,
+      "last_seen_at": "2027-01-02T15:13:28+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 6999.5,
+    "all_time_high": 6999.5,
+    "avg_price": 6999.5,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 37.5,
+    "max_discount_pct": 37.5,
+    "last_discount_at": "2027-01-02T15:13:28+00:00"
+  }
+}

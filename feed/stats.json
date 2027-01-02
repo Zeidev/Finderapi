@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T07:59:45+00:00",
+  "generated_at": "2027-01-02T15:13:28+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 82,
-    "verified_count": 58,
-    "products_tracked": 616,
-    "avg_discount_pct": 22.4,
-    "price_drop_count": 10
+    "deal_count": 95,
+    "verified_count": 77,
+    "products_tracked": 634,
+    "avg_discount_pct": 24.5,
+    "price_drop_count": 13
   },
   "by_source": {
     "trendyol": {
-      "deals": 78,
-      "verified": 54,
-      "avg_discount_pct": 22.9,
-      "max_discount_pct": 50.4,
+      "deals": 91,
+      "verified": 73,
+      "avg_discount_pct": 25.0,
+      "max_discount_pct": 61.8,
       "average_rating": 4.3
     },
     "hepsiburada": {
@@ -39,12 +39,57 @@
   "top_discounts": [
     {
       "source": "trendyol",
-      "id": "1190910767",
-      "name": "Dokulu tokalı kutu çanta",
-      "price": 690.0,
-      "old_price": 1390.0,
-      "discount_pct": 50.4,
-      "url": "https://www.trendyol.com/bershka/dokulu-tokali-kutu-canta-p-1190910767?boutiqueId=61&merchantId=104961"
+      "id": "1220126766",
+      "name": "Kadın Koyu Haki Kapüşonlu Çıtçıt Kapamalı Kapitone Uzun Kaban 50328177-VR111",
+      "price": 3059.98,
+      "old_price": 7999.95,
+      "discount_pct": 61.8,
+      "url": "https://www.trendyol.com/u-s-polo-assn/kadin-koyu-haki-kapusonlu-citcit-kapamali-kapitone-uzun-kaban-50328177-vr111-p-1220126766?boutiqueId=61&merchantId=163"
+    },
+    {
+      "source": "trendyol",
+      "id": "806350441",
+      "name": "Passıon Kadın Parfümü -100 ml",
+      "price": 533.25,
+      "old_price": 1185.0,
+      "discount_pct": 55.0,
+      "url": "https://www.trendyol.com/alberto-taccini/passion-kadin-parfumu-100-ml-p-806350441?boutiqueId=61&merchantId=2727"
+    },
+    {
+      "source": "trendyol",
+      "id": "453763086",
+      "name": "Alberto Taccini Maıa Kadın Parfümü -100 ml",
+      "price": 495.0,
+      "old_price": 1100.0,
+      "discount_pct": 55.0,
+      "url": "https://www.trendyol.com/alberto-taccini/alberto-taccini-maia-kadin-parfumu-100-ml-p-453763086?boutiqueId=61&merchantId=2727"
+    },
+    {
+      "source": "trendyol",
+      "id": "232629872",
+      "name": "Rhea Kadın Parfümü 50 ml",
+      "price": 451.35,
+      "old_price": 1003.0,
+      "discount_pct": 55.0,
+      "url": "https://www.trendyol.com/alberto-taccini/rhea-kadin-parfumu-50-ml-p-232629872?boutiqueId=61&merchantId=2727"
+    },
+    {
+      "source": "trendyol",
+      "id": "782571761",
+      "name": "5000 Serisi Türk Kahvesi Makinesi, Közde Türk Kahvesi Pişirme Fonksiyonu, HDA150/61",
+      "price": 1999.0,
+      "old_price": 3799.0,
+      "discount_pct": 47.4,
+      "url": "https://www.trendyol.com/philips/5000-serisi-turk-kahvesi-makinesi-kozde-turk-kahvesi-pisirme-fonksiyonu-hda150-61-p-782571761?boutiqueId=61&merchantId=4513"
+    },
+    {
+      "source": "trendyol",
+      "id": "935540741",
+      "name": "Kadın Beyaz Pudra Sneaker Günlük Spor Ayakkabı 041-2",
+      "price": 549.9,
+      "old_price": 1039.92,
+      "discount_pct": 47.1,
+      "url": "https://www.trendyol.com/solazer/kadin-beyaz-pudra-sneaker-gunluk-spor-ayakkabi-041-2-p-935540741?boutiqueId=61&merchantId=256998"
     },
     {
       "source": "trendyol",
@@ -75,57 +120,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1183110910",
-      "name": "Kapüşonlu kapitone ceket",
-      "price": 1390.0,
-      "old_price": 2590.0,
-      "discount_pct": 46.3,
-      "url": "https://www.trendyol.com/stradivarius/kapusonlu-kapitone-ceket-p-1183110910?boutiqueId=61&merchantId=150331"
-    },
-    {
-      "source": "trendyol",
       "id": "1080199395",
       "name": "Günlük deri spor ayakkabı",
       "price": 1190.0,
       "old_price": 2190.0,
       "discount_pct": 45.7,
       "url": "https://www.trendyol.com/stradivarius/gunluk-deri-spor-ayakkabi-p-1080199395?boutiqueId=61&merchantId=150331"
-    },
-    {
-      "source": "trendyol",
-      "id": "951423247",
-      "name": "Spor ayakkabı",
-      "price": 1090.0,
-      "old_price": 1890.0,
-      "discount_pct": 42.3,
-      "url": "https://www.trendyol.com/bershka/spor-ayakkabi-p-951423247?boutiqueId=61&merchantId=104961"
-    },
-    {
-      "source": "trendyol",
-      "id": "959898373",
-      "name": "MİNİ BOWLING ÇANTA",
-      "price": 950.0,
-      "old_price": 1590.0,
-      "discount_pct": 40.3,
-      "url": "https://www.trendyol.com/bershka/mini-bowling-canta-p-959898373?boutiqueId=61&merchantId=104961"
-    },
-    {
-      "source": "trendyol",
-      "id": "980852499",
-      "name": "Kapüşonlu şişme ceket",
-      "price": 1990.0,
-      "old_price": 3290.0,
-      "discount_pct": 39.5,
-      "url": "https://www.trendyol.com/pull-bear/kapusonlu-sisme-ceket-p-980852499?boutiqueId=61&merchantId=112044"
-    },
-    {
-      "source": "trendyol",
-      "id": "87832608",
-      "name": "324 Kadın Parfüm Oriental Edp 50ml Brgpen324",
-      "price": 370.0,
-      "old_price": 600.0,
-      "discount_pct": 38.3,
-      "url": "https://www.trendyol.com/bargello/324-kadin-parfum-oriental-edp-50ml-brgpen324-p-87832608?boutiqueId=61&merchantId=334474"
     }
   ],
   "price_drops": [
@@ -140,12 +140,21 @@
     },
     {
       "source": "trendyol",
-      "id": "789123071",
-      "name": "RUBY Bordo Retro Model A Kalite Ithal Büyük Boy Kadın Omuz Çantası",
-      "price": 559.2,
-      "previous_price": 616.52,
+      "id": "1195087099",
+      "name": "Daısy Kadın Kürklü Kaz Tüyü Parlak Şişme Mont Siyah",
+      "price": 6399.99,
+      "previous_price": 6799.99,
       "discount_pct": 20.0,
-      "url": "https://www.trendyol.com/mojeva/ruby-bordo-retro-model-a-kalite-ithal-buyuk-boy-kadin-omuz-cantasi-p-789123071?boutiqueId=61&merchantId=713822"
+      "url": "https://www.trendyol.com/lufian/daisy-kadin-kurklu-kaz-tuyu-parlak-sisme-mont-siyah-p-1195087099?boutiqueId=61&merchantId=104814"
+    },
+    {
+      "source": "trendyol",
+      "id": "1274455693",
+      "name": "PSP Pandora Kutusu 36800 Oyunlu Wi-Fi 3D Retro Oyun Konsolu 2 Kablosuz Kumandalı HDMI 1080p 64 GB",
+      "price": 2732.01,
+      "previous_price": 2745.74,
+      "discount_pct": 11.6,
+      "url": "https://www.trendyol.com/idragon/psp-pandora-kutusu-36800-oyunlu-wi-fi-3d-retro-oyun-konsolu-2-kablosuz-kumandali-hdmi-1080p-64-gb-p-1274455693?boutiqueId=61&merchantId=1074327"
     },
     {
       "source": "trendyol",
@@ -167,6 +176,15 @@
     },
     {
       "source": "trendyol",
+      "id": "1236795535",
+      "name": "Air 2.Nesil Pro İos Android Uyumlu Kablosuz Bluetooth Kulaklık Şeffaf Kılıf Hediyeli",
+      "price": 608.3,
+      "previous_price": 749.99,
+      "discount_pct": 10.0,
+      "url": "https://www.trendyol.com/wunitech/air-2-nesil-pro-ios-android-uyumlu-kablosuz-bluetooth-kulaklik-seffaf-kilif-hediyeli-p-1236795535?boutiqueId=61&merchantId=1135365"
+    },
+    {
+      "source": "trendyol",
       "id": "1113052048",
       "name": "J36 Ultra Android Oyun Konsolu Güncel El Atarisi 15.000 Oyun Hd Ekran Retro Oyunlar",
       "price": 2555.0,
@@ -176,12 +194,21 @@
     },
     {
       "source": "trendyol",
-      "id": "1079557737",
-      "name": "Yeni Sezon Kadın Deri Mont Kürk Yaka Mont Deri Kürk Yaka Deri Ceket Mont Kadın",
-      "price": 1699.15,
-      "previous_price": 1716.15,
-      "discount_pct": 15.0,
-      "url": "https://www.trendyol.com/gm-butikk/yeni-sezon-kadin-deri-mont-kurk-yaka-mont-deri-kurk-yaka-deri-ceket-mont-kadin-p-1079557737?boutiqueId=61&merchantId=614862"
+      "id": "886435401",
+      "name": "Aphrodisiac Etkili Crystal Exrait Kadın Parfüm 60 ml",
+      "price": 1169.29,
+      "previous_price": 1396.2,
+      "discount_pct": 11.4,
+      "url": "https://www.trendyol.com/le-cardes/aphrodisiac-etkili-crystal-exrait-kadin-parfum-60-ml-p-886435401?boutiqueId=61&merchantId=1185514"
+    },
+    {
+      "source": "trendyol",
+      "id": "71216984",
+      "name": "Afrodizyak Etkili - Taze Ve Çekici Koku - Spring 60 ml Extrait De Parfum Kadın Parfüm",
+      "price": 1194.6,
+      "previous_price": 1396.2,
+      "discount_pct": 11.2,
+      "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-taze-ve-cekici-koku-spring-60-ml-extrait-de-parfum-kadin-parfum-p-71216984?boutiqueId=61&merchantId=1185514"
     },
     {
       "source": "trendyol",
@@ -194,21 +221,21 @@
     },
     {
       "source": "trendyol",
+      "id": "672471753",
+      "name": "Pro 2 Kablosuz Kulak İçi Bluetooth Kulaklık Mikrofonlu Dokunmatik Kontrollü iOS ve Android Uyumlu",
+      "price": 503.23,
+      "previous_price": 506.7,
+      "discount_pct": 10.0,
+      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
+    },
+    {
+      "source": "trendyol",
       "id": "893370327",
       "name": "Air 4 Pro ANC Bluetooth Kulaklık Gürültü Engelleyici 4.Nesil K2 Çipli %40 Güçlendirilmiş Batarya",
       "price": 969.0,
       "previous_price": 969.3,
       "discount_pct": 10.0,
       "url": "https://www.trendyol.com/tarcin/air-4-pro-anc-bluetooth-kulaklik-gurultu-engelleyici-4-nesil-k2-cipli-40-guclendirilmis-batarya-p-893370327?boutiqueId=61&merchantId=953397"
-    },
-    {
-      "source": "trendyol",
-      "id": "672471753",
-      "name": "Pro 2 Kablosuz Kulak İçi Bluetooth Kulaklık Mikrofonlu Dokunmatik Kontrollü iOS ve Android Uyumlu",
-      "price": 503.23,
-      "previous_price": 506.7,
-      "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286"
     },
     {
       "source": "trendyol",

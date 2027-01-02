@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1145304556",
+  "name": "Retro deri spor ayakkabı",
+  "url": "https://www.trendyol.com/stradivarius/retro-deri-spor-ayakkabi-p-1145304556?boutiqueId=61&merchantId=150331",
+  "history": [
+    {
+      "at": "2027-01-02T15:13:28+00:00",
+      "price": 1190.0,
+      "old_price": 2190.0,
+      "discount_pct": 45.7,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T15:13:28+00:00",
+      "ended_at": null,
+      "max_discount_pct": 45.7,
+      "last_seen_at": "2027-01-02T15:13:28+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1190.0,
+    "all_time_high": 1190.0,
+    "avg_price": 1190.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 45.7,
+    "max_discount_pct": 45.7,
+    "last_discount_at": "2027-01-02T15:13:28+00:00"
+  }
+}

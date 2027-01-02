@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "443805738",
+  "name": "Easy Fry & Grill XXL  8 Programlı Az Yağlı Fritöz - 6,5 Litre",
+  "url": "https://www.trendyol.com/tefal/easy-fry-grill-xxl-8-programli-az-yagli-fritoz-6-5-litre-p-443805738?boutiqueId=61&merchantId=666046",
+  "history": [
+    {
+      "at": "2027-01-02T15:13:28+00:00",
+      "price": 14999.0,
+      "old_price": 21999.0,
+      "discount_pct": 31.8,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T15:13:28+00:00",
+      "ended_at": null,
+      "max_discount_pct": 31.8,
+      "last_seen_at": "2027-01-02T15:13:28+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 14999.0,
+    "all_time_high": 14999.0,
+    "avg_price": 14999.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 31.8,
+    "max_discount_pct": 31.8,
+    "last_discount_at": "2027-01-02T15:13:28+00:00"
+  }
+}

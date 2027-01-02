@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "232629872",
+  "name": "Rhea Kadın Parfümü 50 ml",
+  "url": "https://www.trendyol.com/alberto-taccini/rhea-kadin-parfumu-50-ml-p-232629872?boutiqueId=61&merchantId=2727",
+  "history": [
+    {
+      "at": "2027-01-02T15:13:28+00:00",
+      "price": 451.35,
+      "old_price": 1003.0,
+      "discount_pct": 55.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T15:13:28+00:00",
+      "ended_at": null,
+      "max_discount_pct": 55.0,
+      "last_seen_at": "2027-01-02T15:13:28+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 451.35,
+    "all_time_high": 451.35,
+    "avg_price": 451.35,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 55.0,
+    "max_discount_pct": 55.0,
+    "last_discount_at": "2027-01-02T15:13:28+00:00"
+  }
+}

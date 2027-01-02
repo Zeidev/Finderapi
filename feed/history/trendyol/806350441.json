@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "806350441",
+  "name": "Passıon Kadın Parfümü -100 ml",
+  "url": "https://www.trendyol.com/alberto-taccini/passion-kadin-parfumu-100-ml-p-806350441?boutiqueId=61&merchantId=2727",
+  "history": [
+    {
+      "at": "2027-01-02T15:13:28+00:00",
+      "price": 533.25,
+      "old_price": 1185.0,
+      "discount_pct": 55.0,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T15:13:28+00:00",
+      "ended_at": null,
+      "max_discount_pct": 55.0,
+      "last_seen_at": "2027-01-02T15:13:28+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 533.25,
+    "all_time_high": 533.25,
+    "avg_price": 533.25,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 55.0,
+    "max_discount_pct": 55.0,
+    "last_discount_at": "2027-01-02T15:13:28+00:00"
+  }
+}

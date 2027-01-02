@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "1226163289",
+  "name": "Kadın Süet Deri El Çantası Omuz Çantası",
+  "url": "https://www.trendyol.com/fiori/kadin-suet-deri-el-cantasi-omuz-cantasi-p-1226163289?boutiqueId=61&merchantId=135144",
+  "history": [
+    {
+      "at": "2027-01-02T15:13:28+00:00",
+      "price": 508.54,
+      "old_price": 580.51,
+      "discount_pct": 12.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T15:13:28+00:00",
+      "ended_at": null,
+      "max_discount_pct": 12.4,
+      "last_seen_at": "2027-01-02T15:13:28+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 508.54,
+    "all_time_high": 508.54,
+    "avg_price": 508.54,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 12.4,
+    "max_discount_pct": 12.4,
+    "last_discount_at": "2027-01-02T15:13:28+00:00"
+  }
+}
