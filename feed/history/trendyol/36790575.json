@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "36790575",
+  "name": "Pleasures EDP Parfüm 30 ml",
+  "url": "https://www.trendyol.com/estee-lauder/pleasures-edp-parfum-30-ml-p-36790575?boutiqueId=61&merchantId=109236",
+  "history": [
+    {
+      "at": "2027-01-02T01:24:18+00:00",
+      "price": 2203.5,
+      "old_price": 3390.0,
+      "discount_pct": 35.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T01:24:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 35.0,
+      "last_seen_at": "2027-01-02T01:24:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 2203.5,
+    "all_time_high": 2203.5,
+    "avg_price": 2203.5,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 35.0,
+    "max_discount_pct": 35.0,
+    "last_discount_at": "2027-01-02T01:24:18+00:00"
+  }
+}

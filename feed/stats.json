@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:13:50+00:00",
+  "generated_at": "2027-01-02T01:24:18+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
@@ -8,18 +8,18 @@
   ],
   "totals": {
     "deal_count": 81,
-    "verified_count": 49,
-    "products_tracked": 575,
-    "avg_discount_pct": 19.6,
-    "price_drop_count": 10
+    "verified_count": 58,
+    "products_tracked": 595,
+    "avg_discount_pct": 24.6,
+    "price_drop_count": 13
   },
   "by_source": {
     "trendyol": {
       "deals": 77,
-      "verified": 45,
-      "avg_discount_pct": 19.9,
-      "max_discount_pct": 47.4,
-      "average_rating": 4.2
+      "verified": 54,
+      "avg_discount_pct": 25.2,
+      "max_discount_pct": 70.0,
+      "average_rating": 4.3
     },
     "hepsiburada": {
       "deals": 0,
@@ -37,6 +37,42 @@
     }
   },
   "top_discounts": [
+    {
+      "source": "trendyol",
+      "id": "858273298",
+      "name": "LANASSI - Kadın Orta Boy Kahverengi İki Bölmeli Zincir Omuz Askılı Çapraz Çanta",
+      "price": 3299.67,
+      "old_price": 10998.9,
+      "discount_pct": 70.0,
+      "url": "https://www.trendyol.com/aldo/lanassi-kadin-orta-boy-kahverengi-iki-bolmeli-zincir-omuz-askili-capraz-canta-p-858273298?boutiqueId=61&merchantId=430075"
+    },
+    {
+      "source": "trendyol",
+      "id": "982791513",
+      "name": "EVENA - Kadın Küçük Boy Kahverengi Tek Bölmeli Çıkarılabilir Ayarlı Çapraz Askılı Omuz Çantası",
+      "price": 3662.59,
+      "old_price": 9898.9,
+      "discount_pct": 63.0,
+      "url": "https://www.trendyol.com/aldo/evena-kadin-kucuk-boy-kahverengi-tek-bolmeli-cikarilabilir-ayarli-capraz-askili-omuz-cantasi-p-982791513?boutiqueId=61&merchantId=430075"
+    },
+    {
+      "source": "trendyol",
+      "id": "1223498408",
+      "name": "JENNNA - Kadın Suni Deri Bordo Fermuarlı Omuz Çantası",
+      "price": 2848.59,
+      "old_price": 7698.9,
+      "discount_pct": 63.0,
+      "url": "https://www.trendyol.com/aldo/jennna-kadin-suni-deri-bordo-fermuarli-omuz-cantasi-p-1223498408?boutiqueId=61&merchantId=430075"
+    },
+    {
+      "source": "trendyol",
+      "id": "374937294",
+      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
+      "price": 19400.0,
+      "old_price": 38800.0,
+      "discount_pct": 50.0,
+      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500"
+    },
     {
       "source": "trendyol",
       "id": "782571761",
@@ -75,60 +111,42 @@
     },
     {
       "source": "trendyol",
-      "id": "980852499",
-      "name": "Kapüşonlu şişme ceket",
-      "price": 1990.0,
-      "old_price": 3290.0,
-      "discount_pct": 39.5,
-      "url": "https://www.trendyol.com/pull-bear/kapusonlu-sisme-ceket-p-980852499?boutiqueId=61&merchantId=112044"
+      "id": "1192102573",
+      "name": "Kapüşonlu basic şişme ceket",
+      "price": 1390.0,
+      "old_price": 2590.0,
+      "discount_pct": 46.3,
+      "url": "https://www.trendyol.com/stradivarius/kapusonlu-basic-sisme-ceket-p-1192102573?boutiqueId=61&merchantId=150331"
     },
     {
       "source": "trendyol",
-      "id": "932352075",
-      "name": "Orijinal Kadın Mini Urban Çapraz Ayarlanabilir Askılı Yumuşak Dokulu Noel Hediyelik Sevgiliye Arkadaşa Anneye Hediye Doğum Günü Yılbaşı Hediyesi Küçük Boy Günlük Kullanım Omuz Çantası - 15x20x5 cm",
-      "price": 399.2,
-      "old_price": 649.2,
-      "discount_pct": 38.5,
-      "url": "https://www.trendyol.com/pologrand-london/orijinal-kadin-mini-urban-capraz-ayarlanabilir-askili-yumusak-dokulu-noel-hediyelik-sevgiliye-arkadasa-anneye-hediye-dogum-gunu-yilbasi-hediyesi-kucuk-boy-gunluk-kullanim-omuz-cantasi-15x20x5-cm-p-932352075?boutiqueId=61&merchantId=352179"
-    },
-    {
-      "source": "trendyol",
-      "id": "87832608",
-      "name": "324 Kadın Parfüm Oriental Edp 50ml Brgpen324",
-      "price": 370.0,
-      "old_price": 600.0,
-      "discount_pct": 38.3,
-      "url": "https://www.trendyol.com/bargello/324-kadin-parfum-oriental-edp-50ml-brgpen324-p-87832608?boutiqueId=61&merchantId=334474"
-    },
-    {
-      "source": "trendyol",
-      "id": "1273688032",
-      "name": "Suni kürk detaylı bomber ceket",
-      "price": 2890.0,
-      "old_price": 4590.0,
-      "discount_pct": 37.0,
-      "url": "https://www.trendyol.com/stradivarius/suni-kurk-detayli-bomber-ceket-p-1273688032?boutiqueId=61&merchantId=150331"
-    },
-    {
-      "source": "trendyol",
-      "id": "100197018",
-      "name": "Al 799 Tkm Ikili Türk Kahvesi Makinesi",
-      "price": 5142.0,
-      "old_price": 7999.0,
-      "discount_pct": 35.7,
-      "url": "https://www.trendyol.com/altus/al-799-tkm-ikili-turk-kahvesi-makinesi-p-100197018?boutiqueId=61&merchantId=115710"
-    },
-    {
-      "source": "trendyol",
-      "id": "802087534",
-      "name": "Comme une Evidence EDP- Comme Une Evidence- Kadın Parfüm-50ml",
-      "price": 1552.73,
-      "old_price": 2400.0,
-      "discount_pct": 35.3,
-      "url": "https://www.trendyol.com/yves-rocher/comme-une-evidence-edp-comme-une-evidence-kadin-parfum-50ml-p-802087534?boutiqueId=61&merchantId=365328"
+      "id": "1080199395",
+      "name": "Günlük deri spor ayakkabı",
+      "price": 1190.0,
+      "old_price": 2190.0,
+      "discount_pct": 45.7,
+      "url": "https://www.trendyol.com/stradivarius/gunluk-deri-spor-ayakkabi-p-1080199395?boutiqueId=61&merchantId=150331"
     }
   ],
   "price_drops": [
+    {
+      "source": "trendyol",
+      "id": "1253080893",
+      "name": "Laila Kadın Şişme Mont, Kapüşonlu, Çift Taraflı, Suni Kürk Detaylı, Siyah",
+      "price": 11940.0,
+      "previous_price": 14925.0,
+      "discount_pct": 40.0,
+      "url": "https://www.trendyol.com/save-the-duck/laila-kadin-sisme-mont-kapusonlu-cift-tarafli-suni-kurk-detayli-siyah-p-1253080893?boutiqueId=61&merchantId=1113256"
+    },
+    {
+      "source": "trendyol",
+      "id": "862457991",
+      "name": "L10s Pro Gen 2 Robot Süpürge Beyaz, 7.000PA Emiş Gücü",
+      "price": 9909.0,
+      "previous_price": 9920.0,
+      "discount_pct": 29.2,
+      "url": "https://www.trendyol.com/dreame/l10s-pro-gen-2-robot-supurge-beyaz-7-000pa-emis-gucu-p-862457991?boutiqueId=61&merchantId=716711"
+    },
     {
       "source": "trendyol",
       "id": "1074984351",
@@ -137,6 +155,24 @@
       "previous_price": 29330.0,
       "discount_pct": 28.8,
       "url": "https://www.trendyol.com/xiaomi/redmi-note-15-pro-plus-5g-8-gb-256-gb-mocha-xiaomi-turkiye-garantili-p-1074984351?boutiqueId=61&merchantId=984136"
+    },
+    {
+      "source": "trendyol",
+      "id": "1217026657",
+      "name": "Kadın Bej Su İtici Mont 6K2TM84034",
+      "price": 7999.9,
+      "previous_price": 9999.9,
+      "discount_pct": 20.0,
+      "url": "https://www.trendyol.com/greyder/kadin-bej-su-itici-mont-6k2tm84034-p-1217026657?boutiqueId=61&merchantId=106365"
+    },
+    {
+      "source": "trendyol",
+      "id": "878842175",
+      "name": "Amour Infini EDP Kadın Parfüm 50 ml|Çiçeksi|Frenk Üzümü, Bergamot, Yasemin, Portakal Çiçeği, Vanilya",
+      "price": 799.0,
+      "previous_price": 899.4,
+      "discount_pct": 11.1,
+      "url": "https://www.trendyol.com/pierre-cardin/amour-infini-edp-kadin-parfum-50-ml-ciceksi-frenk-uzumu-bergamot-yasemin-portakal-cicegi-vanilya-p-878842175?boutiqueId=61&merchantId=1124648"
     },
     {
       "source": "trendyol",
@@ -199,7 +235,7 @@
       "price": 503.23,
       "previous_price": 506.7,
       "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=943245"
+      "url": "https://www.trendyol.com/barbanti-mobile/pro-2-kablosuz-kulak-ici-bluetooth-kulaklik-mikrofonlu-dokunmatik-kontrollu-ios-ve-android-uyumlu-p-672471753?boutiqueId=61&merchantId=1247286"
     },
     {
       "source": "trendyol",
@@ -209,15 +245,6 @@
       "previous_price": 990.0,
       "discount_pct": 10.0,
       "url": "https://www.trendyol.com/tarcin/air-pro-5-anc-bluetooth-kablosuz-kulaklik-aktif-gurultu-engelleme-dokunmatik-kontrol-usb-c-sarj-kutusu-ios-ve-android-uyumlu-p-1230829048?boutiqueId=61&merchantId=953397"
-    },
-    {
-      "source": "trendyol",
-      "id": "1204811934",
-      "name": "Kablosuz Çift Kollu Oyun Konsolu 30.000 Oyunlu Retro 4K HDMI uyumlu 53 Emülatörlü 1080P Görüntü 2.4G Gaming Atari",
-      "price": 2859.0,
-      "previous_price": 2869.0,
-      "discount_pct": 10.0,
-      "url": "https://www.trendyol.com/teknodrone/kablosuz-cift-kollu-oyun-konsolu-30-000-oyunlu-retro-4k-hdmi-uyumlu-53-emulatorlu-1080p-goruntu-2-4g-gaming-atari-p-1204811934?boutiqueId=61&merchantId=136965"
     }
   ]
 }

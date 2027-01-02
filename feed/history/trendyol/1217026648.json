@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1217026648",
+  "name": "Kadın Siyah Su İtici Mont 6K2TM84034",
+  "url": "https://www.trendyol.com/greyder/kadin-siyah-su-itici-mont-6k2tm84034-p-1217026648?boutiqueId=61&merchantId=106365",
+  "history": [
+    {
+      "at": "2027-01-02T01:24:18+00:00",
+      "price": 7999.9,
+      "old_price": 9999.9,
+      "discount_pct": 20.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T01:24:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 20.0,
+      "last_seen_at": "2027-01-02T01:24:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 7999.9,
+    "all_time_high": 7999.9,
+    "avg_price": 7999.9,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 20.0,
+    "max_discount_pct": 20.0,
+    "last_discount_at": "2027-01-02T01:24:18+00:00"
+  }
+}

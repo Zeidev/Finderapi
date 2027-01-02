@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1113964179",
+  "name": "13\" MacBook Neo Puslu Sarı 512GB",
+  "url": "https://www.trendyol.com/apple/13-macbook-neo-puslu-sari-512gb-p-1113964179?boutiqueId=61&merchantId=142706",
+  "history": [
+    {
+      "at": "2027-01-02T01:24:18+00:00",
+      "price": 46549.0,
+      "old_price": 59999.0,
+      "discount_pct": 22.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T01:24:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 22.4,
+      "last_seen_at": "2027-01-02T01:24:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 46549.0,
+    "all_time_high": 46549.0,
+    "avg_price": 46549.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 22.4,
+    "max_discount_pct": 22.4,
+    "last_discount_at": "2027-01-02T01:24:18+00:00"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1190890814",
+  "name": "Dik yaka suni deri kapitone ceket",
+  "url": "https://www.trendyol.com/stradivarius/dik-yaka-suni-deri-kapitone-ceket-p-1190890814?boutiqueId=61&merchantId=150331",
+  "history": [
+    {
+      "at": "2027-01-02T01:24:18+00:00",
+      "price": 1390.0,
+      "old_price": 2090.0,
+      "discount_pct": 33.5,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T01:24:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 33.5,
+      "last_seen_at": "2027-01-02T01:24:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 1390.0,
+    "all_time_high": 1390.0,
+    "avg_price": 1390.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 33.5,
+    "max_discount_pct": 33.5,
+    "last_discount_at": "2027-01-02T01:24:18+00:00"
+  }
+}

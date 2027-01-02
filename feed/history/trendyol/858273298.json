@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "858273298",
+  "name": "LANASSI - Kadın Orta Boy Kahverengi İki Bölmeli Zincir Omuz Askılı Çapraz Çanta",
+  "url": "https://www.trendyol.com/aldo/lanassi-kadin-orta-boy-kahverengi-iki-bolmeli-zincir-omuz-askili-capraz-canta-p-858273298?boutiqueId=61&merchantId=430075",
+  "history": [
+    {
+      "at": "2027-01-02T01:24:18+00:00",
+      "price": 3299.67,
+      "old_price": 10998.9,
+      "discount_pct": 70.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T01:24:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 70.0,
+      "last_seen_at": "2027-01-02T01:24:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3299.67,
+    "all_time_high": 3299.67,
+    "avg_price": 3299.67,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 70.0,
+    "max_discount_pct": 70.0,
+    "last_discount_at": "2027-01-02T01:24:18+00:00"
+  }
+}

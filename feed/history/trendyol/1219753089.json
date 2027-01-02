@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1219753089",
+  "name": "City çapraz askılı çanta",
+  "url": "https://www.trendyol.com/stradivarius/city-capraz-askili-canta-p-1219753089?boutiqueId=61&merchantId=150331",
+  "history": [
+    {
+      "at": "2027-01-02T01:24:18+00:00",
+      "price": 690.0,
+      "old_price": 950.0,
+      "discount_pct": 27.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T01:24:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 27.4,
+      "last_seen_at": "2027-01-02T01:24:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 690.0,
+    "all_time_high": 690.0,
+    "avg_price": 690.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 27.4,
+    "max_discount_pct": 27.4,
+    "last_discount_at": "2027-01-02T01:24:18+00:00"
+  }
+}

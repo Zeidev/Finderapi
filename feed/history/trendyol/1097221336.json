@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "1097221336",
+  "name": "Kış Ayına Özel Parfüm Seti 4x 50 ml",
+  "url": "https://www.trendyol.com/jeven-brus/kis-ayina-ozel-parfum-seti-4x-50-ml-p-1097221336?boutiqueId=61&merchantId=650812",
+  "history": [
+    {
+      "at": "2027-01-02T01:24:18+00:00",
+      "price": 3465.0,
+      "old_price": 3900.0,
+      "discount_pct": 11.2,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
+        "Son 10 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T01:24:18+00:00",
+      "ended_at": null,
+      "max_discount_pct": 11.2,
+      "last_seen_at": "2027-01-02T01:24:18+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 3465.0,
+    "all_time_high": 3465.0,
+    "avg_price": 3465.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 11.2,
+    "max_discount_pct": 11.2,
+    "last_discount_at": "2027-01-02T01:24:18+00:00"
+  }
+}

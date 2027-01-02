@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1223498408",
+  "name": "JENNNA - Kadın Suni Deri Bordo Fermuarlı Omuz Çantası",
+  "url": "https://www.trendyol.com/aldo/jennna-kadin-suni-deri-bordo-fermuarli-omuz-cantasi-p-1223498408?boutiqueId=61&merchantId=430075",
+  "history": [
+    {
+      "at": "2027-01-02T01:24:18+00:00",
+      "price": 2848.59,
+      "old_price": 7698.9,
+      "discount_pct": 63.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 2848.59,
+    "all_time_high": 2848.59,
+    "avg_price": 2848.59,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}
