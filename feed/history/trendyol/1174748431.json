@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1174748431",
+  "name": "Tokalı mini tote çanta",
+  "url": "https://www.trendyol.com/stradivarius/tokali-mini-tote-canta-p-1174748431?boutiqueId=61&merchantId=150331",
+  "history": [
+    {
+      "at": "2027-01-02T07:59:45+00:00",
+      "price": 950.0,
+      "old_price": 1290.0,
+      "discount_pct": 26.4,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T07:59:45+00:00",
+      "ended_at": null,
+      "max_discount_pct": 26.4,
+      "last_seen_at": "2027-01-02T07:59:45+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 950.0,
+    "all_time_high": 950.0,
+    "avg_price": 950.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 26.4,
+    "max_discount_pct": 26.4,
+    "last_discount_at": "2027-01-02T07:59:45+00:00"
+  }
+}

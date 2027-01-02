@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "921682812",
+  "name": "BOL KÖPÜKLÜ  ELEKTRİKLİ CEZVE TÜRK KAHVE MAKİNASI  ( 4 FİNCAN 330 ML  KAPASİTE)",
+  "url": "https://www.trendyol.com/powermech/bol-kopuklu-elektrikli-cezve-turk-kahve-makinasi-4-fincan-330-ml-kapasite-p-921682812?boutiqueId=61&merchantId=108129",
+  "history": [
+    {
+      "at": "2027-01-02T07:59:45+00:00",
+      "price": 242.52,
+      "old_price": 279.83,
+      "discount_pct": 13.3,
+      "verified": true,
+      "trust_signals": [
+        "Büyük Fırsat Ürünü",
+        "Son 14 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T07:59:45+00:00",
+      "ended_at": null,
+      "max_discount_pct": 13.3,
+      "last_seen_at": "2027-01-02T07:59:45+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 242.52,
+    "all_time_high": 242.52,
+    "avg_price": 242.52,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 13.3,
+    "max_discount_pct": 13.3,
+    "last_discount_at": "2027-01-02T07:59:45+00:00"
+  }
+}

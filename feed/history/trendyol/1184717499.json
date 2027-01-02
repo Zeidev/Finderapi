@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1184717499",
+  "name": "ICON Kırmızı Yeşil İkili Paket Düğüm Ayarlanabilen Günlük Kullanım Kadın El ve Omuz Çantası",
+  "url": "https://www.trendyol.com/mojeva/icon-kirmizi-yesil-ikili-paket-dugum-ayarlanabilen-gunluk-kullanim-kadin-el-ve-omuz-cantasi-p-1184717499?boutiqueId=61&merchantId=713822",
+  "history": [
+    {
+      "at": "2027-01-02T07:59:45+00:00",
+      "price": 719.2,
+      "old_price": 899.0,
+      "discount_pct": 20.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 719.2,
+    "all_time_high": 719.2,
+    "avg_price": 719.2,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

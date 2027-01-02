@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T01:24:18+00:00",
+  "generated_at": "2027-01-02T07:59:45+00:00",
   "sources": [
     "trendyol",
     "hepsiburada",
     "trendyolmilla"
   ],
   "totals": {
-    "deal_count": 81,
+    "deal_count": 82,
     "verified_count": 58,
-    "products_tracked": 595,
-    "avg_discount_pct": 24.6,
-    "price_drop_count": 13
+    "products_tracked": 616,
+    "avg_discount_pct": 22.4,
+    "price_drop_count": 10
   },
   "by_source": {
     "trendyol": {
-      "deals": 77,
+      "deals": 78,
       "verified": 54,
-      "avg_discount_pct": 25.2,
-      "max_discount_pct": 70.0,
+      "avg_discount_pct": 22.9,
+      "max_discount_pct": 50.4,
       "average_rating": 4.3
     },
     "hepsiburada": {
@@ -39,57 +39,12 @@
   "top_discounts": [
     {
       "source": "trendyol",
-      "id": "858273298",
-      "name": "LANASSI - Kadın Orta Boy Kahverengi İki Bölmeli Zincir Omuz Askılı Çapraz Çanta",
-      "price": 3299.67,
-      "old_price": 10998.9,
-      "discount_pct": 70.0,
-      "url": "https://www.trendyol.com/aldo/lanassi-kadin-orta-boy-kahverengi-iki-bolmeli-zincir-omuz-askili-capraz-canta-p-858273298?boutiqueId=61&merchantId=430075"
-    },
-    {
-      "source": "trendyol",
-      "id": "982791513",
-      "name": "EVENA - Kadın Küçük Boy Kahverengi Tek Bölmeli Çıkarılabilir Ayarlı Çapraz Askılı Omuz Çantası",
-      "price": 3662.59,
-      "old_price": 9898.9,
-      "discount_pct": 63.0,
-      "url": "https://www.trendyol.com/aldo/evena-kadin-kucuk-boy-kahverengi-tek-bolmeli-cikarilabilir-ayarli-capraz-askili-omuz-cantasi-p-982791513?boutiqueId=61&merchantId=430075"
-    },
-    {
-      "source": "trendyol",
-      "id": "1223498408",
-      "name": "JENNNA - Kadın Suni Deri Bordo Fermuarlı Omuz Çantası",
-      "price": 2848.59,
-      "old_price": 7698.9,
-      "discount_pct": 63.0,
-      "url": "https://www.trendyol.com/aldo/jennna-kadin-suni-deri-bordo-fermuarli-omuz-cantasi-p-1223498408?boutiqueId=61&merchantId=430075"
-    },
-    {
-      "source": "trendyol",
-      "id": "374937294",
-      "name": "Triko Ve Kürk Detaylı Kaz Tüyü Mont",
-      "price": 19400.0,
-      "old_price": 38800.0,
-      "discount_pct": 50.0,
-      "url": "https://www.trendyol.com/gizia/triko-ve-kurk-detayli-kaz-tuyu-mont-p-374937294?boutiqueId=61&merchantId=1500"
-    },
-    {
-      "source": "trendyol",
-      "id": "782571761",
-      "name": "5000 Serisi Türk Kahvesi Makinesi, Közde Türk Kahvesi Pişirme Fonksiyonu, HDA150/61",
-      "price": 1999.0,
-      "old_price": 3799.0,
-      "discount_pct": 47.4,
-      "url": "https://www.trendyol.com/philips/5000-serisi-turk-kahvesi-makinesi-kozde-turk-kahvesi-pisirme-fonksiyonu-hda150-61-p-782571761?boutiqueId=61&merchantId=4513"
-    },
-    {
-      "source": "trendyol",
-      "id": "935540741",
-      "name": "Kadın Beyaz Pudra Sneaker Günlük Spor Ayakkabı 041-2",
-      "price": 549.9,
-      "old_price": 1039.92,
-      "discount_pct": 47.1,
-      "url": "https://www.trendyol.com/solazer/kadin-beyaz-pudra-sneaker-gunluk-spor-ayakkabi-041-2-p-935540741?boutiqueId=61&merchantId=256998"
+      "id": "1190910767",
+      "name": "Dokulu tokalı kutu çanta",
+      "price": 690.0,
+      "old_price": 1390.0,
+      "discount_pct": 50.4,
+      "url": "https://www.trendyol.com/bershka/dokulu-tokali-kutu-canta-p-1190910767?boutiqueId=61&merchantId=104961"
     },
     {
       "source": "trendyol",
@@ -120,33 +75,60 @@
     },
     {
       "source": "trendyol",
+      "id": "1183110910",
+      "name": "Kapüşonlu kapitone ceket",
+      "price": 1390.0,
+      "old_price": 2590.0,
+      "discount_pct": 46.3,
+      "url": "https://www.trendyol.com/stradivarius/kapusonlu-kapitone-ceket-p-1183110910?boutiqueId=61&merchantId=150331"
+    },
+    {
+      "source": "trendyol",
       "id": "1080199395",
       "name": "Günlük deri spor ayakkabı",
       "price": 1190.0,
       "old_price": 2190.0,
       "discount_pct": 45.7,
       "url": "https://www.trendyol.com/stradivarius/gunluk-deri-spor-ayakkabi-p-1080199395?boutiqueId=61&merchantId=150331"
+    },
+    {
+      "source": "trendyol",
+      "id": "951423247",
+      "name": "Spor ayakkabı",
+      "price": 1090.0,
+      "old_price": 1890.0,
+      "discount_pct": 42.3,
+      "url": "https://www.trendyol.com/bershka/spor-ayakkabi-p-951423247?boutiqueId=61&merchantId=104961"
+    },
+    {
+      "source": "trendyol",
+      "id": "959898373",
+      "name": "MİNİ BOWLING ÇANTA",
+      "price": 950.0,
+      "old_price": 1590.0,
+      "discount_pct": 40.3,
+      "url": "https://www.trendyol.com/bershka/mini-bowling-canta-p-959898373?boutiqueId=61&merchantId=104961"
+    },
+    {
+      "source": "trendyol",
+      "id": "980852499",
+      "name": "Kapüşonlu şişme ceket",
+      "price": 1990.0,
+      "old_price": 3290.0,
+      "discount_pct": 39.5,
+      "url": "https://www.trendyol.com/pull-bear/kapusonlu-sisme-ceket-p-980852499?boutiqueId=61&merchantId=112044"
+    },
+    {
+      "source": "trendyol",
+      "id": "87832608",
+      "name": "324 Kadın Parfüm Oriental Edp 50ml Brgpen324",
+      "price": 370.0,
+      "old_price": 600.0,
+      "discount_pct": 38.3,
+      "url": "https://www.trendyol.com/bargello/324-kadin-parfum-oriental-edp-50ml-brgpen324-p-87832608?boutiqueId=61&merchantId=334474"
     }
   ],
   "price_drops": [
-    {
-      "source": "trendyol",
-      "id": "1253080893",
-      "name": "Laila Kadın Şişme Mont, Kapüşonlu, Çift Taraflı, Suni Kürk Detaylı, Siyah",
-      "price": 11940.0,
-      "previous_price": 14925.0,
-      "discount_pct": 40.0,
-      "url": "https://www.trendyol.com/save-the-duck/laila-kadin-sisme-mont-kapusonlu-cift-tarafli-suni-kurk-detayli-siyah-p-1253080893?boutiqueId=61&merchantId=1113256"
-    },
-    {
-      "source": "trendyol",
-      "id": "862457991",
-      "name": "L10s Pro Gen 2 Robot Süpürge Beyaz, 7.000PA Emiş Gücü",
-      "price": 9909.0,
-      "previous_price": 9920.0,
-      "discount_pct": 29.2,
-      "url": "https://www.trendyol.com/dreame/l10s-pro-gen-2-robot-supurge-beyaz-7-000pa-emis-gucu-p-862457991?boutiqueId=61&merchantId=716711"
-    },
     {
       "source": "trendyol",
       "id": "1074984351",
@@ -158,12 +140,12 @@
     },
     {
       "source": "trendyol",
-      "id": "1217026657",
-      "name": "Kadın Bej Su İtici Mont 6K2TM84034",
-      "price": 7999.9,
-      "previous_price": 9999.9,
+      "id": "789123071",
+      "name": "RUBY Bordo Retro Model A Kalite Ithal Büyük Boy Kadın Omuz Çantası",
+      "price": 559.2,
+      "previous_price": 616.52,
       "discount_pct": 20.0,
-      "url": "https://www.trendyol.com/greyder/kadin-bej-su-itici-mont-6k2tm84034-p-1217026657?boutiqueId=61&merchantId=106365"
+      "url": "https://www.trendyol.com/mojeva/ruby-bordo-retro-model-a-kalite-ithal-buyuk-boy-kadin-omuz-cantasi-p-789123071?boutiqueId=61&merchantId=713822"
     },
     {
       "source": "trendyol",
@@ -194,21 +176,12 @@
     },
     {
       "source": "trendyol",
-      "id": "886435401",
-      "name": "Aphrodisiac Etkili Crystal Exrait Kadın Parfüm 60 ml",
-      "price": 1169.29,
-      "previous_price": 1396.2,
-      "discount_pct": 11.4,
-      "url": "https://www.trendyol.com/le-cardes/aphrodisiac-etkili-crystal-exrait-kadin-parfum-60-ml-p-886435401?boutiqueId=61&merchantId=1185514"
-    },
-    {
-      "source": "trendyol",
-      "id": "71216984",
-      "name": "Afrodizyak Etkili - Taze Ve Çekici Koku - Spring 60 ml Extrait De Parfum Kadın Parfüm",
-      "price": 1194.6,
-      "previous_price": 1396.2,
-      "discount_pct": 11.2,
-      "url": "https://www.trendyol.com/le-cardes/afrodizyak-etkili-taze-ve-cekici-koku-spring-60-ml-extrait-de-parfum-kadin-parfum-p-71216984?boutiqueId=61&merchantId=1185514"
+      "id": "1079557737",
+      "name": "Yeni Sezon Kadın Deri Mont Kürk Yaka Mont Deri Kürk Yaka Deri Ceket Mont Kadın",
+      "price": 1699.15,
+      "previous_price": 1716.15,
+      "discount_pct": 15.0,
+      "url": "https://www.trendyol.com/gm-butikk/yeni-sezon-kadin-deri-mont-kurk-yaka-mont-deri-kurk-yaka-deri-ceket-mont-kadin-p-1079557737?boutiqueId=61&merchantId=614862"
     },
     {
       "source": "trendyol",

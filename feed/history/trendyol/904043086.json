@@ -1,0 +1,40 @@
+{
+  "source": "trendyol",
+  "id": "904043086",
+  "name": "Paris - ETERNAL ELEGANCE Extrait de Parfum Unisex",
+  "url": "https://www.trendyol.com/la-rachel/paris-eternal-elegance-extrait-de-parfum-unisex-p-904043086?boutiqueId=61&merchantId=741333",
+  "history": [
+    {
+      "at": "2027-01-02T07:59:45+00:00",
+      "price": 383.97,
+      "old_price": 453.08,
+      "discount_pct": 15.3,
+      "verified": true,
+      "trust_signals": [
+        "Süper Fırsat Ürünü",
+        "Büyük Fırsat Ürünü",
+        "Son 10 Günün En Düşük Fiyatı",
+        "super-deal"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T07:59:45+00:00",
+      "ended_at": null,
+      "max_discount_pct": 15.3,
+      "last_seen_at": "2027-01-02T07:59:45+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 383.97,
+    "all_time_high": 383.97,
+    "avg_price": 383.97,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 15.3,
+    "max_discount_pct": 15.3,
+    "last_discount_at": "2027-01-02T07:59:45+00:00"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "trendyol",
+  "id": "943615265",
+  "name": "P9 KAFA ÜSTÜ KULAKLIK KAFA ÜSTÜ KULAKLIK",
+  "url": "https://www.trendyol.com/jnuobi/p9-kafa-ustu-kulaklik-kafa-ustu-kulaklik-p-943615265?boutiqueId=61&merchantId=1386725",
+  "history": [
+    {
+      "at": "2027-01-02T07:59:45+00:00",
+      "price": 290.34,
+      "old_price": 329.0,
+      "discount_pct": 11.8,
+      "verified": true,
+      "trust_signals": [
+        "Son 10 Günün En Düşük Fiyatı",
+        "Büyük Fırsat Ürünü"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T07:59:45+00:00",
+      "ended_at": null,
+      "max_discount_pct": 11.8,
+      "last_seen_at": "2027-01-02T07:59:45+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 290.34,
+    "all_time_high": 290.34,
+    "avg_price": 290.34,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 11.8,
+    "max_discount_pct": 11.8,
+    "last_discount_at": "2027-01-02T07:59:45+00:00"
+  }
+}

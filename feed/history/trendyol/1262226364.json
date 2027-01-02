@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1262226364",
+  "name": "CHUX Unisex Retro Günlük Sneaker Ayakkabı",
+  "url": "https://www.trendyol.com/solero/chux-unisex-retro-gunluk-sneaker-ayakkabi-p-1262226364?boutiqueId=61&merchantId=1003310",
+  "history": [
+    {
+      "at": "2027-01-02T07:59:45+00:00",
+      "price": 1779.0,
+      "old_price": 1979.0,
+      "discount_pct": 10.1,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1779.0,
+    "all_time_high": 1779.0,
+    "avg_price": 1779.0,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}

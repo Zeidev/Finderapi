@@ -1,0 +1,37 @@
+{
+  "source": "trendyol",
+  "id": "1216698146",
+  "name": "Fitilli kumaş çapraz askılı çanta",
+  "url": "https://www.trendyol.com/oysho/fitilli-kumas-capraz-askili-canta-p-1216698146?boutiqueId=61&merchantId=140957",
+  "history": [
+    {
+      "at": "2027-01-02T07:59:45+00:00",
+      "price": 890.0,
+      "old_price": 1290.0,
+      "discount_pct": 31.0,
+      "verified": true,
+      "trust_signals": [
+        "Son 30 Günün En Düşük Fiyatı"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "started_at": "2027-01-02T07:59:45+00:00",
+      "ended_at": null,
+      "max_discount_pct": 31.0,
+      "last_seen_at": "2027-01-02T07:59:45+00:00"
+    }
+  ],
+  "analysis": {
+    "all_time_low": 890.0,
+    "all_time_high": 890.0,
+    "avg_price": 890.0,
+    "price_changes": 1,
+    "discount_count": 1,
+    "active_discount": true,
+    "avg_discount_pct": 31.0,
+    "max_discount_pct": 31.0,
+    "last_discount_at": "2027-01-02T07:59:45+00:00"
+  }
+}

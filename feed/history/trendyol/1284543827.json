@@ -1,0 +1,28 @@
+{
+  "source": "trendyol",
+  "id": "1284543827",
+  "name": "Unisex İçi Peluşlu Kapuşonlu Su ve Rüzgar Geçirmez Yağmurluk Mont",
+  "url": "https://www.trendyol.com/modazoom/unisex-ici-peluslu-kapusonlu-su-ve-ruzgar-gecirmez-yagmurluk-mont-p-1284543827?boutiqueId=61&merchantId=644774",
+  "history": [
+    {
+      "at": "2027-01-02T07:59:45+00:00",
+      "price": 1619.1,
+      "old_price": 1799.0,
+      "discount_pct": 10.0,
+      "verified": false,
+      "trust_signals": []
+    }
+  ],
+  "episodes": [],
+  "analysis": {
+    "all_time_low": 1619.1,
+    "all_time_high": 1619.1,
+    "avg_price": 1619.1,
+    "price_changes": 1,
+    "discount_count": 0,
+    "active_discount": false,
+    "avg_discount_pct": 0,
+    "max_discount_pct": 0,
+    "last_discount_at": null
+  }
+}
